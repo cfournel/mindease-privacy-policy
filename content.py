@@ -2412,9 +2412,9 @@ ES = {
             "slug": "burnout",
             "nav": "Agotamiento",
             "card": "Recuperar algo de terreno cuando el trabajo te ha vaciado.",
-            "title": "¿Hipnoterapia para el burnout? Autohipnosis guiada | Onira",
-            "desc": "¿Buscas hipnoterapia para el burnout? Autohipnosis guiada para descansar de verdad, "
-                    "desconectar del trabajo y dormir. Una ayuda, no un tratamiento.",
+            "title": "Hipnosis para el burnout: autohipnosis guiada | Onira",
+            "desc": "Hipnosis para el burnout: autohipnosis guiada para descansar de verdad, desconectar "
+                    "del trabajo y dormir. Una ayuda para relajarse, no un tratamiento.",
             "h1": "Hipnosis para el burnout y el agotamiento",
             "lede": "Una sesión para cuando descansar ya no descansa: las tardes cansadas pero "
                     "tensas, el trabajo que te sigue a casa, el sueño que no repara nada.",
