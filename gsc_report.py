@@ -112,6 +112,15 @@ def main():
         send_mail(a.email, "onirahypno.com Search Console, %s" % datetime.date.today(), text)
 
 
+OPPORTUNITY = (5, 20)
+
+
+def line(r):
+    print("- %s — %d imp, %d clicks, pos %.1f" % (
+        r["keys"][0].replace("https://onirahypno.com", ""),
+        r["impressions"], r["clicks"], r["position"]))
+
+
 def report(a):
     # Search Console data lags ~2 days.
     end = datetime.date.today() - datetime.timedelta(days=2)
@@ -125,12 +134,25 @@ def report(a):
         print("- %s: %d (previous %d)" % (k, cur[k], prev[k]))
     print("- avg position: %.1f (previous %.1f)\n" % (cur["position"], prev["position"]))
 
+    # The API orders rows by clicks, and with ~0 clicks a short rowLimit cut the list
+    # alphabetically: fetch every row, then rank by impressions.
+    rows = {dim: sorted(query(start, end, [dim], 1000),
+                        key=lambda r: (-r["impressions"], -r["clicks"], r["position"]))
+            for dim in ("page", "query", "country")}
+
     for dim, title in (("page", "Pages"), ("query", "Queries"), ("country", "Countries")):
-        print("## %s\n" % title)
-        for r in query(start, end, [dim], 10):
-            print("- %s — %d imp, %d clicks, pos %.1f" % (
-                r["keys"][0].replace("https://onirahypno.com", ""),
-                r["impressions"], r["clicks"], r["position"]))
+        print("## %s (top 15 by impressions, %d in all)\n" % (title, len(rows[dim])))
+        for r in rows[dim][:15]:
+            line(r)
+        print()
+
+    # Already on page 1-2: the cheapest to push into the top results.
+    print("## Opportunities: position %d-%d, by impressions\n" % OPPORTUNITY)
+    for dim, title in (("page", "Pages"), ("query", "Queries")):
+        near = [r for r in rows[dim] if OPPORTUNITY[0] <= r["position"] <= OPPORTUNITY[1]]
+        print("### %s (%d)\n" % (title, len(near)))
+        for r in near[:15]:
+            line(r)
         print()
 
     if not a.no_inspect:
