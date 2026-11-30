@@ -43,7 +43,7 @@ SITE = {
 # every language: search demand differs by market, and a page is only worth
 # having where people actually look for it. `build.py` derives each theme's
 # hreflang set from the languages that publish it.
-THEMES = ["anxiety", "sleep", "confidence", "stress", "smoking", "focus", "weight",
+THEMES = ["anxiety", "sleep", "power_nap", "confidence", "stress", "smoking", "focus", "weight",
           "fear", "letting_go", "learning", "motivation", "habits",
           "pain", "ibs", "emotional_recovery", "mental_reset",
           "anger", "burnout", "night_waking"]
@@ -208,7 +208,8 @@ EN = {
             "faq": [
                 ("Will it wake me up at the end?",
                  "Sleep sessions are written to fade rather than rouse you. If you want a clear return "
-                 "to alertness, use one of the daytime themes instead."),
+                 "to alertness, use one of the daytime themes instead. For a nap, the "
+                 "[power nap](/hypnosis/power-nap/) wakes you after about twenty minutes."),
                 ("Can I use it every night?",
                  "Yes. Saved sessions replay identically, and familiarity tends to help — the same "
                  "narration becomes a cue that it is time to sleep."),
@@ -1025,7 +1026,8 @@ FR = {
             "faq": [
                 ("Est-ce que la fin va me réveiller ?",
                  "Les séances de sommeil sont écrites pour s'estomper, pas pour vous ramener à la "
-                 "vigilance. Pour un réveil net, utilisez plutôt un thème de journée."),
+                 "vigilance. Pour un réveil net, utilisez plutôt un thème de journée. Pour une sieste, la "
+                 "[micro-sieste](/fr/hypnose/micro-sieste/) vous réveille au bout d'une vingtaine de minutes."),
                 ("Puis-je l'utiliser tous les soirs ?",
                  "Oui. Les séances enregistrées se rejouent à l'identique, et l'habitude aide : la même "
                  "narration devient un signal d'endormissement."),
@@ -1168,10 +1170,10 @@ FR = {
             "slug": "concentration",
             "nav": "Concentration",
             "card": "Apaiser un esprit dispersé avant un travail qui demande de l'attention.",
-            "title": "Auto-hypnose pour la concentration | Onira",
-            "desc": "Auto-hypnose guidée pour la concentration, écrite sur votre téléphone à partir du "
-                    "travail qui vous attend, et narrée à voix haute. Peut fonctionner hors ligne.",
-            "h1": "Auto-hypnose pour la concentration",
+            "title": "Hypnose pour se concentrer : auto-hypnose guidée | Onira",
+            "desc": "Hypnose pour se concentrer : une séance d'auto-hypnose guidée, écrite à partir du "
+                    "travail qui vous attend et narrée à voix haute. Peut fonctionner hors ligne.",
+            "h1": "Hypnose pour se concentrer : l'auto-hypnose guidée",
             "lede": "Une séance plus courte et plus tonique pour dégager le bruit avant de réviser, "
                     "d'écrire ou de travailler longtemps.",
             "why_title": "Pourquoi l'hypnose aide à se concentrer",
@@ -1818,7 +1820,8 @@ ES = {
             "faq": [
                 ("¿Me despertará al terminar?",
                  "Las sesiones de sueño están escritas para desvanecerse, no para devolverte al estado "
-                 "de alerta. Si quieres un despertar claro, usa un tema de día."),
+                 "de alerta. Si quieres un despertar claro, usa un tema de día. Para una siesta, la "
+                 "[microsiesta](/es/hipnosis/microsiesta/) te despierta al cabo de unos veinte minutos."),
                 ("¿Puedo usarla cada noche?",
                  "Sí. Las sesiones guardadas se repiten idénticas, y la familiaridad ayuda: la misma "
                  "narración acaba siendo una señal de que toca dormir."),
@@ -2409,10 +2412,10 @@ ES = {
             "slug": "burnout",
             "nav": "Agotamiento",
             "card": "Recuperar algo de terreno cuando el trabajo te ha vaciado.",
-            "title": "Autohipnosis para el burnout y el agotamiento | Onira",
-            "desc": "Autohipnosis guiada para el estado cansado pero tenso del burnout: descanso real, "
-                    "desconectar del trabajo y dormir. Una ayuda para relajarse, no un tratamiento.",
-            "h1": "Autohipnosis para el burnout y el agotamiento",
+            "title": "¿Hipnoterapia para el burnout? Autohipnosis guiada | Onira",
+            "desc": "¿Buscas hipnoterapia para el burnout? Autohipnosis guiada para descansar de verdad, "
+                    "desconectar del trabajo y dormir. Una ayuda, no un tratamiento.",
+            "h1": "Hipnosis para el burnout y el agotamiento",
             "lede": "Una sesión para cuando descansar ya no descansa: las tardes cansadas pero "
                     "tensas, el trabajo que te sigue a casa, el sueño que no repara nada.",
             "why_title": "Qué puede y qué no puede hacer una sesión por el burnout",
@@ -2438,6 +2441,10 @@ ES = {
                 ("¿Puede la hipnosis curar el burnout?",
                  "No. Puede ayudarte a descansar y dormir mejor mientras te ocupas de las causas. "
                  "Onira es una herramienta de relajación, no un tratamiento."),
+                ("¿Es lo mismo que la hipnoterapia?",
+                 "No. La hipnoterapia la hace un profesional, en consulta, con un seguimiento. Onira es "
+                 "autohipnosis guiada en casa: puede acompañar una terapia o servir para descansar entre "
+                 "sesiones, pero no la sustituye."),
                 ("¿Cuándo debo ir al médico?",
                  "Si el agotamiento dura semanas, no puedes trabajar ni cuidarte, o baja el ánimo, "
                  "consulta a un médico o a un psicólogo. No esperes a que una sesión lo arregle."),
@@ -2476,7 +2483,8 @@ ES = {
             "faq": [
                 ("¿Puedo dormirme durante la sesión?",
                  "Es la idea. Una sesión de sueño está escrita para que te dejes ir, y no se pierde "
-                 "nada si ocurre."),
+                 "nada si ocurre. Para hacerlo sin la app, aquí tienes [el método para dormirte con "
+                 "autohipnosis](/es/guias/dormirse-con-autohipnosis/)."),
                 ("¿Y si me despierto a la misma hora cada noche?",
                  "Un patrón regular conviene comentarlo con un médico, sobre todo si hay ronquidos "
                  "fuertes, dolor o cansancio durante el día. Una sesión puede suavizar el despertar, "
@@ -2662,8 +2670,9 @@ EN["guides"] = {
             ("Can hypnosis make me do something I do not want to do?",
              "No. In a self-hypnosis session you stay aware and in control throughout, and "
              "suggestions that cut against what you actually want simply do not take. "
-             "Stage hypnosis is entertainment built on volunteers who are willing to play "
-             "along, and it is not what a therapeutic session is."),
+             "Stage and [street hypnosis](/guides/how-street-hypnosis-works/) are entertainment "
+             "built on volunteers who are willing to play along, and not what a therapeutic "
+             "session is."),
             ("Which is better for anxiety?",
              "For anxiety as a general pattern, meditation has the better long-run "
              "evidence. For a specific anxious situation you can name — a flight, a "
@@ -5475,6 +5484,232 @@ for _key, (_rival, _slug_fr, _slug_es, _facts) in VS.items():
     _vs("en", _key, _rival, "onira-vs-" + _rival.lower(), _facts)
     _vs("fr", _key, _rival, _slug_fr, _facts)
     _vs("es", _key, _rival, _slug_es, _facts)
+
+
+# ------------------------------------------------------------- Power nap ----
+# The app's "sleep_power_nap" template (PowerNapTemplates.kt): a short induction, ~20 minutes of
+# silence, a wake-up; ~29 minutes in all, ready-made, the same in every language.
+
+EN["themes"]["power_nap"] = {
+    "slug": "power-nap",
+    "nav": "Power nap",
+    "card": "Fall asleep fast for twenty minutes, wake up clear-headed.",
+    "title": "Power Nap Hypnosis: a 20-Minute Guided Nap | Onira",
+    "desc": "A guided power nap: fall asleep fast, rest about twenty minutes in silence, then a gentle "
+            "voice wakes you up. Free on Android, works offline.",
+    "h1": "Power nap hypnosis: fall asleep fast, wake up clear",
+    "lede": "A session for the middle of the day: twenty minutes when you could close your eyes, and a "
+            "mind that will not switch off by itself.",
+    "why_title": "Why a short nap needs a way in and a way out",
+    "why": [
+        "The hard part of a nap is rarely the sleep itself. It is getting there in the few minutes you "
+        "have, then coming back without the heavy, foggy feeling of having slept too long.",
+        "The session takes care of both ends. A short induction takes you down quickly, then the voice "
+        "falls silent for about twenty minutes so you can sleep. When it comes back, it wakes you gently, "
+        "before deep sleep has set in, which is what usually leaves people groggy.",
+    ],
+    "works_on": [
+        "Dropping off quickly even when the day is still running in your head.",
+        "Sleeping without watching the clock: the session keeps the time for you.",
+        "Waking up to a voice rather than an alarm.",
+        "Going back to the afternoon rested rather than heavy.",
+    ],
+    "expect": "The session lasts about half an hour: a few minutes to fall asleep, about twenty minutes "
+              "of silence, a few minutes to wake up. It is a ready-made session in the Sleep theme, so it "
+              "starts at once. Lie down somewhere quiet and set the volume loud enough to wake you.",
+    "faq": [
+        ("What if I don't fall asleep?",
+         "That is fine. Twenty minutes of rest with your eyes closed still helps, and the voice at the end "
+         "brings you back the same way."),
+        ("Why twenty minutes and not longer?",
+         "A short nap usually ends before deep sleep. Sleeping much longer often means waking from deep "
+         "sleep, which can leave you groggy for a while."),
+        ("Can I use it at night?",
+         "For the night, use [a sleep session](/hypnosis/sleep/) instead: it lets you drift off and never "
+         "wakes you up at the end."),
+        ("Can I drive right after?",
+         "Give yourself a few minutes once awake before driving or anything that needs full attention. If "
+         "you are often very sleepy during the day, talk to a doctor."),
+    ],
+}
+
+FR["themes"]["power_nap"] = {
+    "slug": "micro-sieste",
+    "nav": "Micro-sieste",
+    "card": "S'endormir vite pour vingt minutes, se réveiller les idées claires.",
+    "title": "Hypnose micro-sieste : sieste guidée de 20 minutes | Onira",
+    "desc": "Une micro-sieste guidée : endormez-vous vite, reposez-vous une vingtaine de minutes en "
+            "silence, puis une voix douce vous réveille. Gratuit, hors ligne.",
+    "h1": "Hypnose pour la micro-sieste : s'endormir vite, se réveiller en forme",
+    "lede": "Une séance pour le milieu de la journée : vingt minutes où vous pourriez fermer les yeux, "
+            "et un esprit qui ne s'arrête pas tout seul.",
+    "why_title": "Pourquoi une sieste courte a besoin d'une entrée et d'une sortie",
+    "why": [
+        "Le plus difficile dans une sieste, c'est rarement le sommeil lui-même. C'est d'y arriver dans "
+        "les quelques minutes dont vous disposez, puis d'en revenir sans cette sensation lourde et "
+        "brumeuse d'avoir dormi trop longtemps.",
+        "La séance s'occupe des deux bouts. Une induction courte vous fait descendre vite, puis la voix "
+        "se tait une vingtaine de minutes pour vous laisser dormir. Quand elle revient, elle vous réveille "
+        "en douceur, avant le sommeil profond, celui qui laisse d'habitude groggy.",
+    ],
+    "works_on": [
+        "S'endormir vite, même quand la journée tourne encore dans la tête.",
+        "Dormir sans surveiller l'heure : la séance compte le temps pour vous.",
+        "Se réveiller avec une voix plutôt qu'avec une alarme.",
+        "Reprendre l'après-midi reposé plutôt qu'alourdi.",
+    ],
+    "expect": "La séance dure environ une demi-heure : quelques minutes pour s'endormir, une vingtaine "
+              "de minutes de silence, quelques minutes de réveil. C'est une séance prête à l'emploi du "
+              "thème Sommeil, elle démarre tout de suite. Allongez-vous au calme et réglez le volume assez "
+              "fort pour qu'il vous réveille.",
+    "faq": [
+        ("Et si je ne m'endors pas ?",
+         "Ce n'est pas grave. Vingt minutes de repos les yeux fermés font déjà du bien, et la voix de la "
+         "fin vous ramène de la même façon."),
+        ("Pourquoi vingt minutes et pas plus ?",
+         "Une sieste courte se termine en général avant le sommeil profond. Dormir beaucoup plus longtemps "
+         "fait souvent se réveiller en plein sommeil profond, ce qui peut laisser groggy un moment."),
+        ("Puis-je l'utiliser le soir ?",
+         "Pour la nuit, préférez [une séance de sommeil](/fr/hypnose/sommeil/) : elle vous laisse vous "
+         "endormir et ne vous réveille pas à la fin."),
+        ("Puis-je conduire juste après ?",
+         "Laissez-vous quelques minutes une fois réveillé avant de conduire ou de faire quoi que ce soit "
+         "qui demande toute votre attention. Si vous êtes souvent très somnolent dans la journée, parlez-en "
+         "à un médecin."),
+    ],
+}
+
+ES["themes"]["power_nap"] = {
+    "slug": "microsiesta",
+    "nav": "Microsiesta",
+    "card": "Dormirte rápido veinte minutos y despertar con la mente despejada.",
+    "title": "Hipnosis para la siesta: microsiesta de 20 min | Onira",
+    "desc": "Una microsiesta guiada: te duermes rápido, descansas unos veinte minutos en silencio y una "
+            "voz suave te despierta. Gratis en Android, sin conexión.",
+    "h1": "Hipnosis para la microsiesta: dormirte rápido, despertar despejado",
+    "lede": "Una sesión para mitad del día: veinte minutos en los que podrías cerrar los ojos, y una "
+            "mente que no se apaga sola.",
+    "why_title": "Por qué una siesta corta necesita una entrada y una salida",
+    "why": [
+        "Lo difícil de una siesta casi nunca es el sueño en sí. Es llegar a él en los pocos minutos que "
+        "tienes, y luego volver sin esa sensación pesada y nublada de haber dormido demasiado.",
+        "La sesión se ocupa de los dos extremos. Una inducción corta te lleva abajo rápido, luego la voz "
+        "se calla unos veinte minutos para que duermas. Cuando vuelve, te despierta con suavidad, antes "
+        "del sueño profundo, que es lo que suele dejar aturdido.",
+    ],
+    "works_on": [
+        "Dormirte rápido aunque el día siga dando vueltas en la cabeza.",
+        "Dormir sin mirar el reloj: la sesión lleva la cuenta por ti.",
+        "Despertar con una voz en lugar de una alarma.",
+        "Volver a la tarde descansado en lugar de pesado.",
+    ],
+    "expect": "La sesión dura una media hora: unos minutos para dormirte, unos veinte minutos de "
+              "silencio y unos minutos para despertar. Es una sesión lista del tema Sueño, así que "
+              "empieza al instante. Túmbate en un sitio tranquilo y pon el volumen lo bastante alto para "
+              "que te despierte.",
+    "faq": [
+        ("¿Y si no me duermo?",
+         "No pasa nada. Veinte minutos de descanso con los ojos cerrados ya ayudan, y la voz del final te "
+         "trae de vuelta igual."),
+        ("¿Por qué veinte minutos y no más?",
+         "Una siesta corta suele terminar antes del sueño profundo. Dormir mucho más a menudo significa "
+         "despertar en pleno sueño profundo, y eso puede dejarte aturdido un rato."),
+        ("¿Puedo usarla por la noche?",
+         "Para la noche, mejor [una sesión para dormir](/es/hipnosis/sueno/): te deja dormirte y no te "
+         "despierta al final."),
+        ("¿Puedo conducir justo después?",
+         "Date unos minutos una vez despierto antes de conducir o de hacer algo que exija toda tu atención. "
+         "Si a menudo tienes mucho sueño durante el día, consúltalo con un médico."),
+    ],
+}
+
+PT["themes"]["power_nap"] = {
+    "slug": "cochilo",
+    "nav": "Cochilo",
+    "card": "Pegue no sono rápido por vinte minutos e acorde com a mente clara.",
+    "title": "Hipnose para cochilar: cochilo guiado de 20 minutos | Onira",
+    "desc": "Um cochilo guiado: você pega no sono rápido, descansa uns vinte minutos em silêncio e uma "
+            "voz suave te acorda. Grátis no Android, funciona offline.",
+    "h1": "Hipnose para cochilar: pegar no sono rápido, acordar disposto",
+    "lede": "Uma sessão para o meio do dia: vinte minutos em que você poderia fechar os olhos, e uma "
+            "mente que não desliga sozinha.",
+    "why_title": "Por que um cochilo curto precisa de uma entrada e de uma saída",
+    "why": [
+        "A parte difícil de um cochilo raramente é o sono em si. É chegar lá nos poucos minutos que você "
+        "tem e depois voltar sem aquela sensação pesada e nebulosa de ter dormido demais.",
+        "A sessão cuida das duas pontas. Uma indução curta leva você para baixo rapidamente, depois a voz "
+        "se cala por uns vinte minutos para você dormir. Quando volta, ela te acorda com suavidade, antes "
+        "do sono profundo, que é o que costuma deixar a pessoa grogue.",
+    ],
+    "works_on": [
+        "Pegar no sono rápido, mesmo com o dia ainda girando na cabeça.",
+        "Dormir sem olhar o relógio: a sessão conta o tempo por você.",
+        "Acordar com uma voz em vez de um alarme.",
+        "Voltar para a tarde descansado em vez de pesado.",
+    ],
+    "expect": "A sessão dura cerca de meia hora: alguns minutos para pegar no sono, uns vinte minutos de "
+              "silêncio e alguns minutos para acordar. É uma sessão pronta do tema Sono, então começa na "
+              "hora. Deite-se em um lugar tranquilo e deixe o volume alto o bastante para te acordar.",
+    "faq": [
+        ("E se eu não dormir?",
+         "Tudo bem. Vinte minutos de descanso de olhos fechados já ajudam, e a voz do final traz você de "
+         "volta do mesmo jeito."),
+        ("Por que vinte minutos e não mais?",
+         "Um cochilo curto costuma terminar antes do sono profundo. Dormir muito mais geralmente significa "
+         "acordar no meio do sono profundo, o que pode deixar você grogue por um tempo."),
+        ("Posso usar à noite?",
+         "Para a noite, prefira [uma sessão para dormir](/pt/hipnose/dormir/): ela deixa você adormecer e "
+         "não te acorda no final."),
+        ("Posso dirigir logo depois?",
+         "Espere alguns minutos depois de acordar antes de dirigir ou fazer algo que exija toda a sua "
+         "atenção. Se você costuma sentir muito sono durante o dia, fale com um médico."),
+    ],
+}
+
+DE["themes"]["power_nap"] = {
+    "slug": "powernap",
+    "nav": "Powernap",
+    "card": "Schnell für zwanzig Minuten einschlafen und mit klarem Kopf aufwachen.",
+    "title": "Powernap mit Hypnose: geführter 20-Minuten-Schlaf | Onira",
+    "desc": "Ein geführter Powernap: schnell einschlafen, etwa zwanzig Minuten in Stille ruhen, dann "
+            "weckt dich eine sanfte Stimme. Kostenlos, offline.",
+    "h1": "Powernap mit Hypnose: schnell einschlafen, klar aufwachen",
+    "lede": "Eine Sitzung für die Tagesmitte: zwanzig Minuten, in denen du die Augen schließen könntest, "
+            "und ein Kopf, der nicht von selbst abschaltet.",
+    "why_title": "Warum ein kurzer Schlaf einen Weg hinein und einen hinaus braucht",
+    "why": [
+        "Das Schwierige an einem Mittagsschlaf ist selten der Schlaf selbst. Es ist, in den paar Minuten, "
+        "die du hast, dorthin zu kommen und danach ohne dieses schwere, benebelte Gefühl zurückzukehren, "
+        "zu lange geschlafen zu haben.",
+        "Die Sitzung kümmert sich um beide Enden. Eine kurze Einleitung bringt dich schnell nach unten, "
+        "dann schweigt die Stimme etwa zwanzig Minuten, damit du schlafen kannst. Wenn sie zurückkommt, "
+        "weckt sie dich sanft, bevor der Tiefschlaf einsetzt, der einen meist benommen zurücklässt.",
+    ],
+    "works_on": [
+        "Schnell einschlafen, auch wenn der Tag noch im Kopf weiterläuft.",
+        "Schlafen, ohne auf die Uhr zu schauen: die Sitzung behält die Zeit für dich im Blick.",
+        "Von einer Stimme statt von einem Wecker geweckt werden.",
+        "Erholt statt schwer in den Nachmittag zurückkehren.",
+    ],
+    "expect": "Die Sitzung dauert etwa eine halbe Stunde: ein paar Minuten zum Einschlafen, etwa zwanzig "
+              "Minuten Stille, ein paar Minuten zum Aufwachen. Es ist eine fertige Sitzung im Thema "
+              "Schlaf, sie startet also sofort. Leg dich an einen ruhigen Ort und stell die Lautstärke so "
+              "ein, dass sie dich weckt.",
+    "faq": [
+        ("Was, wenn ich nicht einschlafe?",
+         "Das macht nichts. Zwanzig Minuten Ruhe mit geschlossenen Augen tun schon gut, und die Stimme am "
+         "Ende holt dich genauso zurück."),
+        ("Warum zwanzig Minuten und nicht länger?",
+         "Ein kurzer Schlaf endet meist vor dem Tiefschlaf. Wer deutlich länger schläft, wacht oft aus dem "
+         "Tiefschlaf auf und kann danach eine Weile benommen sein."),
+        ("Kann ich sie abends nutzen?",
+         "Für die Nacht nimm lieber [eine Sitzung zum Einschlafen](/de/hypnose/schlafen/): Sie lässt dich "
+         "einschlafen und weckt dich am Ende nicht."),
+        ("Kann ich direkt danach Auto fahren?",
+         "Gib dir nach dem Aufwachen ein paar Minuten, bevor du fährst oder etwas tust, das volle "
+         "Aufmerksamkeit braucht. Wenn du tagsüber oft sehr müde bist, sprich mit einem Arzt."),
+    ],
+}
 
 
 LANGS = [EN, FR, ES, PT, DE]

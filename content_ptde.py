@@ -171,7 +171,8 @@ PT = {'code': 'pt',
                                 'sessão funcionar bem para você, salve-a e reproduza a mesma narração todas as noites.',
                       'faq': [('Vou acordar no final?',
                                'As sessões para dormir são escritas para desvanecer, não para despertar. Se você '
-                               'quiser um retorno claro ao estado de alerta, use um dos temas diurnos.'),
+                               'quiser um retorno claro ao estado de alerta, use um dos temas diurnos. Para um cochilo, o '
+                               '[cochilo guiado](/pt/hipnose/cochilo/) te acorda depois de uns vinte minutos.'),
                               ('Posso usar todas as noites?',
                                'Sim. As sessões salvas são reproduzidas exatamente da mesma forma, e a familiaridade '
                                'tende a ajudar — a mesma narração se torna um sinal de que é hora de dormir.'),
@@ -1934,7 +1935,8 @@ DE = {'code': 'de',
                       'faq': [('Weckt mich das am Ende auf?',
                                'Schlaf-Sitzungen sind so geschrieben, dass sie ausklingen, statt dich aufzuwecken. '
                                'Wenn du klar zurück in den Wachzustand möchtest, nutze stattdessen eines der '
-                               'Tages-Themen.'),
+                               'Tages-Themen. Für ein Nickerchen weckt dich der [Powernap](/de/hypnose/powernap/) nach etwa '
+                               'zwanzig Minuten.'),
                               ('Kann ich es jede Nacht nutzen?',
                                'Ja. Gespeicherte Sitzungen laufen identisch ab, und Vertrautheit hilft oft — dieselbe '
                                'Erzählung wird zu einem Signal, das signalisiert: Jetzt ist Schlafenszeit.'),

@@ -17,6 +17,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Anxiety](https://onirahypno.com/hypnosis/anxiety/): Guided self-hypnosis for anxiety, written on your phone around what you are actually anxious about, and narrated aloud. Private, free, no subscription.
 - [Sleep](https://onirahypno.com/hypnosis/sleep/): Self-hypnotherapy for sleep, written on your phone around what is keeping you awake and narrated aloud. It can run fully offline, on the device.
+- [Power nap](https://onirahypno.com/hypnosis/power-nap/): A guided power nap: fall asleep fast, rest about twenty minutes in silence, then a gentle voice wakes you up. Free on Android, works offline.
 - [Confidence](https://onirahypno.com/hypnosis/confidence/): Guided self-hypnosis for confidence, written on your phone around the situation you actually face, and narrated aloud. Private and free.
 - [Stress](https://onirahypno.com/hypnosis/stress/): Guided self-hypnosis for stress, written on your phone around the pressure you are actually under, and narrated aloud. Private, can run offline.
 - [Quitting smoking](https://onirahypno.com/hypnosis/quit-smoking/): Guided self-hypnosis to support quitting smoking, written on your phone around your own triggers and reasons, and narrated aloud. Private and free.
@@ -52,10 +53,11 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Anxiété](https://onirahypno.com/fr/hypnose/anxiete/): Auto-hypnose guidée contre l'anxiété, écrite sur votre téléphone à partir de ce qui vous inquiète vraiment, et narrée à voix haute. Privée et gratuite.
 - [Sommeil](https://onirahypno.com/fr/hypnose/sommeil/): Hypnose guidée pour dormir, écrite sur votre téléphone à partir de ce qui vous tient éveillé, et narrée à voix haute. Peut fonctionner entièrement hors ligne.
+- [Micro-sieste](https://onirahypno.com/fr/hypnose/micro-sieste/): Une micro-sieste guidée : endormez-vous vite, reposez-vous une vingtaine de minutes en silence, puis une voix douce vous réveille. Gratuit, hors ligne.
 - [Confiance en soi](https://onirahypno.com/fr/hypnose/confiance-en-soi/): Auto-hypnose guidée pour la confiance en soi, écrite sur votre téléphone à partir de la situation que vous affrontez, et narrée à voix haute. Gratuite.
 - [Stress](https://onirahypno.com/fr/hypnose/stress/): Auto-hypnose guidée contre le stress, écrite sur votre téléphone à partir de la pression que vous vivez, narrée à voix haute. Confidentielle, même hors ligne.
 - [Arrêt du tabac](https://onirahypno.com/fr/hypnose/arret-du-tabac/): Auto-hypnose guidée pour accompagner l'arrêt du tabac, écrite sur votre téléphone à partir de vos déclencheurs et de vos raisons, et narrée à voix haute.
-- [Concentration](https://onirahypno.com/fr/hypnose/concentration/): Auto-hypnose guidée pour la concentration, écrite sur votre téléphone à partir du travail qui vous attend, et narrée à voix haute. Peut fonctionner hors ligne.
+- [Concentration](https://onirahypno.com/fr/hypnose/concentration/): Hypnose pour se concentrer : une séance d'auto-hypnose guidée, écrite à partir du travail qui vous attend et narrée à voix haute. Peut fonctionner hors ligne.
 - [Poids](https://onirahypno.com/fr/hypnose/perte-de-poids/): Auto-hypnose guidée pour le poids et les habitudes alimentaires, écrite sur votre téléphone à partir de vos propres schémas, et narrée à voix haute.
 - [Peurs et phobies](https://onirahypno.com/fr/hypnose/peurs-et-phobies/): Hypnose guidée contre la peur de l'avion, de conduire ou du vide, écrite sur votre téléphone à partir de la situation que vous affrontez. Même hors ligne.
 - [Tourner la page](https://onirahypno.com/fr/hypnose/oublier-une-personne/): Hypnose guidée pour tourner la page après une rupture, écrite sur votre téléphone à partir de ce qui vous revient en tête. Gratuite, même hors ligne.
@@ -87,6 +89,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Ansiedad](https://onirahypno.com/es/hipnosis/ansiedad/): Autohipnosis guiada para la ansiedad, escrita en tu teléfono a partir de lo que realmente te preocupa y narrada en voz alta. Privada, gratis, sin suscripción.
 - [Sueño](https://onirahypno.com/es/hipnosis/sueno/): Hipnosis guiada para dormir, escrita en tu teléfono a partir de lo que te mantiene despierto y narrada en voz alta. Puede funcionar sin conexión.
+- [Microsiesta](https://onirahypno.com/es/hipnosis/microsiesta/): Una microsiesta guiada: te duermes rápido, descansas unos veinte minutos en silencio y una voz suave te despierta. Gratis en Android, sin conexión.
 - [Confianza](https://onirahypno.com/es/hipnosis/confianza-en-uno-mismo/): Autohipnosis guiada para la confianza, escrita en tu teléfono a partir de la situación que tienes delante y narrada en voz alta. Privada y gratuita.
 - [Estrés](https://onirahypno.com/es/hipnosis/estres/): Autohipnosis guiada para el estrés, escrita en tu teléfono a partir de la presión que estás viviendo y narrada en voz alta. Privada, incluso sin conexión.
 - [Dejar de fumar](https://onirahypno.com/es/hipnosis/dejar-de-fumar/): Autohipnosis guiada para acompañar el proceso de dejar de fumar, escrita en tu teléfono a partir de tus propios detonantes y motivos, y narrada en voz alta.
@@ -102,7 +105,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Calma emocional](https://onirahypno.com/es/hipnosis/calma-emocional/): Autohipnosis guiada para después del golpe: noches más tranquilas, menos rumiación, días más estables. Una herramienta de relajación, no terapia de trauma.
 - [Reprogramar la mente](https://onirahypno.com/es/hipnosis/reprogramar-la-mente/): Autohipnosis guiada para calmar la mente y ensayar respuestas nuevas ante lo que siempre te dispara. Escrita para ti, privada, incluso sin conexión.
 - [Ira](https://onirahypno.com/es/hipnosis/controlar-la-ira/): Autohipnosis guiada para calmar la ira y la irritabilidad: relajar primero el cuerpo y ensayar una reacción más lenta. Privada, gratuita, incluso sin conexión.
-- [Agotamiento](https://onirahypno.com/es/hipnosis/burnout/): Autohipnosis guiada para el estado cansado pero tenso del burnout: descanso real, desconectar del trabajo y dormir. Una ayuda para relajarse, no un tratamiento.
+- [Agotamiento](https://onirahypno.com/es/hipnosis/burnout/): ¿Buscas hipnoterapia para el burnout? Autohipnosis guiada para descansar de verdad, desconectar del trabajo y dormir. Una ayuda, no un tratamiento.
 - [Despertares nocturnos](https://onirahypno.com/es/hipnosis/despertares-nocturnos/): Una sesión guiada para despertar de madrugada y no volver a dormirte: bajar la alerta, olvidar el reloj y dormirte otra vez. Privada, incluso sin conexión.
 
 ## Guides (Español)
@@ -123,6 +126,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Ansiedade](https://onirahypno.com/pt/hipnose/ansiedade/): Auto-hipnose guiada para ansiedade, escrita no seu celular com base no que você realmente teme, e narrada em voz alta. Privada, gratuita, sem assinatura.
 - [Sono](https://onirahypno.com/pt/hipnose/dormir/): Auto-hipnoterapia para o sono, escrita no seu celular com base no que te impede de dormir e narrada em áudio. Pode funcionar totalmente offline.
+- [Cochilo](https://onirahypno.com/pt/hipnose/cochilo/): Um cochilo guiado: você pega no sono rápido, descansa uns vinte minutos em silêncio e uma voz suave te acorda. Grátis no Android, funciona offline.
 - [Confiança](https://onirahypno.com/pt/hipnose/autoconfianca/): Auto-hipnose guiada para confiança, escrita no seu celular com base na situação real que você enfrenta e narrada em voz alta. Privada e gratuita.
 - [Estresse](https://onirahypno.com/pt/hipnose/estresse/): Auto-hipnose guiada para o estresse, adaptada ao seu nível de pressão atual e narrada em voz alta. Privada, até offline.
 - [Parar de fumar](https://onirahypno.com/pt/hipnose/parar-de-fumar/): Auto-hipnose guiada para parar de fumar, escrita no seu celular a partir dos seus gatilhos e motivos, e narrada em voz alta. Privada e gratuita.
@@ -157,6 +161,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Angst](https://onirahypno.com/de/hypnose/angst/): Geführte Selbsthypnose bei Angst, erstellt auf deinem Handy genau zu dem, worüber du dir tatsächlich Sorgen machst, und vorgelesen. Privat, kostenlos, kein Abo.
 - [Schlafen](https://onirahypno.com/de/hypnose/schlafen/): Selbsthypnose für besseren Schlaf, individuell auf dein Handy zugeschnitten und basierend auf dem, was dich wachhält. Kann komplett offline laufen.
+- [Powernap](https://onirahypno.com/de/hypnose/powernap/): Ein geführter Powernap: schnell einschlafen, etwa zwanzig Minuten in Stille ruhen, dann weckt dich eine sanfte Stimme. Kostenlos, offline.
 - [Selbstvertrauen](https://onirahypno.com/de/hypnose/selbstbewusstsein/): Geführte Selbsthypnose für mehr Selbstvertrauen, zugeschnitten auf deine konkrete Situation, direkt auf dem Handy erstellt und vorgelesen. Privat und kostenlos.
 - [Stress](https://onirahypno.com/de/hypnose/stress/): Geführte Selbsthypnose gegen Stress, maßgeschneidert für deinen aktuellen Druck, direkt auf dem Handy. Privat, auch offline.
 - [Rauchen aufhören](https://onirahypno.com/de/hypnose/rauchen-aufhoeren/): Geführte Selbsthypnose zum Rauchstopp, auf deinem Handy aus deinen eigenen Auslösern und Gründen geschrieben und vorgelesen. Privat und kostenlos.

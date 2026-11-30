@@ -108,6 +108,7 @@ THEME_ART = {
     "pain": ("#EE9DB4", "leaf"), "ibs": ("#86C49A", "waves"),
     "emotional_recovery": ("#A897EA", "star"), "anger": ("#F2A07E", "waves"),
     "burnout": ("#F1C75B", "leaf"), "night_waking": ("#8CC4E8", "moon"),
+    "power_nap": ("#F1C75B", "moon"),
     "habits": ("#6CBDB5", "wind"), "learning": ("#9DB4E8", "target"),
 }
 
