@@ -43,10 +43,10 @@ SITE = {
 # every language: search demand differs by market, and a page is only worth
 # having where people actually look for it. `build.py` derives each theme's
 # hreflang set from the languages that publish it.
-THEMES = ["anxiety", "sleep", "power_nap", "confidence", "stress", "smoking", "focus", "weight",
-          "fear", "letting_go", "learning", "motivation", "habits",
+THEMES = ["anxiety", "sleep", "power_nap", "confidence", "stage_fright", "stress", "smoking", "focus",
+          "weight", "fear", "letting_go", "learning", "exams", "motivation", "habits",
           "pain", "ibs", "emotional_recovery", "mental_reset",
-          "anger", "burnout", "night_waking"]
+          "anger", "burnout", "night_waking", "rumination"]
 
 # ---------------------------------------------------------------- English ----
 
@@ -5708,6 +5708,733 @@ DE["themes"]["power_nap"] = {
         ("Kann ich direkt danach Auto fahren?",
          "Gib dir nach dem Aufwachen ein paar Minuten, bevor du fährst oder etwas tust, das volle "
          "Aufmerksamkeit braucht. Wenn du tagsüber oft sehr müde bist, sprich mit einem Arzt."),
+    ],
+}
+
+
+# ------------------------------------- Stage fright, exams, overthinking ----
+# Added 2026-11-30. Fear of flying and procrastination were left out on purpose: `fear` already
+# targets flying (title, desc, FAQ) and `motivation` already targets procrastination, so a second
+# page would compete with the first for the same queries. Stage fright and exams lean on the app's
+# "Stage fright" journey, which takes an exam or a talk and a date.
+
+EN["themes"]["stage_fright"] = {
+    "slug": "stage-fright",
+    "nav": "Stage fright",
+    "card": "Walk up to the microphone having already done it calmly.",
+    "title": "Self-Hypnosis for Stage Fright and Public Speaking | Onira",
+    "desc": "Guided self-hypnosis for stage fright: the talk, the speech or the performance, rehearsed "
+            "calmly in a session written around your date. Free, can run offline.",
+    "h1": "Self-hypnosis for stage fright and public speaking",
+    "lede": "A session for the days before you speak or perform: the dry mouth, the shaking hands, the "
+            "fear that your mind will go blank, rehearsed until the moment feels familiar.",
+    "why_title": "Why rehearsing in a calm state helps with stage fright",
+    "why": [
+        "Stage fright is the body getting ready for a threat that is really an audience. The heart "
+        "speeds up, the voice tightens, attention turns to the shaking and the blushing, and that is "
+        "exactly what makes the words harder to find. Knowing the material well rarely switches the "
+        "reaction off.",
+        "A session works on the reaction rather than on the speech. Once you are settled, it walks you "
+        "through the moment in detail: the minutes before, the first sentence, the faces in the room, a "
+        "pause that is not a disaster. Rehearsed calmly a few times, the real moment stops being the "
+        "first time.",
+    ],
+    "works_on": [
+        "The physical signs of nerves: a racing heart, shaky hands, a tight voice.",
+        "The fear of going blank, rehearsed as a pause you come back from.",
+        "The feeling of being judged, so the audience becomes people again rather than a verdict.",
+        "Your own date, if you type it in: a wedding speech, a pitch, a recital, an oral exam.",
+    ],
+    "expect": "Sessions run roughly 15 to 30 minutes and end by bringing you back to full alertness, so "
+              "they fit the evening before as well as the morning itself. If the date is weeks away, the "
+              "Stage fright journey in the app spreads a series of sessions over the time left.",
+    "faq": [
+        ("Will it stop me being nervous altogether?",
+         "No, and that is not the goal. Some nerves come with anything that matters to you. A session "
+         "aims at nerves you can still speak through, rather than nerves that take over."),
+        ("When should I listen before a talk?",
+         "The evening before and the morning of. Right before you go on, a full session is too long: "
+         "use the anchor it leaves you with, a word or a gesture, instead."),
+        ("How is this different from the confidence page?",
+         "[Confidence](/hypnosis/confidence/) is broader: speaking up, meeting people, everyday "
+         "situations. This page is about one moment in front of others, and the session is written "
+         "around that date."),
+        ("Does what I type leave my phone?",
+         "Not [if your phone can run the model](/guides/which-phones-can-run-onira-offline/): the "
+         "session is then written on the phone itself. Otherwise Onira Cloud writes it, only with your "
+         "consent, and does not keep the text."),
+    ],
+}
+
+FR["themes"]["stage_fright"] = {
+    "slug": "trac-prise-de-parole",
+    "nav": "Trac",
+    "card": "Arriver au micro en l'ayant déjà vécu, au calme.",
+    "title": "Auto-hypnose pour le trac et la prise de parole | Onira",
+    "desc": "Auto-hypnose guidée contre le trac : l'exposé, le discours ou la scène, répétés au calme "
+            "dans une séance écrite pour votre date. Gratuit, possible hors ligne.",
+    "h1": "Auto-hypnose pour le trac et la peur de parler en public",
+    "lede": "Une séance pour les jours qui précèdent une prise de parole ou une scène : la bouche sèche, "
+            "les mains qui tremblent, la peur du trou noir, répétés jusqu'à ce que le moment devienne "
+            "familier.",
+    "why_title": "Pourquoi répéter au calme aide contre le trac",
+    "why": [
+        "Le trac, c'est le corps qui se prépare à une menace qui n'est en fait qu'un public. Le cœur "
+        "accélère, la voix se serre, l'attention file vers les tremblements et le rouge aux joues, et "
+        "c'est justement ce qui rend les mots difficiles à trouver. Bien connaître son texte suffit "
+        "rarement à couper cette réaction.",
+        "La séance travaille sur la réaction plutôt que sur le texte. Une fois que vous êtes posé, elle "
+        "vous fait traverser le moment en détail : les minutes d'avant, la première phrase, les visages "
+        "dans la salle, un silence qui n'a rien d'une catastrophe. Répété plusieurs fois au calme, le "
+        "vrai moment cesse d'être une première fois.",
+    ],
+    "works_on": [
+        "Les signes physiques du trac : le cœur qui s'emballe, les mains qui tremblent, la voix serrée.",
+        "La peur du trou noir, répétée comme une pause dont on revient.",
+        "Le regard des autres, pour que le public redevienne des personnes et non un verdict.",
+        "Votre date, si vous l'écrivez : un discours de mariage, une soutenance, un oral, un concert.",
+    ],
+    "expect": "Les séances durent environ 15 à 30 minutes et se terminent par un retour à la pleine "
+              "vigilance : elles conviennent la veille comme le matin même. Si la date est dans plusieurs "
+              "semaines, le parcours Trac de l'appli répartit une série de séances sur le temps qui reste.",
+    "faq": [
+        ("Est-ce que je n'aurai plus du tout le trac ?",
+         "Non, et ce n'est pas le but. Un peu de trac accompagne tout ce qui compte pour vous. La séance "
+         "vise un trac avec lequel on peut encore parler, plutôt qu'un trac qui prend toute la place."),
+        ("Quand l'écouter avant une prise de parole ?",
+         "La veille au soir et le matin même. Juste avant de passer, une séance entière est trop longue : "
+         "servez-vous plutôt de l'ancrage qu'elle vous laisse, un mot ou un geste."),
+        ("Quelle différence avec la confiance en soi ?",
+         "[La confiance en soi](/fr/hypnose/confiance-en-soi/) couvre plus large : oser parler, "
+         "rencontrer des gens, le quotidien. Cette page porte sur un moment précis devant les autres, et "
+         "la séance s'écrit autour de cette date."),
+        ("Ce que j'écris quitte-t-il mon téléphone ?",
+         "Non, [si votre téléphone peut faire tourner le modèle](/fr/guides/telephones-compatibles-hors-ligne/) : "
+         "la séance est alors écrite sur le téléphone lui-même. Sinon, Onira Cloud l'écrit, seulement "
+         "avec votre accord, sans conserver le texte."),
+    ],
+}
+
+ES["themes"]["stage_fright"] = {
+    "slug": "miedo-a-hablar-en-publico",
+    "nav": "Hablar en público",
+    "card": "Llegar al micrófono habiéndolo vivido ya con calma.",
+    "title": "Autohipnosis para el miedo a hablar en público | Onira",
+    "desc": "Autohipnosis guiada para el miedo escénico: la exposición, el discurso o el escenario, "
+            "ensayados con calma en una sesión escrita para tu fecha. Gratis.",
+    "h1": "Autohipnosis para el miedo escénico y hablar en público",
+    "lede": "Una sesión para los días antes de hablar o actuar: la boca seca, las manos que tiemblan, el "
+            "miedo a quedarte en blanco, ensayados hasta que el momento te resulte conocido.",
+    "why_title": "Por qué ensayar con calma ayuda con el miedo escénico",
+    "why": [
+        "El miedo escénico es el cuerpo preparándose para una amenaza que en realidad es un público. El "
+        "corazón se acelera, la voz se cierra, la atención se va al temblor y al sonrojo, y justo eso "
+        "hace que las palabras cuesten más. Saberte bien el texto rara vez apaga esa reacción.",
+        "La sesión trabaja la reacción, no el discurso. Cuando ya estás tranquilo, te lleva por el "
+        "momento con detalle: los minutos de antes, la primera frase, las caras de la sala, una pausa "
+        "que no es ningún desastre. Ensayado con calma varias veces, el momento real deja de ser la "
+        "primera vez.",
+    ],
+    "works_on": [
+        "Las señales físicas de los nervios: el corazón acelerado, las manos temblorosas, la voz tensa.",
+        "El miedo a quedarte en blanco, ensayado como una pausa de la que se vuelve.",
+        "La sensación de ser juzgado, para que el público vuelva a ser personas y no un veredicto.",
+        "Tu propia fecha, si la escribes: un discurso de boda, una defensa de tesis, una entrevista, "
+        "un concierto.",
+    ],
+    "expect": "Las sesiones duran entre 15 y 30 minutos y terminan devolviéndote a la plena alerta, así "
+              "que sirven la noche antes y la misma mañana. Si la fecha está a varias semanas, el "
+              "recorrido Nervios escénicos de la app reparte una serie de sesiones en el tiempo que queda.",
+    "faq": [
+        ("¿Dejaré de ponerme nervioso del todo?",
+         "No, y no es el objetivo. Algo de nervios acompaña a todo lo que te importa. La sesión apunta a "
+         "unos nervios con los que todavía puedes hablar, no a unos que lo ocupan todo."),
+        ("¿Cuándo escucharla antes de hablar?",
+         "La noche antes y la misma mañana. Justo antes de salir, una sesión entera es demasiado larga: "
+         "usa el ancla que te deja, una palabra o un gesto."),
+        ("¿En qué se diferencia de la confianza en uno mismo?",
+         "[La confianza en uno mismo](/es/hipnosis/confianza-en-uno-mismo/) es más amplia: atreverte a "
+         "hablar, conocer gente, el día a día. Esta página trata de un momento concreto delante de otros, "
+         "y la sesión se escribe para esa fecha."),
+        ("¿Lo que escribo sale de mi teléfono?",
+         "No, [si tu teléfono lo permite](/es/guias/telefonos-compatibles-sin-conexion/): la sesión se "
+         "escribe entonces en el propio teléfono. Si no, la escribe Onira Cloud, solo con tu permiso, y "
+         "no guarda el texto."),
+    ],
+}
+
+PT["themes"]["stage_fright"] = {
+    "slug": "medo-de-falar-em-publico",
+    "nav": "Falar em público",
+    "card": "Chegar ao microfone já tendo vivido isso com calma.",
+    "title": "Auto-hipnose para o medo de falar em público | Onira",
+    "desc": "Auto-hipnose guiada para o medo de falar em público: a apresentação, o discurso ou o palco, "
+            "ensaiados com calma em uma sessão escrita para a sua data. Grátis.",
+    "h1": "Auto-hipnose para o medo de falar em público",
+    "lede": "Uma sessão para os dias antes de falar ou se apresentar: a boca seca, as mãos tremendo, o "
+            "medo de dar um branco, ensaiados até o momento ficar familiar.",
+    "why_title": "Por que ensaiar com calma ajuda no medo de palco",
+    "why": [
+        "O medo de palco é o corpo se preparando para uma ameaça que, na verdade, é uma plateia. O "
+        "coração dispara, a voz trava, a atenção vai para o tremor e para o rosto vermelho, e é "
+        "exatamente isso que faz as palavras sumirem. Saber bem o conteúdo raramente desliga essa reação.",
+        "A sessão trabalha a reação, não o discurso. Depois que você está tranquilo, ela percorre o "
+        "momento em detalhe: os minutos antes, a primeira frase, os rostos na sala, uma pausa que não é "
+        "nenhum desastre. Ensaiado com calma algumas vezes, o momento real deixa de ser a primeira vez.",
+    ],
+    "works_on": [
+        "Os sinais físicos do nervosismo: coração acelerado, mãos tremendo, voz presa.",
+        "O medo de dar um branco, ensaiado como uma pausa da qual você volta.",
+        "A sensação de ser julgado, para que a plateia volte a ser gente, e não um veredito.",
+        "A sua data, se você escrever: um discurso de casamento, a defesa do TCC, uma entrevista, "
+        "um recital.",
+    ],
+    "expect": "As sessões duram cerca de 15 a 30 minutos e terminam trazendo você de volta ao estado de "
+              "alerta total, então servem tanto na noite anterior quanto na manhã do dia. Se a data está a "
+              "algumas semanas, a jornada Medo de palco do app distribui uma série de sessões pelo tempo "
+              "que falta.",
+    "faq": [
+        ("Vou parar de ficar nervoso de vez?",
+         "Não, e esse não é o objetivo. Um pouco de nervosismo acompanha tudo o que importa para você. A "
+         "sessão mira um nervosismo com o qual você ainda consegue falar, e não um que toma conta de tudo."),
+        ("Quando ouvir antes de uma apresentação?",
+         "Na noite anterior e na manhã do dia. Logo antes de entrar, uma sessão inteira é longa demais: "
+         "use a âncora que ela deixa, uma palavra ou um gesto."),
+        ("Qual a diferença para a página de confiança?",
+         "[A confiança](/pt/hipnose/autoconfianca/) é mais ampla: se posicionar, conhecer pessoas, o dia "
+         "a dia. Esta página trata de um momento específico diante dos outros, e a sessão é escrita para "
+         "essa data."),
+        ("O que eu escrevo sai do meu celular?",
+         "Não, [se o seu celular roda o modelo](/pt/guias/celulares-compativeis-offline/): a sessão é "
+         "escrita no próprio aparelho. Se não, o Onira Cloud escreve a sessão, só com a sua autorização, "
+         "e não guarda o texto."),
+    ],
+}
+
+DE["themes"]["stage_fright"] = {
+    "slug": "lampenfieber",
+    "nav": "Lampenfieber",
+    "card": "Ans Mikrofon treten, nachdem du es schon in Ruhe erlebt hast.",
+    "title": "Selbsthypnose gegen Lampenfieber und Redeangst | Onira",
+    "desc": "Geführte Selbsthypnose gegen Lampenfieber: Vortrag, Rede oder Auftritt, in Ruhe geprobt in "
+            "einer Sitzung, die für deinen Termin geschrieben wird. Kostenlos.",
+    "h1": "Selbsthypnose gegen Lampenfieber und Angst vor dem Reden",
+    "lede": "Eine Sitzung für die Tage vor dem Vortrag oder dem Auftritt: der trockene Mund, die "
+            "zitternden Hände, die Angst vor dem Blackout, so lange geprobt, bis der Moment vertraut wirkt.",
+    "why_title": "Warum ruhiges Proben gegen Lampenfieber hilft",
+    "why": [
+        "Lampenfieber ist der Körper, der sich auf eine Bedrohung vorbereitet, die in Wahrheit ein "
+        "Publikum ist. Das Herz rast, die Stimme wird eng, die Aufmerksamkeit wandert zum Zittern und zum "
+        "Erröten, und genau das macht es schwer, die Worte zu finden. Den Text gut zu können, schaltet "
+        "diese Reaktion selten ab.",
+        "Die Sitzung arbeitet an der Reaktion, nicht an der Rede. Sobald du zur Ruhe gekommen bist, "
+        "führt sie dich genau durch den Moment: die Minuten davor, den ersten Satz, die Gesichter im "
+        "Raum, eine Pause, die keine Katastrophe ist. Ein paar Mal in Ruhe geprobt, ist der echte Moment "
+        "nicht mehr das erste Mal.",
+    ],
+    "works_on": [
+        "Die körperlichen Zeichen der Nervosität: Herzklopfen, zitternde Hände, eine enge Stimme.",
+        "Die Angst vor dem Blackout, geprobt als Pause, aus der du wieder herausfindest.",
+        "Das Gefühl, bewertet zu werden, damit das Publikum wieder aus Menschen besteht statt aus einem "
+        "Urteil.",
+        "Deinen Termin, wenn du ihn eingibst: eine Hochzeitsrede, eine Präsentation im Job, ein "
+        "Vorspiel, eine mündliche Prüfung.",
+    ],
+    "expect": "Sitzungen dauern etwa 15 bis 30 Minuten und enden mit einer Rückkehr zur vollen Wachheit, "
+              "sie passen also zum Vorabend wie zum Morgen selbst. Liegt der Termin noch Wochen entfernt, "
+              "verteilt das Programm Lampenfieber in der App eine Reihe von Sitzungen über die "
+              "verbleibende Zeit.",
+    "faq": [
+        ("Bin ich danach gar nicht mehr nervös?",
+         "Nein, und das ist auch nicht das Ziel. Etwas Nervosität gehört zu allem, was dir wichtig ist. "
+         "Die Sitzung zielt auf eine Nervosität, mit der du noch sprechen kannst, nicht auf eine, die "
+         "alles übernimmt."),
+        ("Wann höre ich sie vor einem Auftritt?",
+         "Am Vorabend und am Morgen selbst. Direkt vor dem Auftritt ist eine ganze Sitzung zu lang: "
+         "Nutze dann den Anker, den sie dir mitgibt, ein Wort oder eine Geste."),
+        ("Was ist der Unterschied zum Selbstvertrauen?",
+         "[Selbstvertrauen](/de/hypnose/selbstbewusstsein/) ist breiter: sich trauen, etwas zu sagen, "
+         "Menschen kennenlernen, der Alltag. Hier geht es um einen bestimmten Moment vor anderen, und die "
+         "Sitzung wird um diesen Termin herum geschrieben."),
+        ("Verlässt das, was ich eingebe, mein Handy?",
+         "Nein, [wenn dein Handy das Modell ausführen kann](/de/ratgeber/kompatible-handys-offline/): "
+         "Dann wird die Sitzung auf dem Handy selbst geschrieben. Sonst schreibt sie Onira Cloud, nur mit "
+         "deiner Zustimmung, und speichert den Text nicht."),
+    ],
+}
+
+EN["themes"]["exams"] = {
+    "slug": "exam-anxiety",
+    "nav": "Exams",
+    "card": "Walk into the exam room with a clear head.",
+    "title": "Self-Hypnosis for Exam Anxiety and Test Nerves | Onira",
+    "desc": "Guided self-hypnosis for exam stress: calmer revision evenings, sleep the night before, a "
+            "clear head on the day. Written around your own exam. Free.",
+    "h1": "Self-hypnosis for exam anxiety",
+    "lede": "A session for exam season: the revision evenings that never feel like enough, the night "
+            "before, and the morning your stomach knots on the way in.",
+    "why_title": "Why exam nerves get in the way of what you know",
+    "why": [
+        "Most people who go blank in an exam knew the answer the day before. Stress narrows attention "
+        "onto the clock, the person next to you and the fear of failing, and what you revised gets "
+        "harder to reach. The blank is a problem of state far more often than a problem of knowledge.",
+        "A session works on that state. It settles the body first, then rehearses the day step by step: "
+        "arriving, sitting down, turning the paper over, starting with a question you can answer. "
+        "Rehearsed calmly, the morning of the exam feels like something you have already been through.",
+    ],
+    "works_on": [
+        "Revision evenings that run on worry rather than work.",
+        "Sleep the night before, when the mind keeps checking what it might have forgotten.",
+        "The moment of going blank, rehearsed as a pause you come back from.",
+        "Your own exam, if you type it in: finals, a driving test, an oral, a professional certification.",
+    ],
+    "expect": "Sessions run roughly 15 to 30 minutes and end by bringing you back to full alertness, so "
+              "they fit before a revision block or on the morning of the exam. If the exam is weeks away, "
+              "the app's Stage fright journey can be set for an exam and spreads several sessions over "
+              "the time left.",
+    "faq": [
+        ("Will it help me remember more?",
+         "It adds nothing you have not studied. What it can do is lower the stress that makes revised "
+         "material hard to reach. For the studying itself, the "
+         "[memory and learning](/hypnosis/memory-and-learning/) page is more specific."),
+        ("When is the best time to listen?",
+         "Daily during the revision weeks, then on the morning of the exam. The night before, choose a "
+         "[sleep session](/hypnosis/sleep/) instead, so it does not end by waking you up."),
+        ("What if it is much more than nerves?",
+         "If exam stress stops you sleeping for weeks, makes you skip exams or comes with panic attacks, "
+         "talk to a doctor, your school's counselling service or a psychologist. Onira is a relaxation "
+         "aid, not a treatment."),
+    ],
+}
+
+FR["themes"]["exams"] = {
+    "slug": "examens",
+    "nav": "Examens",
+    "card": "Entrer dans la salle d'examen la tête claire.",
+    "title": "Auto-hypnose pour le stress des examens | Onira",
+    "desc": "Auto-hypnose guidée contre le stress des examens : des révisions plus sereines, le sommeil la "
+            "veille, la tête claire le jour J. Écrite autour de votre examen.",
+    "h1": "Auto-hypnose pour le stress des examens",
+    "lede": "Une séance pour la période des examens : les soirs de révision qui ne semblent jamais "
+            "suffire, la veille, et le matin où le ventre se noue en chemin.",
+    "why_title": "Pourquoi le stress bloque ce que vous savez",
+    "why": [
+        "La plupart de ceux qui ont un trou à l'examen connaissaient la réponse la veille. Le stress "
+        "resserre l'attention sur l'horloge, le voisin et la peur d'échouer, et ce que vous avez révisé "
+        "devient plus difficile à atteindre. Le trou noir vient bien plus souvent de l'état dans lequel "
+        "on est que de ce qu'on sait.",
+        "La séance travaille sur cet état. Elle calme d'abord le corps, puis répète la journée étape par "
+        "étape : arriver, s'asseoir, retourner la copie, commencer par une question que vous savez "
+        "traiter. Répété au calme, le matin de l'examen ressemble à quelque chose que vous avez déjà vécu.",
+    ],
+    "works_on": [
+        "Les soirs de révision qui tournent à l'inquiétude plus qu'au travail.",
+        "Le sommeil la veille, quand l'esprit vérifie sans cesse ce qu'il aurait oublié.",
+        "Le trou noir, répété comme une pause dont on revient.",
+        "Votre examen, si vous l'écrivez : le bac, le code, un partiel, un concours, un oral.",
+    ],
+    "expect": "Les séances durent environ 15 à 30 minutes et se terminent par un retour à la pleine "
+              "vigilance : elles se placent avant une session de révision ou le matin de l'épreuve. Si "
+              "l'examen est dans plusieurs semaines, le parcours Trac de l'appli peut être réglé sur un "
+              "examen et répartit plusieurs séances jusqu'à la date.",
+    "faq": [
+        ("Est-ce que je retiendrai mieux ?",
+         "La séance n'ajoute rien que vous n'ayez pas travaillé. Elle peut en revanche faire baisser le "
+         "stress qui rend vos révisions difficiles à retrouver. Pour l'apprentissage lui-même, la page "
+         "[mémoire et révisions](/fr/hypnose/memoire-et-apprentissage/) est plus précise."),
+        ("Quand l'écouter ?",
+         "Chaque jour pendant les révisions, puis le matin de l'examen. La veille au soir, choisissez "
+         "plutôt [une séance de sommeil](/fr/hypnose/sommeil/), qui ne vous réveille pas à la fin."),
+        ("Et si c'est bien plus que du trac ?",
+         "Si le stress vous empêche de dormir depuis des semaines, vous fait manquer des épreuves ou "
+         "s'accompagne de crises d'angoisse, parlez-en à un médecin, au service de santé de votre "
+         "établissement ou à un psychologue. Onira est une aide à la détente, pas un traitement."),
+    ],
+}
+
+ES["themes"]["exams"] = {
+    "slug": "examenes",
+    "nav": "Exámenes",
+    "card": "Entrar al examen con la cabeza despejada.",
+    "title": "Autohipnosis para los nervios de los exámenes | Onira",
+    "desc": "Autohipnosis guiada para la ansiedad ante los exámenes: estudiar con más calma, dormir la "
+            "noche antes y tener la cabeza clara el día del examen. Gratis.",
+    "h1": "Autohipnosis para la ansiedad ante los exámenes",
+    "lede": "Una sesión para la época de exámenes: las tardes de estudio que nunca parecen suficientes, "
+            "la noche antes y la mañana en que se te hace un nudo en el estómago de camino.",
+    "why_title": "Por qué los nervios bloquean lo que sabes",
+    "why": [
+        "Casi todos los que se quedan en blanco en un examen sabían la respuesta el día anterior. El "
+        "estrés estrecha la atención sobre el reloj, el de al lado y el miedo a suspender, y lo que "
+        "estudiaste se vuelve más difícil de alcanzar. El bloqueo viene mucho más a menudo del estado en "
+        "que estás que de lo que sabes.",
+        "La sesión trabaja ese estado. Primero calma el cuerpo y luego ensaya el día paso a paso: "
+        "llegar, sentarte, dar la vuelta al examen, empezar por una pregunta que sabes responder. "
+        "Ensayada con calma, la mañana del examen se parece a algo que ya has vivido.",
+    ],
+    "works_on": [
+        "Las tardes de estudio que se van en preocupación más que en trabajo.",
+        "El sueño de la noche antes, cuando la mente repasa una y otra vez lo que podría haber olvidado.",
+        "El quedarse en blanco, ensayado como una pausa de la que se vuelve.",
+        "Tu propio examen, si lo escribes: selectividad, oposiciones, el teórico del carnet, un final.",
+    ],
+    "expect": "Las sesiones duran entre 15 y 30 minutos y terminan devolviéndote a la plena alerta: van "
+              "bien antes de un bloque de estudio o la mañana del examen. Si el examen está a varias "
+              "semanas, el recorrido Nervios escénicos de la app puede ajustarse a un examen y reparte "
+              "varias sesiones hasta la fecha.",
+    "faq": [
+        ("¿Me ayudará a recordar más?",
+         "No añade nada que no hayas estudiado. Lo que sí puede hacer es bajar el estrés que hace difícil "
+         "recuperar lo que estudiaste. Para el estudio en sí, la página de "
+         "[memoria y aprendizaje](/es/hipnosis/memoria-y-aprendizaje/) es más concreta."),
+        ("¿Cuándo escucharla?",
+         "Cada día durante el estudio y luego la mañana del examen. La noche antes, mejor "
+         "[una sesión para dormir](/es/hipnosis/sueno/), que no te despierta al final."),
+        ("¿Y si va mucho más allá de los nervios?",
+         "Si la ansiedad te impide dormir durante semanas, te hace faltar a exámenes o viene con ataques "
+         "de pánico, habla con un médico, con el servicio de orientación de tu centro o con un psicólogo. "
+         "Onira es una ayuda para relajarte, no un tratamiento."),
+    ],
+}
+
+PT["themes"]["exams"] = {
+    "slug": "provas-e-concursos",
+    "nav": "Provas",
+    "card": "Entrar na prova com a cabeça no lugar.",
+    "title": "Auto-hipnose para ansiedade em provas e concursos | Onira",
+    "desc": "Auto-hipnose guiada para a ansiedade de prova: estudar com mais calma, dormir na véspera e "
+            "ter a cabeça clara no dia. Escrita para a sua prova. Grátis.",
+    "h1": "Auto-hipnose para ansiedade em provas",
+    "lede": "Uma sessão para a época de provas: as noites de estudo que nunca parecem suficientes, a "
+            "véspera e a manhã em que o estômago dá um nó no caminho.",
+    "why_title": "Por que o nervosismo bloqueia o que você sabe",
+    "why": [
+        "Quase todo mundo que dá um branco na prova sabia a resposta no dia anterior. O estresse estreita "
+        "a atenção no relógio, no colega do lado e no medo de reprovar, e o que você estudou fica mais "
+        "difícil de acessar. O branco vem muito mais do estado em que você está do que do que você sabe.",
+        "A sessão trabalha esse estado. Primeiro acalma o corpo, depois ensaia o dia passo a passo: "
+        "chegar, sentar, virar a prova, começar por uma questão que você sabe responder. Ensaiada com "
+        "calma, a manhã da prova parece algo que você já viveu.",
+    ],
+    "works_on": [
+        "As noites de estudo que viram preocupação em vez de trabalho.",
+        "O sono da véspera, quando a cabeça fica conferindo o que pode ter esquecido.",
+        "O branco, ensaiado como uma pausa da qual você volta.",
+        "A sua prova, se você escrever: o ENEM, um vestibular, um concurso, a prova da autoescola.",
+    ],
+    "expect": "As sessões duram cerca de 15 a 30 minutos e terminam trazendo você de volta ao estado de "
+              "alerta total: funcionam antes de um bloco de estudo ou na manhã da prova. Se a prova está a "
+              "algumas semanas, a jornada Medo de palco do app pode ser configurada para uma prova e "
+              "distribui várias sessões até a data.",
+    "faq": [
+        ("Vou lembrar mais do conteúdo?",
+         "A sessão não acrescenta nada que você não estudou. O que ela pode fazer é baixar o estresse que "
+         "dificulta acessar o que você estudou. Para o estudo em si, a página de "
+         "[memória e aprendizado](/pt/hipnose/memoria-e-aprendizado/) é mais específica."),
+        ("Quando é melhor ouvir?",
+         "Todos os dias durante os estudos e depois na manhã da prova. Na véspera à noite, prefira "
+         "[uma sessão para dormir](/pt/hipnose/dormir/), que não te acorda no final."),
+        ("E se for muito mais do que nervosismo?",
+         "Se a ansiedade te impede de dormir há semanas, faz você faltar a provas ou vem com crises de "
+         "pânico, converse com um médico, com o apoio psicológico da sua escola ou faculdade ou com um "
+         "psicólogo. O Onira é uma ajuda para relaxar, não um tratamento."),
+    ],
+}
+
+DE["themes"]["exams"] = {
+    "slug": "pruefungsangst",
+    "nav": "Prüfungsangst",
+    "card": "Mit klarem Kopf in den Prüfungsraum gehen.",
+    "title": "Selbsthypnose gegen Prüfungsangst | Onira",
+    "desc": "Geführte Selbsthypnose gegen Prüfungsangst: ruhiger lernen, in der Nacht davor schlafen, "
+            "am Prüfungstag klar denken. Für deine Prüfung geschrieben.",
+    "h1": "Selbsthypnose gegen Prüfungsangst",
+    "lede": "Eine Sitzung für die Prüfungszeit: die Lernabende, die sich nie nach genug anfühlen, die "
+            "Nacht davor und der Morgen, an dem sich auf dem Weg der Magen zusammenzieht.",
+    "why_title": "Warum Nervosität blockiert, was du weißt",
+    "why": [
+        "Die meisten, die in einer Prüfung einen Blackout haben, kannten die Antwort am Tag davor. "
+        "Stress verengt die Aufmerksamkeit auf die Uhr, den Nachbarn und die Angst durchzufallen, und das "
+        "Gelernte wird schwerer erreichbar. Der Blackout liegt viel öfter am Zustand als am Wissen.",
+        "Die Sitzung arbeitet an diesem Zustand. Sie beruhigt zuerst den Körper und probt dann den Tag "
+        "Schritt für Schritt: ankommen, hinsetzen, das Blatt umdrehen, mit einer Frage anfangen, die du "
+        "beantworten kannst. In Ruhe geprobt, fühlt sich der Prüfungsmorgen an wie etwas, das du schon "
+        "erlebt hast.",
+    ],
+    "works_on": [
+        "Lernabende, die mehr aus Sorgen als aus Lernen bestehen.",
+        "Den Schlaf in der Nacht davor, wenn der Kopf ständig prüft, was er vergessen haben könnte.",
+        "Den Blackout, geprobt als Pause, aus der du zurückkommst.",
+        "Deine eigene Prüfung, wenn du sie eingibst: Abitur, Führerscheinprüfung, eine Klausur, das "
+        "Staatsexamen.",
+    ],
+    "expect": "Sitzungen dauern etwa 15 bis 30 Minuten und enden mit einer Rückkehr zur vollen Wachheit: "
+              "Sie passen vor eine Lerneinheit oder an den Morgen der Prüfung. Ist die Prüfung noch Wochen "
+              "entfernt, lässt sich das Programm Lampenfieber in der App auf eine Prüfung einstellen und "
+              "verteilt mehrere Sitzungen bis zum Termin.",
+    "faq": [
+        ("Kann ich mir danach mehr merken?",
+         "Die Sitzung fügt nichts hinzu, was du nicht gelernt hast. Sie kann aber den Stress senken, der "
+         "das Gelernte schwer abrufbar macht. Fürs Lernen selbst ist die Seite "
+         "[Gedächtnis und Lernen](/de/hypnose/lernen-und-gedaechtnis/) genauer."),
+        ("Wann höre ich sie am besten?",
+         "Täglich in der Lernphase und dann am Morgen der Prüfung. Am Vorabend nimm lieber "
+         "[eine Sitzung zum Einschlafen](/de/hypnose/schlafen/), die dich am Ende nicht weckt."),
+        ("Und wenn es weit mehr ist als Nervosität?",
+         "Wenn dir die Angst seit Wochen den Schlaf raubt, dich Prüfungen verpassen lässt oder mit "
+         "Panikattacken kommt, sprich mit deiner Ärztin oder deinem Arzt, der psychologischen Beratung "
+         "deiner Schule oder Uni oder einer Psychotherapeutin. Onira ist eine Entspannungshilfe, keine "
+         "Behandlung."),
+    ],
+}
+
+EN["themes"]["rumination"] = {
+    "slug": "overthinking",
+    "nav": "Overthinking",
+    "card": "Step off the loop of the same thoughts going round.",
+    "title": "Self-Hypnosis for Overthinking and Racing Thoughts | Onira",
+    "desc": "Guided self-hypnosis for overthinking: when the same thoughts loop for hours, a session gives "
+            "your attention somewhere else to rest. Free, can run offline.",
+    "h1": "Self-hypnosis for overthinking and racing thoughts",
+    "lede": "A session for when your mind replays the same conversation, the same mistake or the same "
+            "worry, and thinking about it harder only feeds the loop.",
+    "why_title": "Why you cannot think your way out of a thought loop",
+    "why": [
+        "Rumination feels like problem solving, which is why it is so hard to stop. Each pass promises "
+        "that this time the answer will come, and each pass mostly adds tension. Telling yourself to stop "
+        "thinking about it tends to bring the thought straight back.",
+        "A session does not argue with the thought. It moves your attention somewhere slower and more "
+        "physical: the weight of the body, the voice, an image that unfolds at its own pace. The thought "
+        "can still come, but it no longer fills the whole room. With practice, that shift gets easier to "
+        "make on your own.",
+    ],
+    "works_on": [
+        "The replay: a conversation, a mistake, a decision you keep reopening.",
+        "The tension that builds in the jaw, the chest and the shoulders while the mind races.",
+        "A simple way back to the present, to use when a loop starts.",
+        "Evenings, if you want the loop gone before bed: a sleep session lets you drift off at the end.",
+    ],
+    "expect": "Sessions run roughly 15 to 30 minutes. A daytime session ends by bringing you back to full "
+              "alertness; at night, a sleep session ends quietly instead. What people describe is a "
+              "stretch of quiet that gets easier to reach with regular use, not a mind that never loops "
+              "again.",
+    "faq": [
+        ("Is overthinking the same as anxiety?",
+         "They often go together, but overthinking is the loop itself: going over the past or rehearsing "
+         "the future without getting anywhere. If fear is in the foreground, the "
+         "[anxiety](/hypnosis/anxiety/) page fits better."),
+        ("What if the thoughts wake me at night?",
+         "Then a session written for the night is the right tool: see "
+         "[waking up at night](/hypnosis/waking-up-at-night/)."),
+        ("When should I talk to someone?",
+         "If the thoughts take up most of your day, keep you from sleeping for weeks, or turn dark or "
+         "hopeless, see a doctor or a psychologist. Rumination that heavy deserves more than an app, and "
+         "professional help works."),
+        ("Does what I type leave my phone?",
+         "Not [if your phone can run the model](/guides/which-phones-can-run-onira-offline/): the "
+         "session is then written on the phone itself. Otherwise Onira Cloud writes it, only with your "
+         "consent, and does not keep the text."),
+    ],
+}
+
+FR["themes"]["rumination"] = {
+    "slug": "ruminations",
+    "nav": "Ruminations",
+    "card": "Sortir de la boucle des pensées qui tournent en rond.",
+    "title": "Auto-hypnose pour arrêter de ruminer | Onira",
+    "desc": "Auto-hypnose guidée contre les ruminations : quand les mêmes pensées tournent en boucle, une "
+            "séance donne à votre attention un autre endroit où se poser.",
+    "h1": "Auto-hypnose pour arrêter de ruminer",
+    "lede": "Une séance pour quand l'esprit rejoue la même conversation, la même erreur ou la même "
+            "inquiétude, et qu'y penser plus fort ne fait que relancer la boucle.",
+    "why_title": "Pourquoi on ne sort pas d'une rumination en réfléchissant",
+    "why": [
+        "Ruminer ressemble à chercher une solution, c'est pour cela qu'il est si difficile d'arrêter. "
+        "Chaque tour promet que cette fois la réponse viendra, et chaque tour ajoute surtout de la "
+        "tension. Se dire d'arrêter d'y penser ramène en général la pensée aussitôt.",
+        "La séance ne discute pas avec la pensée. Elle déplace votre attention vers quelque chose de plus "
+        "lent et de plus physique : le poids du corps, la voix, une image qui se déroule à son rythme. La "
+        "pensée peut revenir, mais elle n'occupe plus toute la place. Avec un peu de pratique, ce "
+        "déplacement devient plus facile à faire seul.",
+    ],
+    "works_on": [
+        "Le film qui repasse : une conversation, une erreur, une décision que vous rouvrez sans cesse.",
+        "La tension qui monte dans la mâchoire, la poitrine et les épaules pendant que l'esprit s'emballe.",
+        "Un chemin simple pour revenir au présent, à utiliser quand une boucle démarre.",
+        "Le soir, si vous voulez couper la boucle avant de dormir : une séance de sommeil vous laisse "
+        "vous endormir à la fin.",
+    ],
+    "expect": "Les séances durent environ 15 à 30 minutes. En journée, la séance se termine par un retour "
+              "à la pleine vigilance ; le soir, une séance de sommeil se termine en douceur. On décrit "
+              "surtout un moment de calme plus facile à retrouver avec la pratique, pas un esprit qui ne "
+              "tournerait plus jamais en rond.",
+    "faq": [
+        ("Ruminer, est-ce de l'anxiété ?",
+         "Les deux vont souvent ensemble, mais la rumination, c'est la boucle elle-même : repasser le "
+         "passé ou répéter l'avenir sans avancer. Si c'est la peur qui domine, la page "
+         "[anxiété](/fr/hypnose/anxiete/) convient mieux."),
+        ("Et si les pensées me réveillent la nuit ?",
+         "Alors une séance écrite pour la nuit est le bon outil : voyez "
+         "[les réveils nocturnes](/fr/hypnose/reveil-nocturne/)."),
+        ("Quand en parler à quelqu'un ?",
+         "Si les pensées occupent l'essentiel de vos journées, vous empêchent de dormir depuis des "
+         "semaines ou deviennent sombres, voyez un médecin ou un psychologue. Une rumination aussi lourde "
+         "mérite mieux qu'une appli, et l'aide d'un professionnel fonctionne."),
+        ("Ce que j'écris quitte-t-il mon téléphone ?",
+         "Non, [si votre téléphone peut faire tourner le modèle](/fr/guides/telephones-compatibles-hors-ligne/) : "
+         "la séance est alors écrite sur le téléphone lui-même. Sinon, Onira Cloud l'écrit, seulement "
+         "avec votre accord, sans conserver le texte."),
+    ],
+}
+
+ES["themes"]["rumination"] = {
+    "slug": "pensar-demasiado",
+    "nav": "Pensar demasiado",
+    "card": "Salir del bucle de los mismos pensamientos dando vueltas.",
+    "title": "Autohipnosis para dejar de pensar demasiado | Onira",
+    "desc": "Autohipnosis guiada para los pensamientos repetitivos: cuando la mente da vueltas a lo mismo "
+            "sin parar, una sesión le da a tu atención otro sitio donde posarse.",
+    "h1": "Autohipnosis para dejar de darle vueltas a todo",
+    "lede": "Una sesión para cuando la mente repite la misma conversación, el mismo error o la misma "
+            "preocupación, y pensarlo más solo alimenta el bucle.",
+    "why_title": "Por qué no se sale de un bucle pensando",
+    "why": [
+        "Rumiar se parece a resolver un problema, y por eso cuesta tanto parar. Cada vuelta promete que "
+        "esta vez llegará la respuesta, y cada vuelta sobre todo añade tensión. Decirte que dejes de "
+        "pensarlo suele traer el pensamiento de vuelta enseguida.",
+        "La sesión no discute con el pensamiento. Lleva tu atención a algo más lento y más físico: el "
+        "peso del cuerpo, la voz, una imagen que se despliega a su ritmo. El pensamiento puede volver, "
+        "pero ya no ocupa todo el espacio. Con práctica, ese cambio se vuelve más fácil de hacer por tu "
+        "cuenta.",
+    ],
+    "works_on": [
+        "La escena que se repite: una conversación, un error, una decisión que vuelves a abrir una y otra vez.",
+        "La tensión que sube a la mandíbula, el pecho y los hombros mientras la mente se acelera.",
+        "Un camino sencillo de vuelta al presente, para usar cuando empieza un bucle.",
+        "La noche, si quieres cortar el bucle antes de dormir: una sesión para dormir te deja dormirte "
+        "al final.",
+    ],
+    "expect": "Las sesiones duran entre 15 y 30 minutos. De día, la sesión termina devolviéndote a la "
+              "plena alerta; de noche, una sesión para dormir termina con suavidad. Lo que se suele "
+              "describir es un rato de calma más fácil de encontrar con la práctica, no una mente que "
+              "nunca vuelva a dar vueltas.",
+    "faq": [
+        ("¿Pensar demasiado es ansiedad?",
+         "Suelen ir juntos, pero pensar demasiado es el bucle en sí: repasar el pasado o ensayar el futuro "
+         "sin avanzar. Si lo que manda es el miedo, la página de [ansiedad](/es/hipnosis/ansiedad/) "
+         "encaja mejor."),
+        ("¿Y si los pensamientos me despiertan de noche?",
+         "Entonces lo adecuado es una sesión escrita para la noche: mira "
+         "[despertares nocturnos](/es/hipnosis/despertares-nocturnos/)."),
+        ("¿Cuándo hablarlo con alguien?",
+         "Si los pensamientos ocupan casi todo tu día, no te dejan dormir durante semanas o se vuelven "
+         "oscuros, consulta a un médico o a un psicólogo. Unos pensamientos tan pesados merecen más que "
+         "una app, y la ayuda profesional funciona."),
+        ("¿Lo que escribo sale de mi teléfono?",
+         "No, [si tu teléfono lo permite](/es/guias/telefonos-compatibles-sin-conexion/): la sesión se "
+         "escribe entonces en el propio teléfono. Si no, la escribe Onira Cloud, solo con tu permiso, y "
+         "no guarda el texto."),
+    ],
+}
+
+PT["themes"]["rumination"] = {
+    "slug": "pensar-demais",
+    "nav": "Pensar demais",
+    "card": "Sair do looping dos mesmos pensamentos girando.",
+    "title": "Auto-hipnose para parar de pensar demais | Onira",
+    "desc": "Auto-hipnose guiada para pensamentos repetitivos: quando a cabeça fica girando em torno "
+            "da mesma coisa, a sessão dá à sua atenção outro lugar para pousar.",
+    "h1": "Auto-hipnose para parar de pensar demais",
+    "lede": "Uma sessão para quando a cabeça repete a mesma conversa, o mesmo erro ou a mesma "
+            "preocupação, e pensar mais só alimenta o looping.",
+    "why_title": "Por que não dá para sair de um looping pensando",
+    "why": [
+        "Remoer parece resolver um problema, e é por isso que é tão difícil parar. Cada volta promete que "
+        "agora a resposta vem, e cada volta acrescenta mais tensão do que qualquer outra coisa. Mandar a "
+        "si mesmo parar de pensar nisso costuma trazer o pensamento de volta na hora.",
+        "A sessão não discute com o pensamento. Ela leva a sua atenção para algo mais lento e mais "
+        "físico: o peso do corpo, a voz, uma imagem que se desenrola no próprio ritmo. O pensamento pode "
+        "voltar, mas já não ocupa todo o espaço. Com a prática, essa mudança fica mais fácil de fazer por "
+        "conta própria.",
+    ],
+    "works_on": [
+        "A cena que se repete: uma conversa, um erro, uma decisão que você reabre o tempo todo.",
+        "A tensão que sobe na mandíbula, no peito e nos ombros enquanto a cabeça acelera.",
+        "Um caminho simples de volta ao presente, para usar quando um looping começa.",
+        "A noite, se você quer cortar o looping antes de dormir: uma sessão para dormir deixa você "
+        "adormecer no final.",
+    ],
+    "expect": "As sessões duram cerca de 15 a 30 minutos. De dia, a sessão termina trazendo você de volta "
+              "ao estado de alerta; à noite, uma sessão para dormir termina com suavidade. O que as "
+              "pessoas descrevem é um momento de calma mais fácil de alcançar com a prática, e não uma "
+              "cabeça que nunca mais gira em falso.",
+    "faq": [
+        ("Pensar demais é ansiedade?",
+         "Os dois costumam andar juntos, mas pensar demais é o looping em si: remoer o passado ou ensaiar "
+         "o futuro sem sair do lugar. Se o que predomina é o medo, a página de "
+         "[ansiedade](/pt/hipnose/ansiedade/) é mais adequada."),
+        ("E se os pensamentos me acordam de madrugada?",
+         "Aí o certo é uma sessão escrita para a noite: veja "
+         "[acordar de madrugada](/pt/hipnose/acordar-de-madrugada/)."),
+        ("Quando conversar com alguém?",
+         "Se os pensamentos ocupam quase todo o seu dia, tiram o seu sono há semanas ou ficam sombrios, "
+         "procure um médico ou um psicólogo. Pensamentos tão pesados merecem mais do que um app, e a "
+         "ajuda profissional funciona."),
+        ("O que eu escrevo sai do meu celular?",
+         "Não, [se o seu celular roda o modelo](/pt/guias/celulares-compativeis-offline/): a sessão é "
+         "escrita no próprio aparelho. Se não, o Onira Cloud escreve a sessão, só com a sua autorização, "
+         "e não guarda o texto."),
+    ],
+}
+
+DE["themes"]["rumination"] = {
+    "slug": "gedankenkarussell",
+    "nav": "Gedankenkarussell",
+    "card": "Aus der Schleife der immer gleichen Gedanken aussteigen.",
+    "title": "Selbsthypnose gegen das Gedankenkarussell | Onira",
+    "desc": "Geführte Selbsthypnose gegen Grübeln: Wenn dieselben Gedanken stundenlang kreisen, gibt eine "
+            "Sitzung deiner Aufmerksamkeit einen anderen Ort zum Ausruhen.",
+    "h1": "Selbsthypnose gegen Grübeln und das Gedankenkarussell",
+    "lede": "Eine Sitzung für die Momente, in denen dein Kopf dasselbe Gespräch, denselben Fehler oder "
+            "dieselbe Sorge abspielt und mehr Nachdenken die Schleife nur weiter antreibt.",
+    "why_title": "Warum man sich aus einer Gedankenschleife nicht herausdenken kann",
+    "why": [
+        "Grübeln fühlt sich an wie Problemlösen, deshalb ist es so schwer aufzuhören. Jede Runde "
+        "verspricht, dass die Antwort diesmal kommt, und jede Runde bringt vor allem mehr Anspannung. Dir "
+        "selbst zu sagen, du sollst nicht mehr daran denken, holt den Gedanken meist sofort zurück.",
+        "Die Sitzung diskutiert nicht mit dem Gedanken. Sie lenkt deine Aufmerksamkeit auf etwas "
+        "Langsameres und Körperlicheres: das Gewicht des Körpers, die Stimme, ein Bild, das sich in "
+        "seinem eigenen Tempo entfaltet. Der Gedanke darf wiederkommen, aber er füllt nicht mehr den "
+        "ganzen Raum. Mit etwas Übung gelingt dir dieser Wechsel auch allein immer leichter.",
+    ],
+    "works_on": [
+        "Die Szene, die sich wiederholt: ein Gespräch, ein Fehler, eine Entscheidung, die du immer wieder "
+        "aufmachst.",
+        "Die Anspannung in Kiefer, Brust und Schultern, während der Kopf rast.",
+        "Einen einfachen Weg zurück in die Gegenwart, wenn eine Schleife anfängt.",
+        "Den Abend, wenn du das Karussell vor dem Schlafen anhalten willst: Eine Sitzung zum Einschlafen "
+        "lässt dich am Ende einschlafen.",
+    ],
+    "expect": "Sitzungen dauern etwa 15 bis 30 Minuten. Tagsüber endet die Sitzung mit einer Rückkehr zur "
+              "vollen Wachheit, abends endet eine Sitzung zum Einschlafen sanft. Die meisten beschreiben "
+              "eine ruhige Phase, die mit regelmäßiger Übung leichter erreichbar wird, keinen Kopf, der "
+              "nie wieder kreist.",
+    "faq": [
+        ("Ist Grübeln dasselbe wie Angst?",
+         "Beides kommt oft zusammen, aber Grübeln ist die Schleife selbst: Vergangenes durchkauen oder die "
+         "Zukunft durchspielen, ohne voranzukommen. Steht die Angst im Vordergrund, passt die Seite "
+         "[Angst](/de/hypnose/angst/) besser."),
+        ("Und wenn mich die Gedanken nachts wecken?",
+         "Dann ist eine Sitzung für die Nacht das richtige Werkzeug: siehe "
+         "[nächtliches Aufwachen](/de/hypnose/naechtliches-aufwachen/)."),
+        ("Wann sollte ich mit jemandem sprechen?",
+         "Wenn die Gedanken den größten Teil deines Tages einnehmen, dir seit Wochen den Schlaf rauben "
+         "oder düster werden, wende dich an eine Ärztin, einen Arzt oder eine Psychotherapeutin. So "
+         "schweres Grübeln verdient mehr als eine App, und professionelle Hilfe wirkt."),
+        ("Verlässt das, was ich eingebe, mein Handy?",
+         "Nein, [wenn dein Handy das Modell ausführen kann](/de/ratgeber/kompatible-handys-offline/): "
+         "Dann wird die Sitzung auf dem Handy selbst geschrieben. Sonst schreibt sie Onira Cloud, nur mit "
+         "deiner Zustimmung, und speichert den Text nicht."),
     ],
 }
 
