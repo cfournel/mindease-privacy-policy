@@ -1476,8 +1476,8 @@ PT = {'code': 'pt',
                                        'rows': [['Grátis',
                                                  'Sessões personalizadas sem créditos e sem limite, um anúncio '
                                                  'enquanto cada uma é preparada',
-                                                 '25 créditos, depois mais 15 por semana (1 crédito ≈ 1 min de áudio); '
-                                                 'sessões rápidas ilimitadas de 30 s a 5 min',
+                                                 '25 créditos, depois recarga até 15 por semana (1 crédito ≈ 1 min de '
+                                                 'áudio); sessões rápidas de 30 s a 5 min',
                                                  '2 sessões novas por dia, no máximo 20 min, guardadas por 60 dias',
                                                  'Mais de 300 sessões prontas; 60 créditos no cadastro para sessões '
                                                  'personalizadas'],
@@ -1511,11 +1511,12 @@ PT = {'code': 'pt',
                                                 ['Pago',
                                                  'Compra única remove os anúncios; Onira Cloud: um anúncio por sessão '
                                                  'ou assinatura opcional',
-                                                 'US$ 6,99/semana, US$ 19,99/mês ou US$ 99,99/ano (aumento anunciado '
-                                                 'para novos assinantes em 1º de dezembro de 2026)',
+                                                 'US$ 6,99/semana, US$ 19,99/mês ou US$ 99,99/ano (para novos '
+                                                 'assinantes a partir de 2 de dezembro de 2026: US$ 29,99/mês e US$ '
+                                                 '199,99/ano)',
                                                  'Pro: £ 14,99/mês (5 sessões por dia, até 45 min)',
                                                  'Pro: US$ 12,99/mês (240 créditos) ou US$ 99,99/ano']],
-                                       'caption': 'Conferido em 22 de novembro de 2026 nos sites do Hypnothera, do '
+                                       'caption': 'Conferido em 1º de dezembro de 2026 nos sites do Hypnothera, do '
                                                   'InTheMoment e do Hypnova. Os preços nas lojas variam por país.'},
                              'sections': [('Como comparamos',
                                            ['Ficamos com os apps que escrevem uma sessão a partir das suas palavras, '
@@ -1587,8 +1588,8 @@ PT = {'code': 'pt',
                                         'rows': [['Grátis',
                                                   'Sessões personalizadas sem créditos e sem limite, um anúncio '
                                                   'enquanto cada uma é preparada',
-                                                  '25 créditos, depois mais 15 por semana (1 crédito ≈ 1 min de '
-                                                  'áudio); sessões rápidas ilimitadas de 30 s a 5 min'],
+                                                  '25 créditos, depois recarga até 15 por semana (1 crédito ≈ 1 min de '
+                                                  'áudio); sessões rápidas de 30 s a 5 min'],
                                                  ['Conta', 'Nenhuma', 'Sim (um teste de 5 min sem conta)'],
                                                  ['Onde a sessão é escrita',
                                                   'No celular [se ele roda o '
@@ -1605,9 +1606,10 @@ PT = {'code': 'pt',
                                                  ['Pago',
                                                   'Compra única remove os anúncios; Onira Cloud: um anúncio por sessão '
                                                   'ou assinatura opcional',
-                                                  'US$ 6,99/semana, US$ 19,99/mês ou US$ 99,99/ano (aumento anunciado '
-                                                  'para novos assinantes em 1º de dezembro de 2026)']],
-                                        'caption': 'Conferido em 22 de novembro de 2026 no site do Hypnothera. Página '
+                                                  'US$ 6,99/semana, US$ 19,99/mês ou US$ 99,99/ano (para novos '
+                                                  'assinantes a partir de 2 de dezembro de 2026: US$ 29,99/mês e US$ '
+                                                  '199,99/ano)']],
+                                        'caption': 'Conferido em 1º de dezembro de 2026 no site do Hypnothera. Página '
                                                    'publicada pelo Onira.'},
                               'sections': [('Escolha o Onira se…',
                                             [],
@@ -1626,9 +1628,9 @@ PT = {'code': 'pt',
                                              'completa](/pt/guias/melhores-apps-de-hipnose-com-ia/).'],
                                             [])],
                               'faq': [('O Hypnothera é grátis?',
-                                       'Em parte: uma conta grátis recebe 25 créditos, depois mais 15 por semana '
-                                       '(cerca de um minuto de áudio por crédito), além de sessões rápidas ilimitadas '
-                                       'de 30 segundos a 5 minutos, segundo o site em 22 de novembro de 2026.'),
+                                       'Em parte: uma conta grátis recebe 25 créditos, depois recarga até 15 por '
+                                       'semana (cerca de um minuto de áudio por crédito), além de sessões rápidas de '
+                                       '30 segundos a 5 minutos, segundo o site em 1º de dezembro de 2026.'),
                                       ('Preciso de conta no Onira?',
                                        'Não, nem para as sessões personalizadas nem para as prontas.')],
                               'slug': 'onira-ou-hypnothera'},
@@ -1668,7 +1670,7 @@ PT = {'code': 'pt',
                                                    'Compra única remove os anúncios; Onira Cloud: um anúncio por '
                                                    'sessão ou assinatura opcional',
                                                    'Pro: £ 14,99/mês (5 sessões por dia, até 45 min)']],
-                                         'caption': 'Conferido em 22 de novembro de 2026 no site do InTheMoment. '
+                                         'caption': 'Conferido em 1º de dezembro de 2026 no site do InTheMoment. '
                                                     'Página publicada pelo Onira.'},
                                'sections': [('Escolha o Onira se…',
                                              [],
@@ -1686,7 +1688,7 @@ PT = {'code': 'pt',
                                              [])],
                                'faq': [('O InTheMoment é grátis?',
                                         'Em parte: o plano grátis permite criar duas sessões novas por dia, de até 20 '
-                                        'minutos, guardadas por 60 dias, segundo o site em 22 de novembro de 2026.'),
+                                        'minutos, guardadas por 60 dias, segundo o site em 1º de dezembro de 2026.'),
                                        ('O Onira limita o número de sessões?',
                                         'Não. Cada sessão personalizada vem com um anúncio, que uma compra única '
                                         'remove; não há créditos nem limite diário.')],
@@ -1727,7 +1729,7 @@ PT = {'code': 'pt',
                                                'Compra única remove os anúncios; Onira Cloud: um anúncio por sessão ou '
                                                'assinatura opcional',
                                                'Pro: US$ 12,99/mês (240 créditos) ou US$ 99,99/ano']],
-                                     'caption': 'Conferido em 22 de novembro de 2026 no site do Hypnova. Página '
+                                     'caption': 'Conferido em 1º de dezembro de 2026 no site do Hypnova. Página '
                                                 'publicada pelo Onira.'},
                            'sections': [('Escolha o Onira se…',
                                          [],
@@ -1747,7 +1749,7 @@ PT = {'code': 'pt',
                            'faq': [('O Hypnova é grátis?',
                                     'As mais de 300 sessões prontas são grátis. As personalizadas usam créditos, '
                                     'contados por minuto de áudio: 60 no cadastro, 240 por mês com o Pro, segundo o '
-                                    'site em 22 de novembro de 2026.'),
+                                    'site em 1º de dezembro de 2026.'),
                                    ('O Onira tem sessões prontas?',
                                     'Sim, para cada tema, tocando sem enviar nada; mas a ideia dele é escrever a '
                                     'sessão a partir do que você conta.')],
@@ -3319,8 +3321,8 @@ DE = {'code': 'de',
                                        'rows': [['Kostenlos',
                                                  'Persönliche Sitzungen ohne Credits und ohne Limit, eine Werbung, '
                                                  'während jede vorbereitet wird',
-                                                 '25 Credits, dann jede Woche 15 weitere (1 Credit ≈ 1 Min. Audio); '
-                                                 'unbegrenzte Kurz-Sitzungen von 30 s bis 5 Min.',
+                                                 '25 Credits, dann jede Woche auf 15 aufgefüllt (1 Credit ≈ 1 Min. '
+                                                 'Audio); Kurz-Sitzungen von 30 s bis 5 Min.',
                                                  '2 neue Sitzungen pro Tag, höchstens 20 Min., 60 Tage gespeichert',
                                                  'Über 300 fertige Sitzungen; 60 Credits bei der Anmeldung für '
                                                  'persönliche Sitzungen'],
@@ -3354,11 +3356,11 @@ DE = {'code': 'de',
                                                 ['Kostenpflichtig',
                                                  'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro '
                                                  'Sitzung oder optionales Abo',
-                                                 '6,99 $/Woche, 19,99 $/Monat oder 99,99 $/Jahr (Preiserhöhung für '
-                                                 'Neukunden zum 1. Dezember 2026 angekündigt)',
+                                                 '6,99 $/Woche, 19,99 $/Monat oder 99,99 $/Jahr (für Neukunden ab 2. '
+                                                 'Dezember 2026: 29,99 $/Monat und 199,99 $/Jahr)',
                                                  'Pro: 14,99 £/Monat (5 Sitzungen pro Tag, bis 45 Min.)',
                                                  'Pro: 12,99 $/Monat (240 Credits) oder 99,99 $/Jahr']],
-                                       'caption': 'Geprüft am 22. November 2026 auf den Websites von Hypnothera, '
+                                       'caption': 'Geprüft am 1. Dezember 2026 auf den Websites von Hypnothera, '
                                                   'InTheMoment und Hypnova. Die Preise in den Stores variieren je nach '
                                                   'Land.'},
                              'sections': [('Wie wir verglichen haben',
@@ -3432,8 +3434,8 @@ DE = {'code': 'de',
                                         'rows': [['Kostenlos',
                                                   'Persönliche Sitzungen ohne Credits und ohne Limit, eine Werbung, '
                                                   'während jede vorbereitet wird',
-                                                  '25 Credits, dann jede Woche 15 weitere (1 Credit ≈ 1 Min. Audio); '
-                                                  'unbegrenzte Kurz-Sitzungen von 30 s bis 5 Min.'],
+                                                  '25 Credits, dann jede Woche auf 15 aufgefüllt (1 Credit ≈ 1 Min. '
+                                                  'Audio); Kurz-Sitzungen von 30 s bis 5 Min.'],
                                                  ['Konto', 'Keins', 'Ja (5 Min. Test ohne Konto)'],
                                                  ['Wo die Sitzung geschrieben wird',
                                                   'Auf dem Handy, [wenn es das Modell ausführen '
@@ -3450,9 +3452,9 @@ DE = {'code': 'de',
                                                  ['Kostenpflichtig',
                                                   'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro '
                                                   'Sitzung oder optionales Abo',
-                                                  '6,99 $/Woche, 19,99 $/Monat oder 99,99 $/Jahr (Preiserhöhung für '
-                                                  'Neukunden zum 1. Dezember 2026 angekündigt)']],
-                                        'caption': 'Geprüft am 22. November 2026 auf der Website von Hypnothera. Seite '
+                                                  '6,99 $/Woche, 19,99 $/Monat oder 99,99 $/Jahr (für Neukunden ab 2. '
+                                                  'Dezember 2026: 29,99 $/Monat und 199,99 $/Jahr)']],
+                                        'caption': 'Geprüft am 1. Dezember 2026 auf der Website von Hypnothera. Seite '
                                                    'von Onira veröffentlicht.'},
                               'sections': [('Nimm Onira, wenn…',
                                             [],
@@ -3472,9 +3474,9 @@ DE = {'code': 'de',
                                              'Vergleich](/de/ratgeber/beste-ki-hypnose-apps/).'],
                                             [])],
                               'faq': [('Ist Hypnothera kostenlos?',
-                                       'Teilweise: Ein kostenloses Konto bekommt 25 Credits, dann jede Woche 15 '
-                                       'weitere (etwa eine Minute Audio pro Credit), dazu unbegrenzte Kurz-Sitzungen '
-                                       'von 30 Sekunden bis 5 Minuten, laut Website am 22. November 2026.'),
+                                       'Teilweise: Ein kostenloses Konto bekommt 25 Credits, dann jede Woche auf 15 '
+                                       'aufgefüllt (etwa eine Minute Audio pro Credit), dazu Kurz-Sitzungen von 30 '
+                                       'Sekunden bis 5 Minuten, laut Website am 1. Dezember 2026.'),
                                       ('Brauche ich für Onira ein Konto?',
                                        'Nein, weder für persönliche noch für fertige Sitzungen.')],
                               'slug': 'onira-oder-hypnothera'},
@@ -3515,7 +3517,7 @@ DE = {'code': 'de',
                                                    'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro '
                                                    'Sitzung oder optionales Abo',
                                                    'Pro: 14,99 £/Monat (5 Sitzungen pro Tag, bis 45 Min.)']],
-                                         'caption': 'Geprüft am 22. November 2026 auf der Website von InTheMoment. '
+                                         'caption': 'Geprüft am 1. Dezember 2026 auf der Website von InTheMoment. '
                                                     'Seite von Onira veröffentlicht.'},
                                'sections': [('Nimm Onira, wenn…',
                                              [],
@@ -3533,8 +3535,8 @@ DE = {'code': 'de',
                                              [])],
                                'faq': [('Ist InTheMoment kostenlos?',
                                         'Teilweise: Mit dem Gratis-Plan kannst du zwei neue Sitzungen pro Tag '
-                                        'erstellen, bis zu 20 Minuten lang, 60 Tage gespeichert, laut Website am 22. '
-                                        'November 2026.'),
+                                        'erstellen, bis zu 20 Minuten lang, 60 Tage gespeichert, laut Website am 1. '
+                                        'Dezember 2026.'),
                                        ('Begrenzt Onira die Zahl der Sitzungen?',
                                         'Nein. Jede persönliche Sitzung kommt mit einer Werbung, die ein Einmalkauf '
                                         'entfernt; es gibt keine Credits und kein Tageslimit.')],
@@ -3575,7 +3577,7 @@ DE = {'code': 'de',
                                                'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro Sitzung '
                                                'oder optionales Abo',
                                                'Pro: 12,99 $/Monat (240 Credits) oder 99,99 $/Jahr']],
-                                     'caption': 'Geprüft am 22. November 2026 auf der Website von Hypnova. Seite von '
+                                     'caption': 'Geprüft am 1. Dezember 2026 auf der Website von Hypnova. Seite von '
                                                 'Onira veröffentlicht.'},
                            'sections': [('Nimm Onira, wenn…',
                                          [],
@@ -3595,7 +3597,7 @@ DE = {'code': 'de',
                            'faq': [('Ist Hypnova kostenlos?',
                                     'Die über 300 fertigen Sitzungen sind kostenlos. Persönliche Sitzungen kosten '
                                     'Credits, pro Minute Audio gezählt: 60 bei der Anmeldung, 240 im Monat mit Pro, '
-                                    'laut Website am 22. November 2026.'),
+                                    'laut Website am 1. Dezember 2026.'),
                                    ('Hat Onira fertige Sitzungen?',
                                     'Ja, für jedes Thema, und sie laufen, ohne etwas zu senden; aber die Idee ist, die '
                                     'Sitzung aus dem zu schreiben, was du erzählst.')],

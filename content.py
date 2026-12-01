@@ -4603,7 +4603,7 @@ from content_ptde import PT, DE  # noqa: E402
 # Re-check those facts before touching the date.
 GUIDES += ["phones", "best_ai_apps", "vs_hypnothera", "vs_inthemoment", "vs_hypnova"]
 
-COMPARED_ON = {"en": "November 22, 2026", "fr": "22 novembre 2026", "es": "22 de noviembre de 2026"}
+COMPARED_ON = {"en": "December 1, 2026", "fr": "1er décembre 2026", "es": "1 de diciembre de 2026"}
 
 EN["ui"]["updated_label"] = "Updated"
 FR["ui"]["updated_label"] = "Mis à jour le"
@@ -4878,7 +4878,7 @@ ES["guides"]["phones"] = {
 
 # -------------------------------------------------------- comparison pages ----
 #
-# Facts checked on 2026-11-22 on each publisher's own pages:
+# Facts checked on 2026-11-22, re-checked on 2026-12-01, on each publisher's own pages:
 #   Hypnothera  hypnothera.ai (home, /pricing, /best/free-hypnosis-apps), App Store listing
 #   InTheMoment inthemoment.app (home: plans and FAQ)
 #   Hypnova     hypnova.ai (/llms.txt, /pricing)
@@ -4911,10 +4911,10 @@ FR["guides"]["best_ai_apps"] = {
              "Aucun", "Sur le téléphone [s'il le permet](/fr/guides/telephones-compatibles-hors-ligne/), sinon Onira Cloud avec votre accord",
              "Oui, écriture comprise, sur un téléphone compatible", "Android",
              "Français, anglais, espagnol, portugais, allemand", "Achat unique pour retirer la pub ; Onira Cloud : une pub par séance ou abonnement facultatif"],
-            ["Hypnothera", "25 crédits puis recharge à 15 par semaine (1 crédit ≈ 1 min d'audio), séances rapides de 30 s à 5 min illimitées",
+            ["Hypnothera", "25 crédits puis recharge à 15 par semaine (1 crédit ≈ 1 min d'audio), séances rapides de 30 s à 5 min",
              "Oui (un essai de 5 min sans compte)", "Sur leurs serveurs",
              "Téléchargement des séances avec un abonnement", "iOS, Android, web",
-             "14 langues", "6,99 $/semaine, 19,99 $/mois ou 99,99 $/an (hausse annoncée pour les nouveaux abonnés au 1er décembre 2026)"],
+             "14 langues", "6,99 $/semaine, 19,99 $/mois ou 99,99 $/an (pour les nouveaux abonnés à partir du 2 décembre 2026 : 29,99 $/mois et 199,99 $/an)"],
             ["InTheMoment", "2 nouvelles séances par jour, 20 min maximum, gardées 60 jours",
              "Oui", "Sur leurs serveurs", "Téléchargement des séances avec Pro",
              "iOS, Android, web", "18 langues avec Pro", "Pro : 14,99 £/mois"],
@@ -4922,7 +4922,7 @@ FR["guides"]["best_ai_apps"] = {
              "Oui, pour les crédits", "Sur leurs serveurs", "Non précisé",
              "iOS, Android, web", "Non précisé", "Pro : 12,99 $/mois ou 99,99 $/an"],
         ],
-        "caption": "Vérifié le 22 novembre 2026 sur les sites de Hypnothera, InTheMoment et "
+        "caption": "Vérifié le 1er décembre 2026 sur les sites de Hypnothera, InTheMoment et "
                    "Hypnova. Les prix en boutique varient selon le pays.",
     },
     "sections": [
@@ -5006,10 +5006,10 @@ ES["guides"]["best_ai_apps"] = {
              "Ninguna", "En el teléfono [si lo permite](/es/guias/telefonos-compatibles-sin-conexion/); si no, Onira Cloud con tu permiso",
              "Sí, escritura incluida, en un teléfono compatible", "Android",
              "Español, inglés, francés, portugués, alemán", "Compra única para quitar los anuncios; Onira Cloud: un anuncio por sesión o suscripción opcional"],
-            ["Hypnothera", "25 créditos y recarga a 15 cada semana (1 crédito ≈ 1 min de audio), sesiones rápidas de 30 s a 5 min ilimitadas",
+            ["Hypnothera", "25 créditos y recarga a 15 cada semana (1 crédito ≈ 1 min de audio), sesiones rápidas de 30 s a 5 min",
              "Sí (una prueba de 5 min sin cuenta)", "En sus servidores",
              "Descarga de sesiones con suscripción", "iOS, Android, web",
-             "14 idiomas", "6,99 $/semana, 19,99 $/mes o 99,99 $/año (subida anunciada para nuevos suscriptores el 1 de diciembre de 2026)"],
+             "14 idiomas", "6,99 $/semana, 19,99 $/mes o 99,99 $/año (para nuevos suscriptores desde el 2 de diciembre de 2026: 29,99 $/mes y 199,99 $/año)"],
             ["InTheMoment", "2 sesiones nuevas al día, 20 min como máximo, guardadas 60 días",
              "Sí", "En sus servidores", "Descarga de sesiones con Pro",
              "iOS, Android, web", "18 idiomas con Pro", "Pro: 14,99 £/mes"],
@@ -5017,7 +5017,7 @@ ES["guides"]["best_ai_apps"] = {
              "Sí, para los créditos", "En sus servidores", "No indicado",
              "iOS, Android, web", "No indicado", "Pro: 12,99 $/mes o 99,99 $/año"],
         ],
-        "caption": "Comprobado el 22 de noviembre de 2026 en las webs de Hypnothera, InTheMoment "
+        "caption": "Comprobado el 1 de diciembre de 2026 en las webs de Hypnothera, InTheMoment "
                    "e Hypnova. Los precios en las tiendas cambian según el país.",
     },
     "sections": [
@@ -5149,14 +5149,14 @@ COMMON = {"rows_fr": ROWS_FR, "rows_es": ROWS_ES, "onira_fr": ONIRA_FR, "onira_e
 
 VS = {
     "vs_hypnothera": ("Hypnothera", "onira-ou-hypnothera", "onira-o-hypnothera", dict(COMMON,
-        rival_fr=["25 crédits puis recharge à 15 par semaine (1 crédit ≈ 1 min d'audio), séances rapides de 30 s à 5 min illimitées",
+        rival_fr=["25 crédits puis recharge à 15 par semaine (1 crédit ≈ 1 min d'audio), séances rapides de 30 s à 5 min",
                   "Oui (un essai de 5 min sans compte)", "Sur leurs serveurs",
                   "Téléchargement des séances avec un abonnement", "iOS, Android, web",
-                  "14 langues, plus de 100 voix", "6,99 $/semaine, 19,99 $/mois ou 99,99 $/an (hausse annoncée pour les nouveaux abonnés au 1er décembre 2026)"],
-        rival_es=["25 créditos y recarga a 15 cada semana (1 crédito ≈ 1 min de audio), sesiones rápidas de 30 s a 5 min ilimitadas",
+                  "14 langues, plus de 100 voix", "6,99 $/semaine, 19,99 $/mois ou 99,99 $/an (pour les nouveaux abonnés à partir du 2 décembre 2026 : 29,99 $/mois et 199,99 $/an)"],
+        rival_es=["25 créditos y recarga a 15 cada semana (1 crédito ≈ 1 min de audio), sesiones rápidas de 30 s a 5 min",
                   "Sí (una prueba de 5 min sin cuenta)", "En sus servidores",
                   "Descarga de sesiones con suscripción", "iOS, Android, web",
-                  "14 idiomas, más de 100 voces", "6,99 $/semana, 19,99 $/mes o 99,99 $/año (subida anunciada para nuevos suscriptores el 1 de diciembre de 2026)"],
+                  "14 idiomas, más de 100 voces", "6,99 $/semana, 19,99 $/mes o 99,99 $/año (para nuevos suscriptores desde el 2 de diciembre de 2026: 29,99 $/mes y 199,99 $/año)"],
         card_fr="Crédits ou pas de crédits, compte ou pas de compte : les différences, vérifiées.",
         card_es="Créditos o no, cuenta o no: las diferencias, comprobadas.",
         desc_fr="Onira ou Hypnothera : gratuité, compte, hors ligne, voix, langues et prix "
@@ -5192,13 +5192,13 @@ VS = {
         faq_fr=[("Hypnothera est-elle gratuite ?",
                  "En partie : un compte gratuit reçoit 25 crédits, puis une recharge à 15 crédits "
                  "par semaine (environ une minute d'audio par crédit), et des séances rapides de "
-                 "30 secondes à 5 minutes sans limite, d'après son site au 22 novembre 2026."),
+                 "30 secondes à 5 minutes, d'après son site au 1er décembre 2026."),
                 ("Faut-il un compte pour Onira ?",
                  "Non, ni pour les séances personnalisées ni pour les séances prêtes à écouter.")],
         faq_es=[("¿Hypnothera es gratis?",
                  "En parte: una cuenta gratuita recibe 25 créditos, luego una recarga a 15 "
                  "créditos por semana (más o menos un minuto de audio por crédito), y sesiones "
-                 "rápidas de 30 segundos a 5 minutos sin límite, según su web a 22 de noviembre de 2026."),
+                 "rápidas de 30 segundos a 5 minutos, según su web a 1 de diciembre de 2026."),
                 ("¿Hace falta cuenta para Onira?",
                  "No, ni para las sesiones personalizadas ni para las listas para escuchar.")])),
     "vs_inthemoment": ("InTheMoment", "onira-ou-inthemoment", "onira-o-inthemoment", dict(COMMON,
@@ -5242,13 +5242,13 @@ VS = {
                      "Usas iPhone o escuchas desde el navegador."],
         faq_fr=[("InTheMoment est-elle gratuite ?",
                  "En partie : la formule gratuite permet de créer deux nouvelles séances par "
-                 "jour, de 20 minutes au plus, gardées 60 jours, d'après son site au 22 novembre 2026."),
+                 "jour, de 20 minutes au plus, gardées 60 jours, d'après son site au 1er décembre 2026."),
                 ("Onira limite-t-elle le nombre de séances ?",
                  "Non. Chaque séance personnalisée est précédée d'une publicité, qu'un achat "
                  "unique retire ; il n'y a ni crédits ni plafond par jour.")],
         faq_es=[("¿InTheMoment es gratis?",
                  "En parte: el plan gratuito permite crear dos sesiones nuevas al día, de 20 "
-                 "minutos como máximo, guardadas 60 días, según su web a 22 de noviembre de 2026."),
+                 "minutos como máximo, guardadas 60 días, según su web a 1 de diciembre de 2026."),
                 ("¿Onira limita el número de sesiones?",
                  "No. Cada sesión personalizada va precedida de un anuncio, que una compra única "
                  "quita; no hay créditos ni tope diario.")])),
@@ -5294,14 +5294,14 @@ VS = {
         faq_fr=[("Hypnova est-elle gratuite ?",
                  "Ses plus de 300 séances prêtes sont gratuites. Les séances personnalisées "
                  "utilisent des crédits, comptés à la minute d'audio : 60 à l'inscription, "
-                 "240 par mois avec Pro, d'après son site au 22 novembre 2026."),
+                 "240 par mois avec Pro, d'après son site au 1er décembre 2026."),
                 ("Onira a-t-elle des séances prêtes ?",
                  "Oui, pour chaque thème, à écouter sans rien envoyer ; mais son principe reste "
                  "d'écrire la séance à partir de ce que vous dites.")],
         faq_es=[("¿Hypnova es gratis?",
                  "Sus más de 300 sesiones listas son gratis. Las sesiones personalizadas usan "
                  "créditos, contados por minuto de audio: 60 al registrarte, 240 al mes con Pro, "
-                 "según su web a 22 de noviembre de 2026."),
+                 "según su web a 1 de diciembre de 2026."),
                 ("¿Onira tiene sesiones listas?",
                  "Sí, para cada tema, para escuchar sin enviar nada; pero su idea es escribir la "
                  "sesión a partir de lo que cuentas.")])),
@@ -5318,10 +5318,10 @@ for _v in VS.values():
     _v[3].update(rows_en=ROWS_EN, onira_en=ONIRA_EN)
 
 VS["vs_hypnothera"][3].update(
-    rival_en=["25 credits, then 15 more each week (1 credit ≈ 1 min of audio); unlimited quick sessions of 30 s to 5 min",
+    rival_en=["25 credits, then topped up to 15 each week (1 credit ≈ 1 min of audio); quick sessions of 30 s to 5 min",
               "Yes (a 5-min trial without one)", "On their servers",
               "Session downloads with a subscription", "iOS, Android, web",
-              "14 languages, 100+ voices", "$6.99/week, $19.99/month or $99.99/year (price rise announced for new subscribers on December 1, 2026)"],
+              "14 languages, 100+ voices", "$6.99/week, $19.99/month or $99.99/year (for new subscribers from December 2, 2026: $29.99/month and $199.99/year)"],
     card_en="Credits or no credits, an account or none: the differences, checked.",
     desc_en="Onira vs Hypnothera: free tier, account, offline use, voices, languages and "
             "prices compared from Hypnothera's own site, to choose by what matters to you.",
@@ -5339,9 +5339,9 @@ VS["vs_hypnothera"][3].update(
                  "You want to pick from many voices, or a language other than Onira's five.",
                  "You want very long sessions or to edit the script yourself."],
     faq_en=[("Is Hypnothera free?",
-             "Partly: a free account gets 25 credits, then 15 more each week (about one minute "
-             "of audio per credit), plus unlimited quick sessions of 30 seconds to 5 minutes, "
-             "according to its site on November 22, 2026."),
+             "Partly: a free account gets 25 credits, then a weekly top-up to 15 (about one "
+             "minute of audio per credit), plus quick sessions of 30 seconds to 5 minutes, "
+             "according to its site on December 1, 2026."),
             ("Do I need an account for Onira?",
              "No, neither for personalized sessions nor for ready-made ones.")])
 
@@ -5367,7 +5367,7 @@ VS["vs_inthemoment"][3].update(
                  "You are on iPhone or listen in a browser."],
     faq_en=[("Is InTheMoment free?",
              "Partly: the free plan lets you create two new sessions a day, of up to 20 "
-             "minutes, kept for 60 days, according to its site on November 22, 2026."),
+             "minutes, kept for 60 days, according to its site on December 1, 2026."),
             ("Does Onira limit the number of sessions?",
              "No. Each personalized session comes with one ad, which a one-time purchase "
              "removes; there are no credits and no daily cap.")])
@@ -5395,7 +5395,7 @@ VS["vs_hypnova"][3].update(
     faq_en=[("Is Hypnova free?",
              "Its 300+ ready-made sessions are free. Personalized sessions use credits, counted "
              "per minute of audio: 60 on sign-up, 240 a month with Pro, according to its site "
-             "on November 22, 2026."),
+             "on December 1, 2026."),
             ("Does Onira have ready-made sessions?",
              "Yes, for every theme, playing without sending anything; but its idea is to write "
              "the session from what you tell it.")])
@@ -5426,7 +5426,7 @@ EN["guides"]["best_ai_apps"] = {
             ["InTheMoment"] + VS["vs_inthemoment"][3]["rival_en"],
             ["Hypnova"] + VS["vs_hypnova"][3]["rival_en"],
         ],
-        "caption": "Checked on November 22, 2026 on the Hypnothera, InTheMoment and Hypnova "
+        "caption": "Checked on December 1, 2026 on the Hypnothera, InTheMoment and Hypnova "
                    "websites. Store prices vary by country.",
     },
     "sections": [
