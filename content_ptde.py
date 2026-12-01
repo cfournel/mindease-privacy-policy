@@ -2271,8 +2271,8 @@ DE = {'code': 'de',
                                     'ist die wiederholte Anwendung, die eine Gewohnheit verändert.'),
                                    ('Kann Hypnose Energiemangel beheben?',
                                     'Entspannung kann helfen, wenn Energiemangel eigentlich Anspannung oder schlechter '
-                                    'Schlaf ist. Anhaltende Erschöpfung ist zunächst eine medizinische Frage – worth '
-                                    'besprechen mit einem Arzt, nicht mit einer App.'),
+                                    'Schlaf ist. Anhaltende Erschöpfung ist zunächst eine medizinische Frage – die man '
+                                    'mit einem Arzt bespricht, nicht mit einer App.'),
                                    ('Kann ich es für die Motivation beim Sport nutzen?',
                                     'Ja. Das Einüben des Starts – die Schuhe anziehen, die Wohnung verlassen – '
                                     'funktioniert besser, als das Training selbst einzuplanen. Und genau darauf ist '
