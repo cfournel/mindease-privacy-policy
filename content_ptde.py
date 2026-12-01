@@ -2276,7 +2276,8 @@ DE = {'code': 'de',
                                    ('Kann ich es für die Motivation beim Sport nutzen?',
                                     'Ja. Das Einüben des Starts – die Schuhe anziehen, die Wohnung verlassen – '
                                     'funktioniert besser, als das Training selbst einzuplanen. Und genau darauf ist '
-                                    'die Sitzung ausgelegt.')]},
+                                    'die Sitzung ausgelegt. Für die mentale Vorbereitung auf einen Wettkampf siehe '
+                                    '[Hypnose im Sport](/de/hypnose/sport/).')]},
             'habits': {'slug': 'nervoese-angewohnheiten',
                        'nav': 'Nervöse Gewohnheiten',
                        'card': 'Unterbrich Nagelkauen oder Zähneknirschen, bevor es sich festigt.',

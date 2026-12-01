@@ -23,6 +23,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Stress](https://onirahypno.com/hypnosis/stress/): Guided self-hypnosis for stress, written on your phone around the pressure you are actually under, and narrated aloud. Private, can run offline.
 - [Quitting smoking](https://onirahypno.com/hypnosis/quit-smoking/): Guided self-hypnosis to support quitting smoking, written on your phone around your own triggers and reasons, and narrated aloud. Private and free.
 - [Focus](https://onirahypno.com/hypnosis/focus/): Guided self-hypnosis for focus, written on your phone around the work you are about to do, and narrated aloud. It can run fully offline.
+- [Sport](https://onirahypno.com/hypnosis/sports/): Guided self-hypnosis for sport: mental preparation, focus and composure under pressure, in sessions written for your sport and your competition. Free.
 - [Weight](https://onirahypno.com/hypnosis/weight-loss/): Self-hypnotherapy for weight loss and eating habits, written on your phone around your own patterns and narrated aloud. Private, free, no subscription.
 - [Fear](https://onirahypno.com/hypnosis/fear-and-phobias/): Guided self-hypnosis for fear of flying, driving or heights, written on your phone around the situation you actually face. Private, free, can run offline.
 - [Memory](https://onirahypno.com/hypnosis/memory-and-learning/): Guided self-hypnosis for studying, recall and language learning, written on your phone around what you are learning. Free, private, can run offline.
@@ -62,6 +63,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Stress](https://onirahypno.com/fr/hypnose/stress/): Auto-hypnose guidée contre le stress, écrite sur votre téléphone à partir de la pression que vous vivez, narrée à voix haute. Confidentielle, même hors ligne.
 - [Arrêt du tabac](https://onirahypno.com/fr/hypnose/arret-du-tabac/): Auto-hypnose guidée pour accompagner l'arrêt du tabac, écrite sur votre téléphone à partir de vos déclencheurs et de vos raisons, et narrée à voix haute.
 - [Concentration](https://onirahypno.com/fr/hypnose/concentration/): Hypnose pour se concentrer : une séance d'auto-hypnose guidée, écrite à partir du travail qui vous attend et narrée à voix haute. Peut fonctionner hors ligne.
+- [Sport](https://onirahypno.com/fr/hypnose/sport/): Auto-hypnose guidée pour le sport : préparation mentale, concentration et sang-froid, dans des séances écrites pour votre sport et votre compétition. Gratuit.
 - [Poids](https://onirahypno.com/fr/hypnose/perte-de-poids/): Auto-hypnose guidée pour le poids et les habitudes alimentaires, écrite sur votre téléphone à partir de vos propres schémas, et narrée à voix haute.
 - [Peurs et phobies](https://onirahypno.com/fr/hypnose/peurs-et-phobies/): Hypnose guidée contre la peur de l'avion, de conduire ou du vide, écrite sur votre téléphone à partir de la situation que vous affrontez. Même hors ligne.
 - [Tourner la page](https://onirahypno.com/fr/hypnose/oublier-une-personne/): Hypnose guidée pour tourner la page après une rupture, écrite sur votre téléphone à partir de ce qui vous revient en tête. Gratuite, même hors ligne.
@@ -101,6 +103,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Estrés](https://onirahypno.com/es/hipnosis/estres/): Autohipnosis guiada para el estrés, escrita en tu teléfono a partir de la presión que estás viviendo y narrada en voz alta. Privada, incluso sin conexión.
 - [Dejar de fumar](https://onirahypno.com/es/hipnosis/dejar-de-fumar/): Autohipnosis guiada para acompañar el proceso de dejar de fumar, escrita en tu teléfono a partir de tus propios detonantes y motivos, y narrada en voz alta.
 - [Concentración](https://onirahypno.com/es/hipnosis/concentracion/): Autohipnosis guiada para la concentración, escrita en tu teléfono a partir del trabajo que tienes por delante, narrada en voz alta. Puede ir sin conexión.
+- [Deporte](https://onirahypno.com/es/hipnosis/deportiva/): Autohipnosis guiada para el deporte: preparación mental, concentración y calma bajo presión, en sesiones escritas para tu deporte y tu competición. Gratis.
 - [Peso](https://onirahypno.com/es/hipnosis/perdida-de-peso/): Autohipnosis guiada para el peso y los hábitos alimentarios, escrita en tu teléfono a partir de tus propios patrones y narrada en voz alta.
 - [Miedos y fobias](https://onirahypno.com/es/hipnosis/miedos-y-fobias/): Hipnosis guiada para el miedo a volar, a conducir o a las alturas, escrita en tu móvil a partir de la situación que afrontas. Gratis, incluso sin conexión.
 - [Pasar página](https://onirahypno.com/es/hipnosis/olvidar-a-alguien/): Hipnosis guiada para pasar página tras una ruptura, escrita en tu móvil a partir de lo que se te repite en la cabeza. Gratis, incluso sin conexión.
@@ -141,6 +144,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Estresse](https://onirahypno.com/pt/hipnose/estresse/): Auto-hipnose guiada para o estresse, adaptada ao seu nível de pressão atual e narrada em voz alta. Privada, até offline.
 - [Parar de fumar](https://onirahypno.com/pt/hipnose/parar-de-fumar/): Auto-hipnose guiada para parar de fumar, escrita no seu celular a partir dos seus gatilhos e motivos, e narrada em voz alta. Privada e gratuita.
 - [Foco](https://onirahypno.com/pt/hipnose/foco-e-concentracao/): Auto-hipnose guiada para foco, escrita no seu celular em torno do trabalho que você vai realizar e narrada em voz alta. Pode funcionar totalmente offline.
+- [Esporte](https://onirahypno.com/pt/hipnose/esportiva/): Auto-hipnose guiada para o esporte: preparação mental, foco e calma sob pressão, em sessões escritas para o seu esporte e a data da sua competição. Grátis.
 - [Peso](https://onirahypno.com/pt/hipnose/emagrecer/): Auto-hipnose para emagrecer e mudar hábitos alimentares, escrita no seu celular a partir dos seus padrões e narrada em voz alta. Grátis, sem assinatura.
 - [Medo](https://onirahypno.com/pt/hipnose/medos-e-fobias/): Auto-hipnose guiada para medo de voar, dirigir ou altura, escrita no seu telefone ao redor da situação que você realmente enfrenta. Grátis, até offline.
 - [Memória](https://onirahypno.com/pt/hipnose/memoria-e-aprendizado/): Auto-hipnose guiada para estudar, memorizar e aprender idiomas, escrita no seu celular a partir do que você está estudando. Grátis, até offline.
@@ -179,6 +183,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Stress](https://onirahypno.com/de/hypnose/stress/): Geführte Selbsthypnose gegen Stress, maßgeschneidert für deinen aktuellen Druck, direkt auf dem Handy. Privat, auch offline.
 - [Rauchen aufhören](https://onirahypno.com/de/hypnose/rauchen-aufhoeren/): Geführte Selbsthypnose zum Rauchstopp, auf deinem Handy aus deinen eigenen Auslösern und Gründen geschrieben und vorgelesen. Privat und kostenlos.
 - [Fokus](https://onirahypno.com/de/hypnose/konzentration/): Geführte Selbsthypnose für mehr Fokus, auf deinem Handy rund um die anstehende Arbeit geschrieben und vorgelesen. Kann offline laufen.
+- [Sport](https://onirahypno.com/de/hypnose/sport/): Geführte Selbsthypnose im Sport: mentale Vorbereitung, Fokus und Ruhe unter Druck, in Sitzungen für deinen Sport und deinen Wettkampf. Kostenlos.
 - [Gewicht](https://onirahypno.com/de/hypnose/abnehmen/): Selbsthypnose zum Abnehmen und für bessere Essgewohnheiten, auf deinem Handy aus deinen eigenen Mustern geschrieben. Kostenlos, ohne Abo.
 - [Angst](https://onirahypno.com/de/hypnose/aengste-und-phobien/): Geführte Selbsthypnose bei Flugangst, Angst vorm Autofahren oder Höhenangst, geschrieben für die Situation, die dir bevorsteht. Kostenlos, auch offline.
 - [Gedächtnis](https://onirahypno.com/de/hypnose/lernen-und-gedaechtnis/): Geführte Selbsthypnose zum Lernen, Erinnern und Sprachenlernen, auf deinem Handy rund um deinen Lernstoff geschrieben. Kostenlos, auch offline.

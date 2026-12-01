@@ -44,7 +44,7 @@ SITE = {
 # having where people actually look for it. `build.py` derives each theme's
 # hreflang set from the languages that publish it.
 THEMES = ["anxiety", "sleep", "power_nap", "confidence", "stage_fright", "stress", "smoking", "focus",
-          "weight", "fear", "letting_go", "learning", "exams", "motivation", "habits",
+          "sport", "weight", "fear", "letting_go", "learning", "exams", "motivation", "habits",
           "pain", "ibs", "emotional_recovery", "mental_reset",
           "anger", "burnout", "night_waking", "rumination"]
 
@@ -1384,7 +1384,8 @@ FR = {
                  "médecin plutôt qu'à une application."),
                 ("Est-ce utile pour se motiver à faire du sport ?",
                  "Oui. Répéter le démarrage — mettre les chaussures, sortir — fonctionne mieux que "
-                 "répéter la séance elle-même, et c'est ainsi que le thème est écrit."),
+                 "répéter la séance elle-même, et c'est ainsi que le thème est écrit. Pour la "
+                 "préparation mentale d'une compétition, voyez [hypnose et sport](/fr/hypnose/sport/)."),
             ],
         },
         "pain": {
@@ -6431,6 +6432,313 @@ DE["themes"]["rumination"] = {
          "Wenn die Gedanken den größten Teil deines Tages einnehmen, dir seit Wochen den Schlaf rauben "
          "oder düster werden, wende dich an eine Ärztin, einen Arzt oder eine Psychotherapeutin. So "
          "schweres Grübeln verdient mehr als eine App, und professionelle Hilfe wirkt."),
+        ("Verlässt das, was ich eingebe, mein Handy?",
+         "Nein, [wenn dein Handy das Modell ausführen kann](/de/ratgeber/kompatible-handys-offline/): "
+         "Dann wird die Sitzung auf dem Handy selbst geschrieben. Sonst schreibt sie Onira Cloud, nur mit "
+         "deiner Zustimmung, und speichert den Text nicht."),
+    ],
+}
+
+
+# ------------------------------------------------------------------ Sport ----
+# Added 2026-12-01. Leans on the app's "Sport performance" journey (JourneyProgram.SPORT): the
+# listener picks competition or training, what holds them back (the pressure, keeping focus,
+# coming back from an injury) and their sport; an optional competition date pulls the phases
+# forward, and on the day itself a 4-minute "Get ready for the moment" session is offered.
+# Descriptive only: no promise of results, and the injury line defers to the physio or doctor.
+
+EN["themes"]["sport"] = {
+    "slug": "sports",
+    "nav": "Sport",
+    "card": "Arrive at the start line focused, with the pressure where it belongs.",
+    "title": "Sports Hypnosis: Self-Hypnosis for Athletes | Onira",
+    "desc": "Guided self-hypnosis for sport: mental preparation, focus and composure under pressure, "
+            "in sessions written for your sport and your competition. Free.",
+    "h1": "Sports hypnosis: self-hypnosis for mental preparation",
+    "lede": "Sessions for the mental side of your sport: the pressure before a race or a match, the focus "
+            "that slips, the doubt after an injury, worked on calmly over the weeks before your "
+            "competition.",
+    "why_title": "Why mental rehearsal in a calm state helps athletes",
+    "why": [
+        "Most athletes know the gap between training and competition. The body can do the movement, "
+        "but on the day the pressure tightens the muscles, attention drifts to the result or the "
+        "opponent, and one mistake sets off a chain of doubts. Training harder rarely closes that gap "
+        "on its own.",
+        "Mental rehearsal is the part a session can help with. Once you are settled, it takes you "
+        "through your sport in detail: the warm-up, the start, the movement flowing, a mistake you "
+        "recover from and leave behind. Practised calmly over several sessions, that state becomes "
+        "easier to find again when it counts.",
+    ],
+    "works_on": [
+        "The pressure of the moment: the nerves before a race, a match or a fight.",
+        "Keeping your focus on the next action rather than on the score or the crowd.",
+        "Recovering your composure after a mistake, instead of letting it cost the next point.",
+        "Trust in your body when you come back from an injury, once you are cleared to train.",
+        "Your own sport and date, if you type them in: a marathon, a tennis final, a judo grading.",
+    ],
+    "expect": "In the app, the Sport performance journey asks what you are working on, competition or "
+              "training, what holds you back and which sport you practise. It moves through four phases: "
+              "easing the pressure, building your best state and a personal anchor, mental rehearsal, "
+              "then carrying it into every training session. A competition date brings the phases "
+              "forward. Each session is about 35, 12 or 4 minutes, your choice, and on the day itself a "
+              "4-minute session takes you back to that focused state.",
+    "faq": [
+        ("Will it make me faster or win more?",
+         "Onira promises no result, and no app can. Your training builds the performance. A session works "
+         "on the state around it: the pressure, the focus, the doubts, so that more of what you trained "
+         "is there on the day."),
+        ("When should I listen before a competition?",
+         "On the evenings of the weeks before, and a short session on training days. On competition "
+         "day, the 4-minute session or the anchor it left you with, a word or a gesture, is enough: "
+         "never listen while you warm up, drive or train."),
+        ("Can it help me come back from an injury?",
+         "It works on confidence, not on the injury: the fear of getting hurt again, the hesitation in "
+         "a movement. Your physio or doctor decides when and how you go back to training; follow them "
+         "first."),
+        ("How is this different from the focus and confidence pages?",
+         "[Focus](/hypnosis/focus/) and [confidence](/hypnosis/confidence/) are ready-made sessions for "
+         "everyday life. This page is about your sport: the journey is written around the sport you "
+         "practise, what holds you back and your competition date."),
+        ("Does what I type leave my phone?",
+         "Not [if your phone can run the model](/guides/which-phones-can-run-onira-offline/): the "
+         "session is then written on the phone itself. Otherwise Onira Cloud writes it, only with your "
+         "consent, and does not keep the text."),
+    ],
+}
+
+FR["themes"]["sport"] = {
+    "slug": "sport",
+    "nav": "Sport",
+    "card": "Arriver au départ concentré, la pression à sa juste place.",
+    "title": "Hypnose et sport : préparation mentale guidée | Onira",
+    "desc": "Auto-hypnose guidée pour le sport : préparation mentale, concentration et sang-froid, "
+            "dans des séances écrites pour votre sport et votre compétition. Gratuit.",
+    "h1": "Hypnose et sport : l'auto-hypnose pour la préparation mentale",
+    "lede": "Des séances pour le côté mental de votre sport : la pression avant une course ou un match, "
+            "la concentration qui s'échappe, le doute après une blessure, travaillés au calme dans les "
+            "semaines qui précèdent votre compétition.",
+    "why_title": "Pourquoi la répétition mentale au calme aide les sportifs",
+    "why": [
+        "La plupart des sportifs connaissent l'écart entre l'entraînement et la compétition. Le corps "
+        "sait faire le geste, mais le jour J la pression crispe les muscles, l'attention part vers le "
+        "résultat ou l'adversaire, et une erreur déclenche une cascade de doutes. S'entraîner plus dur "
+        "suffit rarement à combler cet écart.",
+        "La répétition mentale, c'est la part sur laquelle une séance peut aider. Une fois que vous êtes "
+        "posé, elle vous fait traverser votre sport en détail : l'échauffement, le départ, le geste qui "
+        "coule, une erreur dont on se remet et qu'on laisse derrière soi. Travaillé au calme sur "
+        "plusieurs séances, cet état devient plus facile à retrouver quand ça compte.",
+    ],
+    "works_on": [
+        "La pression du moment : la boule au ventre avant une course, un match ou un combat.",
+        "Garder sa concentration sur la prochaine action plutôt que sur le score ou le public.",
+        "Retrouver son sang-froid après une erreur, au lieu de la payer sur le point suivant.",
+        "La confiance dans son corps au retour de blessure, une fois la reprise autorisée.",
+        "Votre sport et votre date, si vous les écrivez : un marathon, une finale de tennis, un "
+        "passage de grade en judo.",
+    ],
+    "expect": "Dans l'appli, le parcours Performance sportive vous demande sur quoi vous travaillez, "
+              "compétition ou entraînement, ce qui vous freine et quel sport vous pratiquez. Il avance "
+              "en quatre phases : relâcher la pression, construire votre meilleur état et un ancrage "
+              "personnel, la répétition mentale, puis l'emporter à chaque entraînement. Une date de "
+              "compétition avance les phases. Chaque séance dure environ 35, 12 ou 4 minutes, au "
+              "choix, et le jour même une séance de 4 minutes vous ramène à cet état de concentration.",
+    "faq": [
+        ("Est-ce que ça va me faire gagner ?",
+         "Onira ne promet aucun résultat, et aucune appli ne le peut. C'est l'entraînement qui construit "
+         "la performance. La séance travaille sur l'état autour : la pression, la concentration, les "
+         "doutes, pour que le jour J vous ayez accès à davantage de ce que vous avez travaillé."),
+        ("Quand écouter les séances avant une compétition ?",
+         "Le soir, dans les semaines qui précèdent, et une séance courte les jours d'entraînement. Le "
+         "jour de la compétition, la séance de 4 minutes ou l'ancrage qu'elle vous laisse, un mot ou un "
+         "geste, suffit : jamais pendant l'échauffement, au volant ou à l'entraînement."),
+        ("Est-ce utile pour un retour de blessure ?",
+         "Elle travaille sur la confiance, pas sur la blessure : la peur de se refaire mal, l'hésitation "
+         "dans un geste. C'est votre kiné ou votre médecin qui décide quand et comment reprendre ; "
+         "suivez d'abord leur avis."),
+        ("Quelle différence avec la concentration et la confiance en soi ?",
+         "[La concentration](/fr/hypnose/concentration/) et [la confiance en soi](/fr/hypnose/confiance-en-soi/) "
+         "sont des séances prêtes à l'emploi pour le quotidien. Cette page porte sur votre sport : le "
+         "parcours s'écrit autour du sport que vous pratiquez, de ce qui vous freine et de votre date "
+         "de compétition."),
+        ("Ce que j'écris quitte-t-il mon téléphone ?",
+         "Non, [si votre téléphone peut faire tourner le modèle](/fr/guides/telephones-compatibles-hors-ligne/) : "
+         "la séance est alors écrite sur le téléphone lui-même. Sinon, Onira Cloud l'écrit, seulement "
+         "avec votre accord, sans conserver le texte."),
+    ],
+}
+
+ES["themes"]["sport"] = {
+    "slug": "deportiva",
+    "nav": "Deporte",
+    "card": "Llegar a la salida concentrado, con la presión en su sitio.",
+    "title": "Hipnosis deportiva: autohipnosis para deportistas | Onira",
+    "desc": "Autohipnosis guiada para el deporte: preparación mental, concentración y calma bajo presión, "
+            "en sesiones escritas para tu deporte y tu competición. Gratis.",
+    "h1": "Hipnosis deportiva: autohipnosis para la preparación mental",
+    "lede": "Sesiones para la parte mental de tu deporte: la presión antes de una carrera o un partido, "
+            "la concentración que se escapa, la duda después de una lesión, trabajadas con calma en las "
+            "semanas antes de tu competición.",
+    "why_title": "Por qué el ensayo mental con calma ayuda a los deportistas",
+    "why": [
+        "Casi todos los deportistas conocen la distancia entre el entrenamiento y la competición. El "
+        "cuerpo sabe hacer el gesto, pero el día de la prueba la presión tensa los músculos, la "
+        "atención se va al resultado o al rival, y un error desata una cadena de dudas. Entrenar más "
+        "fuerte rara vez cierra esa distancia por sí solo.",
+        "El ensayo mental es la parte en la que una sesión puede ayudar. Cuando ya estás tranquilo, te "
+        "lleva por tu deporte con detalle: el calentamiento, la salida, el gesto que fluye, un error del "
+        "que te recuperas y que dejas atrás. Practicado con calma en varias sesiones, ese estado se "
+        "vuelve más fácil de recuperar cuando cuenta.",
+    ],
+    "works_on": [
+        "La presión del momento: los nervios antes de una carrera, un partido o un combate.",
+        "Mantener la concentración en la siguiente acción y no en el marcador o el público.",
+        "Recuperar la calma tras un error, en lugar de pagarlo en el punto siguiente.",
+        "La confianza en tu cuerpo al volver de una lesión, una vez que te han dado el alta deportiva.",
+        "Tu deporte y tu fecha, si los escribes: un maratón, una final de pádel, un examen de cinturón.",
+    ],
+    "expect": "En la app, el recorrido Rendimiento deportivo te pregunta en qué estás trabajando, "
+              "competición o entrenamiento, qué te frena y qué deporte practicas. Avanza en cuatro fases: "
+              "soltar la presión, construir tu mejor estado y un ancla personal, el ensayo mental, y "
+              "después llevarlo a cada entrenamiento. Una fecha de competición adelanta las fases. Cada "
+              "sesión dura unos 35, 12 o 4 minutos, a tu elección, y el mismo día una sesión de 4 "
+              "minutos te devuelve a ese estado de concentración.",
+    "faq": [
+        ("¿Me hará ganar o rendir más?",
+         "Onira no promete ningún resultado, y ninguna app puede hacerlo. El rendimiento lo construye tu "
+         "entrenamiento. La sesión trabaja el estado que lo rodea: la presión, la concentración, las "
+         "dudas, para que el día de la prueba tengas más acceso a lo que has entrenado."),
+        ("¿Cuándo escucharla antes de una competición?",
+         "Por la noche, en las semanas previas, y una sesión corta los días de entrenamiento. El día de la "
+         "competición basta con la sesión de 4 minutos o el ancla que te deja, una palabra o un gesto: "
+         "nunca mientras calientas, conduces o entrenas."),
+        ("¿Sirve para volver de una lesión?",
+         "Trabaja la confianza, no la lesión: el miedo a volver a hacerte daño, la duda en un gesto. Tu "
+         "fisioterapeuta o tu médico deciden cuándo y cómo vuelves a entrenar; sigue primero su criterio."),
+        ("¿En qué se diferencia de la concentración y la confianza?",
+         "[La concentración](/es/hipnosis/concentracion/) y [la confianza en uno mismo](/es/hipnosis/confianza-en-uno-mismo/) "
+         "son sesiones listas para el día a día. Esta página trata de tu deporte: el recorrido se escribe "
+         "en torno al deporte que practicas, lo que te frena y tu fecha de competición."),
+        ("¿Lo que escribo sale de mi teléfono?",
+         "No, [si tu teléfono lo permite](/es/guias/telefonos-compatibles-sin-conexion/): la sesión se "
+         "escribe entonces en el propio teléfono. Si no, la escribe Onira Cloud, solo con tu permiso, y "
+         "no guarda el texto."),
+    ],
+}
+
+PT["themes"]["sport"] = {
+    "slug": "esportiva",
+    "nav": "Esporte",
+    "card": "Chegar à largada focado, com a pressão no lugar certo.",
+    "title": "Hipnose esportiva: auto-hipnose para atletas | Onira",
+    "desc": "Auto-hipnose guiada para o esporte: preparação mental, foco e calma sob pressão, em sessões "
+            "escritas para o seu esporte e a data da sua competição. Grátis.",
+    "h1": "Hipnose esportiva: auto-hipnose para a preparação mental",
+    "lede": "Sessões para o lado mental do seu esporte: a pressão antes de uma prova ou de um jogo, o foco "
+            "que escapa, a dúvida depois de uma lesão, trabalhados com calma nas semanas antes da sua "
+            "competição.",
+    "why_title": "Por que o ensaio mental com calma ajuda atletas",
+    "why": [
+        "Quase todo atleta conhece a distância entre o treino e a competição. O corpo sabe fazer o "
+        "movimento, mas no dia a pressão trava os músculos, a atenção vai para o resultado ou para o "
+        "adversário, e um erro dispara uma sequência de dúvidas. Treinar mais pesado raramente fecha "
+        "essa distância sozinho.",
+        "O ensaio mental é a parte em que uma sessão pode ajudar. Depois que você está tranquilo, ela "
+        "percorre o seu esporte em detalhe: o aquecimento, a largada, o movimento fluindo, um erro do "
+        "qual você se recupera e deixa para trás. Praticado com calma em várias sessões, esse estado "
+        "fica mais fácil de reencontrar quando importa.",
+    ],
+    "works_on": [
+        "A pressão do momento: o nervosismo antes de uma prova, um jogo ou uma luta.",
+        "Manter o foco na próxima ação, e não no placar ou na torcida.",
+        "Recuperar a calma depois de um erro, em vez de pagar por ele no ponto seguinte.",
+        "A confiança no corpo ao voltar de uma lesão, depois de liberado para treinar.",
+        "O seu esporte e a sua data, se você escrever: uma maratona, uma final de vôlei, um exame de "
+        "faixa no jiu-jítsu.",
+    ],
+    "expect": "No app, a jornada Desempenho no esporte pergunta no que você está trabalhando, competição "
+              "ou treino, o que segura você e qual esporte você pratica. Ela avança em quatro fases: "
+              "soltar a pressão, construir o seu melhor estado e uma âncora pessoal, o ensaio mental, e "
+              "depois levar isso para cada treino. Uma data de competição adianta as fases. Cada sessão "
+              "dura cerca de 35, 12 ou 4 minutos, à sua escolha, e no próprio dia uma sessão de 4 minutos "
+              "traz você de volta a esse estado de foco.",
+    "faq": [
+        ("Vai me fazer ganhar ou render mais?",
+         "O Onira não promete nenhum resultado, e nenhum app pode prometer. Quem constrói o desempenho é "
+         "o seu treino. A sessão trabalha o estado em volta: a pressão, o foco, as dúvidas, para que no "
+         "dia você tenha mais acesso ao que treinou."),
+        ("Quando ouvir antes de uma competição?",
+         "À noite, nas semanas anteriores, e uma sessão curta nos dias de treino. No dia da competição, "
+         "basta a sessão de 4 minutos ou a âncora que ela deixa, uma palavra ou um gesto: nunca durante o "
+         "aquecimento, dirigindo ou treinando."),
+        ("Ajuda a voltar de uma lesão?",
+         "Ela trabalha a confiança, não a lesão: o medo de se machucar de novo, a hesitação em um "
+         "movimento. Quem decide quando e como você volta a treinar é o seu fisioterapeuta ou médico; "
+         "siga primeiro a orientação deles."),
+        ("Qual a diferença para as páginas de foco e de confiança?",
+         "[Foco](/pt/hipnose/foco-e-concentracao/) e [autoconfiança](/pt/hipnose/autoconfianca/) são "
+         "sessões prontas para o dia a dia. Esta página trata do seu esporte: a jornada é escrita em "
+         "torno do esporte que você pratica, do que segura você e da data da sua competição."),
+        ("O que eu escrevo sai do meu celular?",
+         "Não, [se o seu celular roda o modelo](/pt/guias/celulares-compativeis-offline/): a sessão é "
+         "escrita no próprio aparelho. Se não, o Onira Cloud escreve a sessão, só com a sua autorização, "
+         "e não guarda o texto."),
+    ],
+}
+
+DE["themes"]["sport"] = {
+    "slug": "sport",
+    "nav": "Sport",
+    "card": "Konzentriert an den Start gehen, der Druck dort, wo er hingehört.",
+    "title": "Hypnose im Sport: mentale Stärke mit Selbsthypnose | Onira",
+    "desc": "Geführte Selbsthypnose im Sport: mentale Vorbereitung, Fokus und Ruhe unter Druck, in "
+            "Sitzungen für deinen Sport und deinen Wettkampf. Kostenlos.",
+    "h1": "Hypnose im Sport: Selbsthypnose für mentale Stärke",
+    "lede": "Sitzungen für die mentale Seite deines Sports: der Druck vor einem Rennen oder einem Spiel, "
+            "der Fokus, der abreißt, der Zweifel nach einer Verletzung, in Ruhe bearbeitet in den Wochen "
+            "vor deinem Wettkampf.",
+    "why_title": "Warum mentales Training in Ruhe Sportlern hilft",
+    "why": [
+        "Fast alle Sportler kennen die Lücke zwischen Training und Wettkampf. Der Körper kann die "
+        "Bewegung, aber am Tag selbst verspannt der Druck die Muskeln, die Aufmerksamkeit wandert zum "
+        "Ergebnis oder zum Gegner, und ein Fehler löst eine Kette von Zweifeln aus. Härter zu "
+        "trainieren schließt diese Lücke selten allein.",
+        "Mentales Training ist der Teil, bei dem eine Sitzung helfen kann. Sobald du zur Ruhe gekommen "
+        "bist, führt sie dich genau durch deinen Sport: das Aufwärmen, den Start, die Bewegung, die "
+        "fließt, einen Fehler, von dem du dich erholst und den du hinter dir lässt. In mehreren Sitzungen "
+        "in Ruhe geübt, wird dieser Zustand leichter wiederzufinden, wenn es darauf ankommt.",
+    ],
+    "works_on": [
+        "Der Druck des Moments: die Nervosität vor einem Rennen, einem Spiel oder einem Kampf.",
+        "Den Fokus auf der nächsten Aktion halten statt auf dem Spielstand oder dem Publikum.",
+        "Nach einem Fehler die Ruhe wiederfinden, statt ihn mit dem nächsten Punkt zu bezahlen.",
+        "Vertrauen in den eigenen Körper beim Comeback nach einer Verletzung, sobald du wieder "
+        "trainieren darfst.",
+        "Dein Sport und dein Termin, wenn du sie eingibst: ein Marathon, ein Tennisfinale, eine "
+        "Gürtelprüfung im Judo.",
+    ],
+    "expect": "In der App fragt dich das Programm Sportliche Leistung, woran du arbeitest, Wettkampf oder "
+              "Training, was dich bremst und welchen Sport du machst. Es läuft in vier Phasen: den Druck "
+              "lösen, deinen besten Zustand und einen persönlichen Anker aufbauen, mentales Training, "
+              "dann alles in jedes Training mitnehmen. Ein Wettkampftermin zieht die Phasen nach vorn. "
+              "Jede Sitzung dauert etwa 35, 12 oder 4 Minuten, nach deiner Wahl, und am Tag selbst bringt "
+              "dich eine 4-Minuten-Sitzung zurück in diesen fokussierten Zustand.",
+    "faq": [
+        ("Werde ich dadurch schneller oder gewinne öfter?",
+         "Onira verspricht kein Ergebnis, und keine App kann das. Die Leistung baut dein Training auf. "
+         "Die Sitzung arbeitet am Zustand drumherum: am Druck, am Fokus, an den Zweifeln, damit am Tag "
+         "selbst mehr von dem abrufbar ist, was du trainiert hast."),
+        ("Wann höre ich die Sitzungen vor einem Wettkampf?",
+         "Abends in den Wochen davor und eine kurze Sitzung an Trainingstagen. Am Wettkampftag reicht "
+         "die 4-Minuten-Sitzung oder der Anker, den sie dir mitgibt, ein Wort oder eine Geste: nie "
+         "beim Aufwärmen, beim Autofahren oder beim Training."),
+        ("Hilft es beim Comeback nach einer Verletzung?",
+         "Sie arbeitet am Vertrauen, nicht an der Verletzung: an der Angst, sich wieder wehzutun, am "
+         "Zögern in einer Bewegung. Wann und wie du wieder trainierst, entscheiden deine "
+         "Physiotherapeutin oder dein Arzt; richte dich zuerst nach ihnen."),
+        ("Was ist der Unterschied zu Konzentration und Selbstvertrauen?",
+         "[Konzentration](/de/hypnose/konzentration/) und [Selbstvertrauen](/de/hypnose/selbstbewusstsein/) "
+         "sind fertige Sitzungen für den Alltag. Hier geht es um deinen Sport: Das Programm wird um den "
+         "Sport, den du machst, um das, was dich bremst, und um deinen Wettkampftermin herum geschrieben."),
         ("Verlässt das, was ich eingebe, mein Handy?",
          "Nein, [wenn dein Handy das Modell ausführen kann](/de/ratgeber/kompatible-handys-offline/): "
          "Dann wird die Sitzung auf dem Handy selbst geschrieben. Sonst schreibt sie Onira Cloud, nur mit "

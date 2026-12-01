@@ -111,6 +111,7 @@ THEME_ART = {
     "power_nap": ("#F1C75B", "moon"),
     "stage_fright": ("#EE9DB4", "sun"), "exams": ("#6CBDB5", "stones"),
     "rumination": ("#A897EA", "waves"),
+    "sport": ("#8CC4E8", "target"),
     "habits": ("#6CBDB5", "wind"), "learning": ("#9DB4E8", "target"),
 }
 
