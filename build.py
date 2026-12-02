@@ -873,7 +873,14 @@ def build_404():
     global _PAGE
     _PAGE = "404"
     en = LANGS[0]
-    body = ("<h1>Page not found</h1>\n"
+    # App Links (the app's domain/DeepLink.kt): https://onirahypno.com/app/... opens Onira when it is installed,
+    # verified through /.well-known/assetlinks.json. Without the app the browser lands here: send it to the Play
+    # listing, tagged so installs from these links show up apart in the Play Console.
+    app_link = ("<script>if(/^\\/app(\\/|$)/.test(location.pathname))location.replace("
+                "'https://play.google.com/store/apps/details?id=com.oytaub.mindease&referrer='+encodeURIComponent("
+                "'utm_source=onirahypno.com&utm_medium=applink&utm_campaign='+(location.pathname.split('/')"
+                ".filter(Boolean).slice(1).join('-')||'home')))</script>\n")
+    body = (app_link + "<h1>Page not found</h1>\n"
             '<p class="lede">That page does not exist. Start from the home page, or pick a '
             "theme below.</p>\n" + theme_cards(en))
     title = "Page not found — Onira"
