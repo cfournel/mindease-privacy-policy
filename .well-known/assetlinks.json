@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.oytaub.mindease",
+      "sha256_cert_fingerprints": [
+        "A2:50:C5:E7:8A:C7:15:02:CD:91:47:EC:B3:C6:BB:C9:C1:0F:DF:ED:D0:DE:AA:9D:44:16:50:03:4C:DC:56:47",
+        "2E:A3:37:7F:9A:C0:94:CA:B1:1D:42:12:B7:AC:A6:27:84:EE:D9:B9:AC:3C:63:FB:18:DF:B5:13:E5:A4:D4:06",
+        "21:15:43:0B:AC:F3:D2:01:97:50:86:A4:1C:22:DB:4D:CE:C5:70:3E:23:CB:A4:07:1C:BA:ED:EF:51:C6:05:91"
+      ]
+    }
+  }
+]
