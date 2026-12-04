@@ -875,11 +875,16 @@ def build_404():
     en = LANGS[0]
     # App Links (the app's domain/DeepLink.kt): https://onirahypno.com/app/... opens Onira when it is installed,
     # verified through /.well-known/assetlinks.json. Without the app the browser lands here: send it to the Play
-    # listing, tagged so installs from these links show up apart in the Play Console.
-    app_link = ("<script>if(/^\\/app(\\/|$)/.test(location.pathname))location.replace("
+    # listing, tagged so installs from these links show up apart in the Play Console. A `via` query names where the
+    # link was sent from (the app's session-end share sends ?via=share, #66) and becomes utm_source, so installs from
+    # shared links are told apart from the site's own /app/ links; anything outside [a-z0-9_-] is ignored.
+    app_link = ("<script>if(/^\\/app(\\/|$)/.test(location.pathname)){"
+                "var v=(new URLSearchParams(location.search).get('via')||'').toLowerCase();"
+                "if(!/^[a-z0-9_-]{1,20}$/.test(v))v='onirahypno.com';"
+                "location.replace("
                 "'https://play.google.com/store/apps/details?id=com.oytaub.mindease&referrer='+encodeURIComponent("
-                "'utm_source=onirahypno.com&utm_medium=applink&utm_campaign='+(location.pathname.split('/')"
-                ".filter(Boolean).slice(1).join('-')||'home')))</script>\n")
+                "'utm_source='+v+'&utm_medium=applink&utm_campaign='+(location.pathname.split('/')"
+                ".filter(Boolean).slice(1).join('-')||'home')))}</script>\n")
     body = (app_link + "<h1>Page not found</h1>\n"
             '<p class="lede">That page does not exist. Start from the home page, or pick a '
             "theme below.</p>\n" + theme_cards(en))
