@@ -3,10 +3,13 @@
 content.py. Kept apart from content_ptde.py, which make_ptde.py regenerates. content.py calls register() once its own
 dream guides are defined.
 
-Only the hub and the three beginner pages exist in these languages so far. Their `children` still list the advanced
-pages: build.py skips a child, a parent or the safety-box link that a language does not publish, so the cards appear by
-themselves once a page is written here. Wording rules as in content.py: lucid dreams are only trained, never promised,
+The hub and the three beginner pages are here; the eight in-depth pages are in content_dreams_adv_<lang>.py, added at
+the end of each language's function. Wording rules as in content.py: lucid dreams are only trained, never promised,
 and hypnosis is never said to make them more likely than the same technique without it."""
+
+import content_dreams_adv_de as _adv_de
+import content_dreams_adv_es as _adv_es
+import content_dreams_adv_pt as _adv_pt
 
 LUCID_CHILDREN = ["mild", "wbtb", "ssild", "reality_checks", "hypnosis_lucid", "tlr"]
 
@@ -399,6 +402,7 @@ def _es(ES, sources):
         ],
     }
 
+    _adv_es.add(ES, sources, cta)
 
 # --------------------------------------------------------------------- pt ----
 
@@ -779,6 +783,7 @@ def _pt(PT, sources):
         ],
     }
 
+    _adv_pt.add(PT, sources, cta)
 
 # --------------------------------------------------------------------- de ----
 
@@ -1167,3 +1172,4 @@ def _de(DE, sources):
              "etwas nicht an."),
         ],
     }
+    _adv_de.add(DE, sources, cta)
