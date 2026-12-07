@@ -7655,4 +7655,1831 @@ FR["guides"]["lucid_safe"] = {
 }
 
 
+# Advanced dreams pages, EN (SITE_GUIDES.md "Page outlines"). Same rules as above: every
+# figure from RESEARCH.md with its {Sn}. S8 (no record link yet), S20 (no journal record)
+# and S22 (authors missing) are not cited until RESEARCH.md fixes their entries.
+
+EN["guides"]["dream_journal"] = {
+    "slug": "dream-journal-method",
+    "nav": "The dream journal",
+    "card": "The dream journal in depth: how to keep one that lasts, and what the studies on it found.",
+    "title": "Dream Journal: Method and Evidence | Onira",
+    "desc": "How to keep a dream journal that works: what to write, when, paper or phone, and what the "
+            "studies found about dream recall. With sources.",
+    "h1": "The dream journal: method and evidence",
+    "lede": "A dream journal is the simplest tool in dream research, and the one with the clearest "
+            "results. This page explains how to keep one, what the studies found, and where their "
+            "findings stop.",
+    "answer": "Keep a notebook or a note on your phone within reach of the bed, and write every morning "
+              "before you get up: first the details (images, places, people, feelings), then the story, "
+              "then a short title. Write \"no dream\" on the blank mornings. In a study of 285 people, "
+              "two weeks of dream diaries raised recall in those who remembered few or some of their "
+              "dreams, though not in those who already remembered many {S1}.",
+    "level": "advanced",
+    "parent": "remember_dreams",
+    "sources": sources("S1", "S2", "S3", "S7"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("Why a journal works",
+         ["Everyone dreams; what differs is how much of the dream survives waking. Recall depends "
+          "mostly on attention to dreams and on what happens in the first seconds after you wake. A "
+          "journal works on both: it gives the morning a fixed first task, and it tells your mind, "
+          "night after night, that dreams are worth keeping.",
+          "Attention alone already does something. In older studies, simply encouraging people to "
+          "remember their dreams was enough to raise recall {S3}. Writing every morning turns that "
+          "encouragement into a habit, and the habit is what the diary studies measured {S1, S2}."],
+         []),
+        ("Method",
+         ["The steps below are the standard practice of dream-recall research and of people who keep "
+          "journals for years. They have not been tested one by one in a trial; each follows from why "
+          "dreams fade."],
+         ["Prepare it the night before. Notebook open with a pen on it, or the note app ready on your "
+          "phone, within reach without getting up. As you settle, tell yourself once, simply, that "
+          "you will remember your dreams.",
+          "On waking, stay still. Eyes closed, body unmoved, let the last image come back, then follow "
+          "it backwards: what came before that, and before that.",
+          "Write first, before anything else. Before the bathroom, before a single message. The same "
+          "moment every morning makes it automatic.",
+          "Details before the story. Jot down the images, places, people, colours, words you heard and "
+          "the feeling of the dream. Fragments are what you have at first, and writing them down "
+          "often brings the story back.",
+          "Then the story, in the present tense: \"I am in a train, the station has no name.\" Writing "
+          "as if it is still happening keeps you describing the scene instead of summarising it.",
+          "Give it a date, a short title and a few tags: places, people, moods, anything that "
+          "repeats. The title lets you find a dream again; the tags show patterns over weeks.",
+          "On blank mornings, write \"no dream\" and the date anyway, maybe with how you slept. It "
+          "keeps the habit and the attention going, which is what the journal effect rests on."]),
+        ("Tags and dream signs",
+         ["After a few weeks, read your tags. You may find recurring places, people or situations: "
+          "the old school, a house with too many rooms, a phone that will not dial. These recurring "
+          "elements are often called dream signs.",
+          "They matter if you are curious about lucid dreaming. The best-studied technique, "
+          "[MILD](/guides/mild-technique-lucid-dreams/), asks you to imagine yourself back in a dream, "
+          "noticing something odd; your own dream signs are the obvious candidates. And good general "
+          "dream recall was one of the things that predicted success with lucid dream techniques in "
+          "the largest study so far {S7}. A journal is not a lucid dreaming technique in itself, but "
+          "it is where that path usually starts."],
+         []),
+        ("Paper, phone or voice",
+         ["Paper has one advantage: no screen, so nothing else competes for your attention in the first "
+          "minute. A phone is always at hand, but notifications are exactly the kind of thing that "
+          "pulls your mind to the day and pushes the dream out; if you use it, open the note before "
+          "anything else.",
+          "Dictation works well when you are still half asleep: record a voice note with the keywords "
+          "and the story, and write it out later in the day. Whatever you choose, keep the same tool "
+          "and the same moment every morning, so that the routine needs no decision."],
+         []),
+        ("Keeping it private",
+         ["A dream journal is intimate. Dreams routinely contain people you know, embarrassing scenes, "
+          "violence, death or falling; that is ordinary dream material, not a sign that something is "
+          "wrong. Keep the journal where only you read it, and if your notes app syncs online, know "
+          "where it goes.",
+          "You do not owe anyone an interpretation. Dreams are not predictions or messages, and no "
+          "dream dictionary can tell you what yours mean. If you like, add a line on what a dream "
+          "reminded you of; that is yours to judge."],
+         []),
+        ("Evidence",
+         ["The main study compared questionnaires and diaries as ways of measuring dream recall. Among "
+          "its findings: in 285 participants, keeping a dream diary for two weeks raised recall in "
+          "people who remembered few or some of their dreams. In people who already remembered a lot, "
+          "the diary did not raise recall {S1}.",
+          "A more recent study of the same question found the same \"logbook effect\" over four weeks "
+          "of diaries. It also found that the effect tends to fade after the first week when "
+          "motivation drops {S2}.",
+          "Older studies showed that encouragement alone raised recall (Halliday, 1992; Redfering and "
+          "Keller, 1974). We know them through a later review rather than from the original papers "
+          "{S3}."],
+         []),
+        ("Limits",
+         ["The diary studies lasted two to four weeks {S1, S2}; nobody has measured what a journal does "
+          "over a year. Recall in these studies is what people report, since a forgotten dream cannot "
+          "be counted directly. People who already remember most of their dreams should not expect "
+          "the journal to add more {S1}. And the encouragement studies are old and known to us "
+          "second-hand {S3}.",
+          "None of this makes the journal less useful. It means its proven effect is modest and "
+          "specific: more dreams remembered, mostly for people who remember few, as long as they keep "
+          "writing past the first week."],
+         []),
+    ],
+    "faq": [
+        ("How long should an entry be?",
+         "As long as it takes to get the dream down, and no longer. A keyword is a valid entry on a busy "
+         "morning. What matters is writing every day, not writing well."),
+        ("Should I write in the middle of the night?",
+         "If you wake naturally from a dream, a keyword in the dark is enough to bring it back in the "
+         "morning. You do not need to wake on purpose to keep a journal; deliberate night awakenings "
+         "belong to lucid dream training, which costs sleep."),
+        ("I already remember my dreams most mornings. Is it worth it?",
+         "The diary did not raise recall in people who already remembered a lot {S1}. It can still be "
+         "worth keeping for other reasons: finding patterns and dream signs, or preparing for lucid "
+         "dream practice."),
+        ("My motivation dropped after a week. Is that normal?",
+         "Yes, and the research saw it too: the effect tends to fade when motivation drops after the "
+         "first week {S2}. Make the task smaller rather than stopping: one line, or one word, every "
+         "morning."),
+        ("What do my dreams mean?",
+         "Onira does not interpret dreams and does not use dream dictionaries. Dreams are not "
+         "predictions or messages. If a dream keeps coming back, or nightmares disturb your sleep, "
+         "talk to a doctor or a sleep specialist."),
+    ],
+}
+
+EN["guides"]["mild"] = {
+    "slug": "mild-technique-lucid-dreams",
+    "nav": "MILD, step by step",
+    "card": "MILD, the best-studied lucid dreaming technique: the four steps, when to do them, and the "
+            "evidence.",
+    "title": "MILD Technique for Lucid Dreams, Step by Step | Onira",
+    "desc": "MILD, the best-studied lucid dream technique: the four steps, when to practise them, common "
+            "mistakes, and what the studies found. With sources.",
+    "h1": "MILD, step by step: the best-studied lucid dreaming technique",
+    "lede": "MILD stands for Mnemonic Induction of Lucid Dreams: you train your memory to notice, next "
+            "time, that you are dreaming. It is the technique with the most support in recent research, "
+            "and it is simpler than its name.",
+    "answer": "During a short awakening in the night, usually after about five hours of sleep: recall the "
+              "dream you just left, repeat an intention such as \"next time I'm dreaming, I will "
+              "remember that I'm dreaming\", imagine yourself back in that dream realising it is one, "
+              "and fall asleep holding the intention. MILD came out best in a review of the last "
+              "decade's studies {S6}, but it is training, never a guarantee: no technique works "
+              "reliably for everyone {S5}.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S5", "S6", "S7", "S9", "S11"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("What MILD is",
+         ["\"Mnemonic\" means \"to do with memory\". MILD works on the kind of memory you use to "
+          "remember to do something later, like posting a letter on the way home: you rehearse the "
+          "moment you want to notice, so that it comes back to you when it happens. Here, the moment "
+          "is the next dream, and what you want to notice is that it is a dream.",
+          "It is done during a night awakening, typically after about five hours of sleep {S7}. That "
+          "slot, called [wake back to bed](/guides/wake-back-to-bed-technique/), is where the best "
+          "results in the research were obtained."],
+         []),
+        ("Method",
+         ["The four steps, as they were practised in the studies {S7}, with what each one asks of you:"],
+         ["Recall the dream you just woke from, in detail. Stay still, eyes closed, and go back through "
+          "it: places, people, what happened, how it felt. If nothing comes back, use a recent dream "
+          "from your [journal](/guides/dream-journal-method/).",
+          "Repeat the intention: \"Next time I'm dreaming, I will remember that I'm dreaming.\" Say it "
+          "silently, slowly, and mean it each time; your own words are fine as long as the meaning "
+          "stays the same.",
+          "Imagine yourself back in that dream, noticing something odd and realising it is a dream. "
+          "Pick the detail that did not make sense (a place, a person, a text that changed) and see "
+          "yourself stopping at it and thinking: this is a dream. Then imagine calmly what you would "
+          "do: look around, let the dream go on.",
+          "Fall asleep holding the intention. Do not force it or keep reciting; let the intention be "
+          "the last thing in your mind as you drift off."]),
+        ("When, and for how long",
+         ["Later in the night, the periods of dreaming sleep (REM) are longer, and a brief awakening "
+          "leaves the mind more alert as it goes back into them {S7, S9}. That is why MILD is usually "
+          "practised after about five hours of sleep, during a short awakening, rather than at "
+          "bedtime.",
+          "Keep that awakening short. In the largest study, falling asleep quickly after the technique "
+          "was one of the things that predicted success: participants who finished MILD and fell "
+          "asleep within five minutes reported a lucid dream on 45.8 % of those nights {S7}. That is a "
+          "conditional figure, about the nights when people fell asleep fast, not an overall success "
+          "rate.",
+          "The steps themselves take a few minutes. Because the night awakening costs sleep, keep the "
+          "practice to two or three nights a week, and read the safety note below before you start."],
+         []),
+        ("Common mistakes",
+         ["Staying up too long. Long awakenings make it harder to fall asleep fast, and falling asleep "
+          "fast went with success {S7}.",
+          "Skipping the recall step. Good dream recall also predicted success {S7}; the first step is "
+          "what gives the rehearsal its material.",
+          "Reciting the sentence mechanically. The intention works as a decision, not as a formula; "
+          "a few times with attention is better than many times without.",
+          "Practising every night. It costs sleep, and nights of poor sleep help nobody.",
+          "Expecting results within a few nights. The studies tested one week of practice {S7} and no "
+          "technique works reliably for everyone {S5}. Think in weeks, and count it as training even "
+          "on the nights when nothing happens."],
+         []),
+        ("Evidence",
+         ["A 2012 systematic review gathered 35 studies of lucid dream induction. Most were of low "
+          "methodological quality, and no technique reliably and consistently induced lucid dreams; "
+          "some were promising {S5}.",
+          "An Australian study of 169 people found that reality testing, wake back to bed and MILD "
+          "together raised lucid dreaming, and that reality testing alone was the least effective "
+          "{S9}.",
+          "The International Lucid Dream Induction Study (ILDIS, 355 participants) followed one "
+          "baseline week and then one practice week. MILD and SSILD were similarly effective, and a "
+          "hybrid of the two added nothing. In the group combining reality testing, wake back to bed "
+          "and MILD, lucid dreams were reported on 17.4 % of nights in the practice week, against "
+          "9.4 % in the baseline week. Falling asleep quickly after the technique and good dream "
+          "recall predicted success {S7}.",
+          "A 2023 systematic review of 19 newer studies covering 14 techniques found MILD the most "
+          "effective {S6}."],
+         []),
+        ("Limits",
+         ["The strongest studies tested a single week of practice {S7}, so nobody can say how results "
+          "change over months. Lucid dreams were reported by the participants, not verified in a "
+          "laboratory. In the combined group, MILD was practised together with reality testing and a "
+          "night awakening, so its own share of the result cannot be separated exactly. The 45.8 % "
+          "figure describes a subset of nights, not what to expect on any night {S7}. And the "
+          "overall picture still holds: no technique works reliably for everyone {S5}."],
+         []),
+        ("Where hypnosis fits",
+         ["Steps two and three are an intention and a mental rehearsal, which is exactly what a "
+          "hypnosis session delivers naturally, and a session that ends by letting you drift off suits "
+          "the last step. That makes hypnosis a comfortable way to practise MILD.",
+          "It does not make MILD stronger. In the one strict laboratory test, adding hypnosis did not "
+          "produce more lucid dreams than the same suggestion without it {S11}. The details are on "
+          "[hypnosis and lucid dreams](/guides/hypnosis-and-lucid-dreaming/)."],
+         []),
+    ],
+    "faq": [
+        ("Can I do MILD at bedtime instead of waking in the night?",
+         "You can, but the studies with the best results practised it during a night awakening, after "
+         "about five hours of sleep {S7, S9}. At bedtime, the next dreaming period is further away and "
+         "shorter."),
+        ("Do I have to use the exact sentence?",
+         "No. \"Next time I'm dreaming, I will remember that I'm dreaming\" is the classic wording; any "
+         "short sentence in your own words with the same meaning will do. Keep the same one from night "
+         "to night."),
+        ("How long before MILD works?",
+         "Nobody can give a reliable timeline. The largest study tested one week of practice {S7}, and "
+         "no technique works reliably for everyone {S5}. Treat it as a skill you train over weeks."),
+        ("MILD or SSILD?",
+         "In the largest study they were similarly effective, and combining them added nothing {S7}. "
+         "Choose the one that suits you: MILD if you like a clear intention, "
+         "[SSILD](/guides/ssild-technique/) if you would rather just follow your senses."),
+        ("Do I need reality checks as well?",
+         "On their own they were the least effective technique {S9}. They were part of the combined "
+         "practice in the studies, so they may help alongside MILD, but they are not the core of it. "
+         "See [do reality checks work?](/guides/do-reality-checks-work/)"),
+    ],
+}
+
+EN["guides"]["wbtb"] = {
+    "slug": "wake-back-to-bed-technique",
+    "nav": "Wake back to bed (WBTB)",
+    "card": "Wake back to bed: when to set the alarm, how long to stay up, what to do, and what it costs.",
+    "title": "Wake Back to Bed (WBTB): Timing and Cost | Onira",
+    "desc": "Wake back to bed (WBTB) for lucid dreams: when to wake, how long to stay up, what to do "
+            "while awake, and the cost to your sleep. With sources.",
+    "h1": "Wake back to bed (WBTB): timing, method and cost",
+    "lede": "Wake back to bed is less a technique than a time slot: a short awakening late in the night, "
+            "in which MILD or SSILD are practised. It is part of what produced the best results in the "
+            "research, and it is also what costs sleep.",
+    "answer": "Set a gentle alarm for about five hours after you fall asleep, stay up only briefly, "
+              "practise MILD or SSILD, and go back to sleep quickly: in the largest study, falling asleep "
+              "fast after the technique predicted success {S7}. It fragments your sleep by design "
+              "{S16}, so keep it to two or three nights a week, and skip it during insomnia or before a "
+              "day when you must drive early or be fully alert.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S7", "S9", "S16", "S17"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("Why wake in the night",
+         ["Sleep comes in cycles, and the periods of dreaming sleep (REM) are longer later in the "
+          "night. A brief awakening at that point leaves the mind more alert as it goes back into "
+          "dreaming sleep {S7, S9}. Wake back to bed uses both: you wake where long dreams are close, "
+          "and you go back in with a fresher mind.",
+          "It is rarely used alone. It is the slot in which the techniques with the best evidence, "
+          "[MILD](/guides/mild-technique-lucid-dreams/) and [SSILD](/guides/ssild-technique/), are "
+          "practised {S7, S9}."],
+         []),
+        ("Method",
+         [],
+         ["Choose the night. Not before a day when you must drive early or be fully alert, not if "
+          "you work night shifts, not during a period of insomnia, and no more than two or three "
+          "nights a week.",
+          "Set an alarm for about five hours after you fall asleep, not for a clock time. Choose a "
+          "gentle sound at low volume, placed where you can turn it off without getting up.",
+          "When you wake, recall the dream you were in and note a few words in your "
+          "[journal](/guides/dream-journal-method/), in dim light.",
+          "Stay awake only briefly. Keep the light low and stay off messages and news; the aim is a "
+          "clear mind, not a waking day.",
+          "Lie down and practise MILD or SSILD, a few minutes at most.",
+          "Let yourself fall asleep. If sleep will not come, drop the practice for that night and "
+          "simply rest; a lost night of sleep is a worse result than no lucid dream."]),
+        ("How long to stay awake",
+         ["Keep it short. The studies we rely on describe the timing of the awakening, about five hours "
+          "into the night, and they found that falling asleep quickly after the technique went with "
+          "success: in the largest study, participants who finished MILD and fell asleep within five "
+          "minutes reported a lucid dream on 45.8 % of those nights {S7}. That figure is conditional, "
+          "about those nights only, not an overall success rate.",
+          "We have found no evidence that a long time awake helps, and a long awakening costs more "
+          "sleep and makes falling back asleep harder."],
+         []),
+        ("What it costs",
+         ["Wake back to bed interrupts sleep by design. Sleep researchers have argued that the attention "
+          "paid to the benefits of lucid dreaming has neglected the risks of frequent deliberate "
+          "induction, sleep disruption first {S16}.",
+          "There is a second, less obvious cost. In a study that followed people over two months, "
+          "deliberate attempts to induce lucid dreams predicted a rise in dissociation and schizotypy "
+          "symptoms, while how often people had lucid dreams was not itself linked to psychological "
+          "problems {S17}. These are early findings, but they are a reason to keep the practice "
+          "occasional.",
+          "Hence our caution: two or three nights a week at most, never during insomnia, never before "
+          "an early drive or a day when you must be fully alert. The full picture is on "
+          "[lucid dreaming risks](/guides/lucid-dreaming-risks-studies/)."],
+         []),
+        ("Evidence",
+         ["An Australian study of 169 people found that reality testing, wake back to bed and MILD "
+          "together raised lucid dreaming; reality testing alone was the least effective {S9}.",
+          "In the International Lucid Dream Induction Study (355 participants, one baseline week then "
+          "one practice week), the group combining reality testing, wake back to bed and MILD reported "
+          "lucid dreams on 17.4 % of nights in the practice week, against 9.4 % in the baseline week "
+          "{S7}."],
+         []),
+        ("Limits",
+         ["In these studies wake back to bed is always combined with another technique, so its own "
+          "effect cannot be separated {S7, S9}. The practice lasted one week {S7}. Lucid dreams were "
+          "self-reported. And \"about five hours\" is a typical figure, not one tuned to your nights: "
+          "if you regularly wake from a dream at another hour, that may be your slot."],
+         []),
+    ],
+    "faq": [
+        ("What time should I set the alarm?",
+         "Count about five hours from the time you fall asleep, not from a fixed clock time. If you fall "
+         "asleep at 11 pm, that is around 4 am."),
+        ("Can I do it every night?",
+         "We advise against it. It fragments sleep by design {S16}; keep it to two or three nights a "
+         "week, and stop if your sleep or your days get worse."),
+        ("What if I can't get back to sleep?",
+         "Stop the practice for that night and rest. If it happens often, wake back to bed is not for "
+         "you at the moment, and if you are dealing with insomnia, skip it altogether."),
+        ("Do I need to wake up in the night to lucid dream?",
+         "No. Some people have lucid dreams without any practice. But the best results in the research "
+         "came from techniques practised during a night awakening {S7, S9}."),
+        ("Should I use my phone while I'm awake?",
+         "Only to switch off the alarm or note your dream. Messages and news pull the mind towards the "
+         "day, which is the opposite of what you want before going back to sleep."),
+    ],
+}
+
+EN["guides"]["ssild"] = {
+    "slug": "ssild-technique",
+    "nav": "SSILD: the senses technique",
+    "card": "SSILD, the senses technique: the steps, why it suits a guided audio, and what the evidence "
+            "says.",
+    "title": "SSILD Technique: Steps and Evidence | Onira",
+    "desc": "SSILD, the senses-initiated lucid dream technique: the steps (sight, hearing, touch), when "
+            "to practise, and how it compared with MILD in the studies.",
+    "h1": "SSILD: the senses technique for lucid dreaming",
+    "lede": "SSILD (Senses Initiated Lucid Dream) asks for no sentence to repeat and no scene to imagine: "
+            "only attention moving slowly through your senses, after a night awakening. In the largest "
+            "study so far, it did as well as MILD.",
+    "answer": "After a short awakening in the night, lie comfortably and move your attention through "
+              "sight (the dark behind your closed eyelids), hearing (the sounds around you) and touch "
+              "(the feeling of your body): a few quick cycles, then several slow ones, then stop and let "
+              "yourself fall asleep. In the largest study, SSILD was about as effective as MILD {S7}; a "
+              "later review calls it a promising candidate that still needs replication {S6}. It is "
+              "training, never a guarantee.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S7", "S6", "S5"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("What SSILD is",
+         ["SSILD did not come out of a laboratory. It spread among practitioners online, and "
+          "researchers tested it later, alongside MILD, in the International Lucid Dream Induction "
+          "Study {S7}.",
+          "Where MILD works with an intention and an imagined scene, SSILD works with attention alone. "
+          "You do not try to see, hear or feel anything special; you only notice what is already "
+          "there, one sense after another, and then let go. There is no sentence to remember, no "
+          "breathing to control, nothing to get right."],
+         []),
+        ("Method",
+         ["Practise it during a [night awakening](/guides/wake-back-to-bed-technique/), after about "
+          "five hours of sleep, as in the studies {S7}."],
+         ["Settle in the position you usually sleep in, eyes closed.",
+          "Sight: bring your attention to the darkness behind your eyelids. Do not look for images; "
+          "just notice what is there, even if it is only dark.",
+          "Hearing: move your attention to sounds, in the room, outside, in your own body. Just notice "
+          "them, without naming or judging.",
+          "Touch: move your attention to your body, its weight on the mattress, the blanket, "
+          "warmth, tingling, any sensation.",
+          "Do a few quick cycles first: a few seconds on each sense, then the next.",
+          "Then several slow cycles: stay longer on each sense, without hurrying.",
+          "Let go. Stop the cycles and fall asleep as you normally would, without trying to hold on to "
+          "anything."]),
+        ("What you may notice",
+         ["As you drift, you may see images or feel sensations of falling asleep: the hypnagogic "
+          "images most people know from the edge of sleep. They are normal. Let them be, without "
+          "chasing them.",
+          "Do not worry about counting the cycles exactly or about doing them perfectly. If you fall "
+          "asleep in the middle of a cycle, that is fine: falling asleep quickly after the technique "
+          "went with success in the largest study {S7}."],
+         []),
+        ("Why it suits a guided audio",
+         ["SSILD is the easiest technique to follow with a narrator. The voice paces the cycles, so "
+          "you have nothing to count or remember, and it can slow down as the cycles slow down, then "
+          "fall silent when it is time to let go.",
+          "It also needs no breathing cues at all, which makes it a good fit for people who find that "
+          "attention to the breath makes them tense."],
+         []),
+        ("Evidence",
+         ["The International Lucid Dream Induction Study had 355 participants, one baseline week and "
+          "then one practice week. MILD and SSILD were similarly effective, and a hybrid of the two "
+          "added nothing. Falling asleep quickly after the technique and good dream recall predicted "
+          "success {S7}.",
+          "A 2023 systematic review of 19 newer studies covering 14 techniques found MILD the most "
+          "effective, and named SSILD among the competitive candidates that need replication {S6}."],
+         []),
+        ("Limits",
+         ["Most of the evidence for SSILD comes from one large study, with one week of practice and "
+          "lucid dreams reported by participants {S7}. The review that followed asked for replication "
+          "before drawing firm conclusions {S6}. And, as for every technique, no method works reliably "
+          "for everyone {S5}."],
+         []),
+        ("MILD or SSILD?",
+         ["The research does not separate them, so choose by temperament. If you like a clear "
+          "intention and a scene to rehearse, try [MILD](/guides/mild-technique-lucid-dreams/). If "
+          "repeating a sentence feels like work, or your mind wanders when you imagine, SSILD may "
+          "suit you better. Combining them in the same night added nothing in the study {S7}: pick "
+          "one and keep it for a few weeks."],
+         []),
+    ],
+    "faq": [
+        ("How many cycles should I do?",
+         "The usual description is a few quick cycles, then several slow ones. There is no tested "
+         "number; do not count precisely, and stop when you feel sleep coming."),
+        ("What if I fall asleep during the cycles?",
+         "That is fine. Falling asleep quickly after the technique went with success in the largest "
+         "study {S7}."),
+        ("Can I do SSILD at bedtime?",
+         "You can, but it was tested after a night awakening, about five hours into the night {S7}, "
+         "when dreaming periods are longer."),
+        ("Can I combine SSILD with MILD?",
+         "A MILD/SSILD hybrid added nothing in the largest study {S7}. Pick the one you prefer."),
+        ("Does SSILD involve breathing exercises?",
+         "No. It only moves attention through sight, hearing and touch, so it works for people who "
+         "prefer to leave their breathing alone."),
+    ],
+}
+
+EN["guides"]["reality_checks"] = {
+    "slug": "do-reality-checks-work",
+    "nav": "Reality checks",
+    "card": "Reality checks: the popular ones, what the studies found, and when they may still help.",
+    "title": "Do Reality Checks Work for Lucid Dreams? | Onira",
+    "desc": "Reality checks are the most popular lucid dream advice online. What they are, what two "
+            "large studies found, and when they may still be worth doing.",
+    "h1": "Reality checks: do they work?",
+    "lede": "Reading a text twice, pushing a finger against your palm, glancing at a clock: reality checks "
+            "are the first thing most people meet when they look up lucid dreaming. The research gives "
+            "them a modest place.",
+    "answer": "On their own, not much. In two of the largest studies, reality checks alone were the least "
+              "effective technique {S9} and did not work over a week of practice {S7}. They may still "
+              "help as part of a combined practice: the group that paired them with a night awakening "
+              "and MILD reported lucid dreams on 17.4 % of nights in the practice week, against 9.4 % "
+              "the week before {S7}. If you only have time for one technique, choose MILD.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S9", "S7", "S5", "S6"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("What reality checks are",
+         ["A reality check is a short test, done several times a day, of whether you are dreaming. The "
+          "idea is that a habit practised often while awake will carry over into dreams: one night, "
+          "you will do the test inside a dream, it will fail, and you will realise you are dreaming.",
+          "It is an appealing idea, and easy to explain, which is probably why it is the most common "
+          "advice online. The question is whether it works."],
+         []),
+        ("The popular checks",
+         ["The usual ones rely on things that tend to behave strangely in dreams. Reading a text, "
+          "looking away and reading it again, to see whether it changed. Pushing a finger against the "
+          "palm of the other hand, to see whether it goes through. Looking at a clock twice, to see "
+          "whether the time makes sense.",
+          "No study we know of has compared one check with another, so there is no \"best\" check. "
+          "Choose one or two that you can do discreetly, anywhere."],
+         []),
+        ("Method, if you do them",
+         [],
+         ["Pick one or two checks and keep them; changing every day spreads your attention thin.",
+          "Tie them to moments rather than to a timer: when something surprises you, when you walk "
+          "through a door, when you pick up your phone.",
+          "Ask the question for real: \"Am I dreaming right now?\" Look around for anything odd before "
+          "answering. A check done mechanically is unlikely to come back inside a dream.",
+          "Note in your [journal](/guides/dream-journal-method/) the things that recur in your dreams. "
+          "Doing a check when you meet one of them in waking life links the habit to your own dreams.",
+          "Combine them with a night practice, MILD after a short awakening, a few nights a week. "
+          "That is the setting in which they were part of a result {S7, S9}."]),
+        ("Evidence",
+         ["An Australian study of 169 people compared reality testing, wake back to bed and MILD. The "
+          "three together raised lucid dreaming; reality testing alone was the least effective "
+          "{S9}.",
+          "The International Lucid Dream Induction Study (355 participants, one baseline week then one "
+          "practice week) found reality testing ineffective over one week. In the group combining "
+          "reality testing, wake back to bed and MILD, lucid dreams were reported on 17.4 % of nights "
+          "in the practice week, against 9.4 % in the baseline week {S7}.",
+          "The reviews point the same way: no technique reliably induces lucid dreams {S5}, and among "
+          "the techniques studied over the last decade, MILD came out best {S6}."],
+         []),
+        ("When they may still help",
+         ["As part of a combined practice. Reality checks were in the combined group that improved "
+          "{S7}, even though they did little on their own. They cost nothing at night, take seconds, "
+          "and train the habit of noticing oddities, which is what MILD rehearses in imagination.",
+          "If you enjoy them, keep them as a complement. If they feel like a chore, drop them and put "
+          "the effort into recall and a night technique instead."],
+         []),
+        ("Limits",
+         ["The evidence covers short periods, a week of practice in the largest study {S7}, so a "
+          "slower effect over months cannot be ruled out. Lucid dreams were self-reported. And within "
+          "the combined group, the share of each technique cannot be separated exactly {S7, S9}."],
+         []),
+        ("An honest verdict",
+         ["Reality checks are not useless, but they are not the method they are often presented as. On "
+          "their own they did little in the best studies; their place is beside a night technique, "
+          "not instead of one. If you have limited time, spend it on remembering your dreams and on "
+          "[MILD](/guides/mild-technique-lucid-dreams/)."],
+         []),
+    ],
+    "faq": [
+        ("Which reality check is the best?",
+         "No study we know of compares them. Choose one you can do anywhere, and do it with real "
+         "attention."),
+        ("How many reality checks a day?",
+         "There is no tested number. A handful of attentive checks, tied to moments of your day, is "
+         "more useful than dozens done on autopilot."),
+        ("Do reality checks work on their own?",
+         "Not in the best studies: least effective in one {S9}, ineffective over a week in the "
+         "other {S7}."),
+        ("Can reality checks be harmful?",
+         "They cost no sleep. But if checking makes you doubt what is real when you are awake, or makes "
+         "you anxious, stop, and talk to a professional if the feeling stays."),
+        ("Why are they recommended everywhere, then?",
+         "They are easy to explain and need no night awakening. The research supports them only as "
+         "part of a combined practice {S7}."),
+    ],
+}
+
+EN["guides"]["hypnosis_lucid"] = {
+    "slug": "hypnosis-and-lucid-dreaming",
+    "nav": "Hypnosis and lucid dreams",
+    "card": "Hypnosis and lucid dreams: what the studies show, what they do not, and what Onira claims.",
+    "title": "Hypnosis and Lucid Dreams: What Research Shows | Onira",
+    "desc": "Can hypnosis bring on lucid dreams? What a 1984 study and a strict 2023 replication found, "
+            "what they don't show, and what Onira does and does not claim.",
+    "h1": "Hypnosis and lucid dreams: what the research shows",
+    "lede": "Onira is a hypnosis app, so this page matters to us more than most. It says plainly what the "
+            "research found about hypnosis and lucid dreaming, including the result that does not "
+            "flatter hypnosis.",
+    "answer": "Hypnosis has not been shown to bring on more lucid dreams than the same technique without "
+              "it. A small 1984 study reported striking results with post-hypnotic suggestion {S10}, but "
+              "a stricter laboratory replication in 2023 found that a sound cue during sleep helped while "
+              "hypnosis added nothing: 3 %, 6 % and 6 % of dream reports were lucid in the control, "
+              "sound-cue and hypnosis conditions {S11}. What hypnosis can offer is a comfortable way to "
+              "relax, set the intention and rehearse it.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S10", "S11", "S5", "S4", "S6", "S7"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("The idea: a suggestion that acts later",
+         ["A post-hypnotic suggestion is a suggestion given during hypnosis that is meant to take effect "
+          "afterwards. Applied to lucid dreaming, it would be something like: \"tonight, when something "
+          "odd happens in a dream, you will realise that you are dreaming.\"",
+          "The idea is old and attractive, and a 2012 systematic review listed post-hypnotic suggestion "
+          "among the promising but unconfirmed methods {S5}. Two studies tested it directly."],
+         []),
+        ("The 1984 study",
+         ["J. R. Dane's dissertation at the University of Virginia, of which a summary was published in "
+          "Lucidity Letter, compared two groups of 15: one received waking instructions for lucid "
+          "dreaming, the other the same instructions plus post-hypnotic suggestion. It reported "
+          "striking results for the hypnosis group {S10}.",
+          "This result is often quoted, but it cannot carry much weight: two small groups, a "
+          "dissertation rather than a peer-reviewed paper, and only a summary available."],
+         []),
+        ("The 2023 replication",
+         ["Peters, Erlacher, Müller and Schredl ran a stricter laboratory study, published in "
+          "Somnologie. During sleep, participants heard either an acoustic cue saying \"you are "
+          "dreaming\" or a neutral cue (their own name), with or without hypnotic enhancement "
+          "beforehand {S11}.",
+          "The acoustic cue gave more lucid dreams than the neutral one. Hypnotic enhancement added "
+          "nothing. Under strict criteria, lucidity appeared in 3 % of dream reports in the control "
+          "condition, 6 % with the acoustic cue and 6 % with hypnosis {S11}.",
+          "In other words, what mattered was a cue that reached the dreamer during sleep, not hypnosis. "
+          "And even with that cue, lucid dreams stayed rare under strict criteria."],
+         []),
+        ("What the studies show, and what they don't",
+         ["They show that in the strictest test so far, hypnosis did not add lucid dreams to the same "
+          "suggestion without it {S11}. That is the result Onira's wording follows.",
+          "They do not show that hypnosis is useless for everything around lucid dreaming. Nobody has "
+          "measured whether a hypnosis session makes MILD easier to practise, more pleasant, or easier "
+          "to keep up for weeks. Nor is one laboratory study the last word. But until better evidence "
+          "comes, the honest position is that hypnosis is a way to do a technique, not a way to "
+          "improve its results."],
+         []),
+        ("Hypnosis and remembering dreams",
+         ["Hypnosis has also been used for dream recall. Deirdre Barrett, a Harvard psychologist, "
+          "has described giving people who rarely remember their dreams direct suggestions to remember "
+          "them {S4}. These are clinical observations, not a controlled trial, so they show a use, not "
+          "a proven effect."],
+         []),
+        ("How hypnosis fits the techniques that work",
+         ["The best-studied technique, MILD, came out most effective in a review of the last decade's "
+          "studies {S6}. Its core is an intention and a mental rehearsal: imagining yourself back in a "
+          "dream, noticing something odd, realising it is a dream. That is exactly what a hypnosis "
+          "session delivers naturally. SSILD, which did as well as MILD in the largest study {S7}, is "
+          "a paced cycle of attention through the senses, which a narrator can lead.",
+          "And in that study, falling asleep quickly after the technique went with success {S7}. A "
+          "session that ends by letting you drift off, rather than by waking you up, fits that."],
+         []),
+        ("Method: a hypnosis-led MILD practice",
+         ["If you want to combine the two, this is the shape we recommend, during a short awakening "
+          "after about five hours of sleep, a few nights a week:"],
+         ["Settle and relax: a short induction, or your own "
+          "[self-hypnosis](/guides/how-to-learn-self-hypnosis/) routine.",
+          "Recall the dream you just woke from, in detail.",
+          "Set the intention: \"next time I'm dreaming, I will remember that I'm dreaming.\"",
+          "Rehearse: imagine yourself back in the dream, noticing an odd detail and realising, calmly, "
+          "that it is a dream.",
+          "Let the session fade into sleep, without a wake-up at the end."]),
+        ("What Onira does and does not claim",
+         ["Onira uses hypnosis for what it is good at here: relaxing, setting the intention clearly, "
+          "rehearsing it, and letting you fall asleep. We do not claim that hypnosis makes lucid dreams "
+          "more likely than the same technique without it, we do not promise a lucid dream on any "
+          "night, and we offer no substances or supplements.",
+          "If you read elsewhere that hypnosis is a shortcut to lucid dreams, check the source. The "
+          "strictest study we know of says otherwise {S11}."],
+         []),
+    ],
+    "faq": [
+        ("Can hypnosis give me lucid dreams?",
+         "It has not been shown to. In the strictest study, hypnotic enhancement added nothing to the "
+         "same cue without it {S11}. Hypnosis can help you relax, set the intention and rehearse it."),
+        ("Is the 1984 study wrong?",
+         "We cannot say. It reported striking results with two groups of 15 {S10}, but it was a "
+         "dissertation known through a summary, and the stricter 2023 replication did not find an "
+         "effect of hypnosis {S11}."),
+        ("Is hypnosis the same state as a lucid dream?",
+         "No. Hypnosis is practised awake, with focused attention; a lucid dream happens during sleep. "
+         "Hypnosis can lead you towards sleep, which is why a session can end by letting you drift off."),
+        ("Can hypnosis help me remember my dreams?",
+         "Hypnotic suggestions to remember dreams have been used in clinical practice, including with "
+         "people who rarely recall them {S4}. That is clinical experience, not a trial."),
+        ("Why does Onira still use hypnosis for dreams?",
+         "Because the techniques with the best evidence ask for relaxation, an intention and a mental "
+         "rehearsal {S6, S7}, and a guided session is a comfortable way to do all three. We say what it "
+         "does, and no more."),
+    ],
+}
+
+EN["guides"]["tlr"] = {
+    "slug": "sound-cues-lucid-dreaming-tlr",
+    "nav": "Sound cues during sleep (TLR)",
+    "card": "Sound cues during sleep (TLR): how it works, the lab and home studies, and what a phone can do.",
+    "title": "Sound Cues for Lucid Dreams (TLR) | Onira",
+    "desc": "Targeted lucidity reactivation (TLR): a sound learned before sleep, replayed during "
+            "dreaming sleep. Lab and home studies, limits, and what a phone can do.",
+    "h1": "Sound cues during sleep (TLR): the newest method",
+    "lede": "The newest approach to lucid dreaming does not rely only on what you do before sleep: it "
+            "sends a reminder into the dream itself. The first results are promising, and the method "
+            "is still experimental.",
+    "answer": "Targeted lucidity reactivation (TLR) pairs a sound, sometimes with a light, with a short "
+              "lucid-mindset exercise before sleep, then replays it softly during dreaming sleep so that "
+              "you recognise it inside the dream. In a laboratory nap, 50 % of cued participants had a "
+              "verified lucid dream against 17 % without cues {S12}; with a phone app at home, lucid "
+              "dreams rose from 0.74 to 2.11 a week on average {S15}. Promising, still experimental.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S12", "S15", "S11"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("How it works",
+         ["Before sleep, you do an exercise meant to put you in a lucid frame of mind, while a "
+          "particular sound (and in some studies a light) plays. The cue becomes linked to that frame "
+          "of mind. Later, during dreaming sleep (REM), the same cue is replayed softly. The aim is "
+          "that the dreamer recognises it inside the dream and remembers to ask whether this is a "
+          "dream {S12, S15}.",
+          "The name says as much: the cue reactivates, at a targeted moment, what was trained before "
+          "sleep."],
+         []),
+        ("Method, as the studies ran it",
+         ["This is how the research protocols worked. It is a description, not instructions for home "
+          "use."],
+         ["Before sleep: a training session in which the cue plays while the participant practises "
+          "the lucid-mindset exercise {S12, S15}.",
+          "During sleep: the cue is replayed softly. In the laboratory, sleep was monitored so the cue "
+          "could be played during dreaming sleep {S12}; at home, a phone app played it without knowing "
+          "the sleep stage {S15}.",
+          "In the dream: the dreamer may recognise the cue and realise that this is a dream.",
+          "In the laboratory, a lucid dream was confirmed by a signal the sleeper made from inside the "
+          "dream {S12}."]),
+        ("The laboratory study",
+         ["Carr, Konkoly, Mallett and colleagues tested TLR during a morning nap in the laboratory. "
+          "Among participants who received the cues during sleep, 50 % had a signal-verified lucid "
+          "dream, against 17 % of those who had no cues during sleep. The sample was small {S12}."],
+         []),
+        ("The home study",
+         ["Konkoly, Whitmore, Mallett, Mazurek and Paller moved the method home, with a smartphone app "
+          "and no sleep staging. On average, lucid dreams rose from 0.74 to 2.11 per week. On "
+          "alternating nights, the trained cue did better than dummy cues or no cues: 17 % against 5 % "
+          "of participants on one of the comparisons {S15}."],
+         []),
+        ("A related result",
+         ["A 2023 laboratory study found something close: a spoken cue during sleep, \"you are "
+          "dreaming\", gave more lucid dreams than a neutral cue, while adding hypnosis beforehand did "
+          "not help {S11}. In that study, the cue during sleep mattered; the hypnosis did not."],
+         []),
+        ("Limits",
+         ["The laboratory sample was small {S12}. At home, the authors themselves point out two limits: "
+          "without sleep staging, the app cannot aim at dreaming sleep, and the cues can wake the "
+          "sleeper {S15}. The home figures are averages, "
+          "and these are only the first studies of the method."],
+         []),
+        ("What a phone can and cannot do",
+         ["A phone can run the pre-sleep training and play the cue during the night. That makes TLR the "
+          "most promising \"tech\" method, and the only one a phone can partly do.",
+          "What it cannot do, without a way to measure sleep stages, is know when you are in dreaming "
+          "sleep. A cue played at the wrong time may do nothing, and a cue played too loudly may wake "
+          "you {S15}, which costs sleep like any night awakening. Onira does not offer sound cues "
+          "today."],
+         []),
+    ],
+    "faq": [
+        ("Can I try TLR at home?",
+         "The home study used a research app {S15}. We know of no evidence for other apps, so treat any "
+         "home setup as an experiment, keep the sound low, and stop if it wakes you."),
+        ("Will the sound wake me up?",
+         "It can: the authors of the home study list waking the user as a limit {S15}. That is the main "
+         "trade-off of playing cues without knowing the sleep stage."),
+        ("Is TLR better than MILD?",
+         "They have not been compared head to head in the studies we rely on. TLR adds a cue during sleep "
+         "to a pre-sleep exercise; the results so far are promising but come from small or early "
+         "studies {S12, S15}."),
+        ("Is it the same as listening to hypnosis while asleep?",
+         "No. TLR uses a short cue linked to a training exercise. In a related study, a cue during sleep "
+         "helped and hypnosis added nothing {S11}."),
+        ("Is it safe?",
+         "The studies did not report on risks in detail. Cues that wake you cost sleep, so the cautions "
+         "for night practice below apply."),
+    ],
+}
+
+EN["guides"]["lucid_risks"] = {
+    "slug": "lucid-dreaming-risks-studies",
+    "nav": "Lucid dreaming risks: the studies",
+    "card": "The risks of lucid dream training, study by study: sleep, dissociation, sleep paralysis, "
+            "nightmares.",
+    "title": "Lucid Dreaming Risks: What the Studies Say | Onira",
+    "desc": "The studies on lucid dreaming risks: fragmented sleep, dissociation after deliberate "
+            "training, sleep paralysis, nightmares. What they show, how to weigh them.",
+    "h1": "Lucid dreaming risks: what the studies say",
+    "lede": "The beginner page on safety gives the practical answer. This one goes through the studies "
+            "behind it, what each found, and how much weight it can carry.",
+    "answer": "The main known cost is sleep: techniques built on night awakenings fragment it by design "
+              "{S16}. In a study that followed people over two months, deliberate induction predicted "
+              "more dissociation and schizotypy symptoms, while how often people had lucid dreams was "
+              "unrelated to psychopathology {S17}. Sleep paralysis and lucid dreaming tend to go "
+              "together {S21}. The evidence is early and mixed {S18}: enough for caution, not for "
+              "alarm.",
+    "level": "advanced",
+    "parent": "lucid_safe",
+    "safety_box": True,
+    "sources": sources("S16", "S17", "S18", "S21", "S19", "S13", "S14"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("Two different questions",
+         ["\"Is lucid dreaming risky?\" mixes two questions. One is about having lucid dreams, which "
+          "about half of adults have had at least once {S14}. The other is about training for them "
+          "deliberately, with night awakenings, techniques and weeks of effort.",
+          "The research so far separates the two, and the difference matters: the costs found are "
+          "about deliberate training, not about lucid dreams as such {S17}."],
+         []),
+        ("Fragmented sleep",
+         ["The best-supported techniques are practised during a night awakening, which interrupts sleep "
+          "by design. Vallat and Ruby argue that the focus on the benefits of lucid dreaming has "
+          "neglected the risks of frequent deliberate induction, sleep disruption first {S16}.",
+          "This is the cost everyone who trains pays, to some degree. It is why we advise no more than "
+          "two or three nights a week, and none during insomnia."],
+         []),
+        ("Dissociation and schizotypy",
+         ["Aviram and Soffer-Dudek studied 187 people, 78 of whom were followed up two months later. "
+          "Deliberate attempts to induce lucid dreams predicted an increase in dissociation (feeling "
+          "detached from yourself or your surroundings) and schizotypy (a tendency towards unusual "
+          "perceptions and beliefs) over those two months. Lucid dream frequency itself was unrelated "
+          "to psychopathology, and the intensity of lucid dreams was inversely related to several "
+          "symptoms {S17}.",
+          "In a later commentary, Soffer-Dudek asks whether lucid dreams are good for us and calls the "
+          "evidence mixed {S18}. Read together: lucid dreams are not shown to harm, but deliberately "
+          "chasing them may not suit everyone, especially people prone to dissociation."],
+         []),
+        ("Sleep paralysis",
+         ["Sleep paralysis is waking in the mind while the body is still in the stillness of dreaming "
+          "sleep, sometimes with vivid, frightening images. In a survey of 1,928 people, Denis and "
+          "Poerio found that sleep paralysis and lucid dreaming frequency were positively related, "
+          "most of all for episodes with vestibular-motor sensations (feelings of movement, such as "
+          "floating). Dissociative experiences predicted both {S21}.",
+          "A link in a survey does not show that one causes the other. But if sleep paralysis "
+          "frightens you, it is a good reason not to train. It passes on its own; focusing on a small "
+          "movement, a finger or a toe, or on a sound in the room can help it end. That advice is "
+          "common practice, not trial evidence. Frequent or frightening episodes deserve a doctor."],
+         []),
+        ("Nightmares and lucid dreaming therapy",
+         ["Lucid dreaming is studied as a treatment for nightmares. A 2019 review found 10 studies, "
+          "mostly case reports, and called the evidence scarce and inconsistent {S19}.",
+          "So it remains research, not a treatment to try alone. Recurring nightmares, especially after "
+          "a traumatic event, deserve a doctor or a sleep specialist; Onira does not offer nightmare "
+          "sessions."],
+         []),
+        ("What the studies don't show",
+         ["They do not show that lucid dreams themselves are harmful. In the follow-up study, how often "
+          "people had lucid dreams was unrelated to psychopathology, and more intense lucid dreams went "
+          "with fewer symptoms {S17}. Most of the findings are associations from surveys, which cannot "
+          "say what causes what {S18, S21}.",
+          "Nor do they show that training is safe for everyone. The two-month follow-up involved 78 "
+          "people {S17}: a warning sign worth taking seriously, not a measurement of the risk."],
+         []),
+        ("Substances",
+         ["Some substances are sold or discussed as aids to lucid dreaming. They are medical territory: "
+          "talk to a doctor. Onira offers nothing of the kind."],
+         []),
+        ("How to weigh it",
+         ["A sensible way to put the research into practice:"],
+         ["Start with remembering your dreams. No downside is known, and good recall comes first anyway.",
+          "Check the contraindications in the box below. If one applies to you, do not train.",
+          "If you train, limit the night awakenings to two or three nights a week, never before a day "
+          "when you must drive early or be fully alert.",
+          "Watch for three signs: your sleep gets worse, the practice makes you anxious, or dreams start "
+          "to feel hard to tell apart from waking life.",
+          "If one appears, stop the night practice and talk to a professional. Keep the journal if you "
+          "enjoy it."]),
+        ("Benefits, briefly",
+         ["People use lucid dreams to enjoy dreaming, to rehearse a movement, or to explore an idea "
+          "{S13}. Research on these uses is early, so they are reasons people practise, not proven "
+          "benefits to set against the costs."],
+         []),
+    ],
+    "faq": [
+        ("Can lucid dreaming make you lose touch with reality?",
+         "The research does not show that lucid dreams do. It does link deliberate training with more "
+         "dissociation in some people {S17}. If dreams start to feel hard to tell apart from waking "
+         "life, stop and talk to a professional."),
+        ("Is lucid dreaming bad for sleep?",
+         "Lucid dreams themselves are not known to harm sleep. Training that wakes you in the night does "
+         "cost sleep {S16}, which is why we suggest two or three nights a week at most."),
+        ("Is sleep paralysis dangerous?",
+         "It is frightening rather than known to be dangerous, and it passes on its own. It is linked "
+         "with lucid dreaming {S21}. If episodes are frequent or frighten you, talk to a doctor, and do "
+         "not train for lucid dreams."),
+        ("Can lucid dreaming cure nightmares?",
+         "It is being studied, but the evidence is scarce and inconsistent {S19}. See a doctor or a sleep "
+         "specialist for recurring nightmares."),
+        ("What about galantamine or supplements?",
+         "They are medical territory. Talk to a doctor; Onira offers nothing of the kind."),
+    ],
+}
+
+FR["guides"]["dream_journal"] = {
+    "slug": "journal-de-reves-methode",
+    "nav": "Le journal de rêves",
+    "card": "Le journal de rêves en détail : comment le tenir dans la durée, et ce qu'en disent les études.",
+    "title": "Journal de rêves : méthode et preuves | Onira",
+    "desc": "Tenir un journal de rêves qui marche : quoi écrire, à quel moment, papier ou téléphone, et ce "
+            "que les études ont montré sur le souvenir des rêves.",
+    "h1": "Le journal de rêves : méthode et preuves",
+    "lede": "Le journal de rêves est l'outil le plus simple de la recherche sur les rêves, et celui dont les "
+            "résultats sont les plus nets. Voici comment le tenir, ce que les études ont trouvé, et où "
+            "s'arrêtent leurs conclusions.",
+    "answer": "Gardez un carnet ou une note de téléphone à portée de main, et écrivez chaque matin avant de "
+              "vous lever : d'abord les détails (images, lieux, personnes, émotions), puis l'histoire, puis "
+              "un titre court. Les matins sans souvenir, notez « pas de rêve ». Dans une étude menée "
+              "auprès de 285 personnes, deux semaines de journal ont augmenté le souvenir chez celles qui "
+              "se rappelaient peu ou moyennement leurs rêves, mais pas chez celles qui s'en souvenaient "
+              "déjà beaucoup {S1}.",
+    "level": "advanced",
+    "parent": "remember_dreams",
+    "sources": sources("S1", "S2", "S3", "S7"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Pourquoi le journal marche",
+         ["Tout le monde rêve ; ce qui change, c'est la part du rêve qui survit au réveil. Le souvenir "
+          "dépend surtout de l'attention portée aux rêves et de ce qui se passe dans les premières "
+          "secondes après le réveil. Le journal agit sur les deux : il donne au matin une première tâche "
+          "fixe, et il rappelle, nuit après nuit, que les rêves valent la peine d'être gardés.",
+          "L'attention suffit déjà à faire une différence. Dans des études anciennes, le simple fait "
+          "d'encourager les gens à se souvenir de leurs rêves augmentait le souvenir {S3}. Écrire chaque "
+          "matin transforme cet encouragement en habitude, et c'est cette habitude que les études sur "
+          "le journal ont mesurée {S1, S2}."],
+         []),
+        ("La méthode",
+         ["Les étapes ci-dessous sont la pratique courante de la recherche sur le souvenir des rêves et "
+          "de ceux qui tiennent un journal depuis des années. Elles n'ont pas été testées une à une "
+          "dans un essai ; chacune découle de la façon dont les rêves s'effacent."],
+         ["Préparez-le la veille. Le carnet ouvert avec un stylo posé dessus, ou l'application de notes "
+          "prête sur le téléphone, à portée de main sans avoir à vous lever. En vous couchant, "
+          "dites-vous une fois, simplement, que vous vous souviendrez de vos rêves.",
+          "Au réveil, ne bougez pas. Les yeux fermés, le corps immobile, laissez revenir la dernière "
+          "image, puis remontez le fil : ce qui venait avant, et encore avant.",
+          "Écrivez avant tout le reste. Avant la salle de bains, avant le moindre message. Le même "
+          "moment chaque matin finit par devenir automatique.",
+          "Les détails avant l'histoire. Notez les images, les lieux, les personnes, les couleurs, les "
+          "mots entendus et l'ambiance du rêve. Au début, vous n'avez que des fragments, et les écrire "
+          "ramène souvent l'histoire avec eux.",
+          "Puis l'histoire, au présent : « Je suis dans un train, la gare n'a pas de nom. » Écrire comme "
+          "si la scène se déroulait encore vous fait décrire au lieu de résumer.",
+          "Ajoutez la date, un titre court et quelques mots-clés : lieux, personnes, ambiances, tout ce "
+          "qui revient. Le titre permet de retrouver un rêve ; les mots-clés font apparaître des "
+          "motifs au fil des semaines.",
+          "Les matins vides, notez quand même « pas de rêve » et la date, éventuellement avec la "
+          "qualité de votre nuit. Cela entretient l'habitude et l'attention, et c'est sur elles que "
+          "repose l'effet du journal."]),
+        ("Mots-clés et signes de rêve",
+         ["Au bout de quelques semaines, relisez vos mots-clés. Vous y trouverez peut-être des lieux, "
+          "des personnes ou des situations qui reviennent : l'ancienne école, une maison aux pièces "
+          "trop nombreuses, un téléphone qui refuse de composer le numéro. Ces éléments récurrents "
+          "sont souvent appelés signes de rêve.",
+          "Ils comptent si le rêve lucide vous intéresse. La technique la mieux étudiée, la "
+          "[MILD](/fr/guides/technique-mild-reve-lucide/), vous demande de vous imaginer de retour dans "
+          "un rêve en remarquant un détail étrange : vos propres signes de rêve sont les candidats "
+          "tout trouvés. Et dans la plus grande étude à ce jour, un bon souvenir des rêves faisait "
+          "partie de ce qui prédisait la réussite des techniques de rêve lucide {S7}. Le journal n'est "
+          "pas une technique de rêve lucide en soi, mais c'est en général par lui que ce chemin "
+          "commence."],
+         []),
+        ("Papier, téléphone ou voix",
+         ["Le papier a un avantage : pas d'écran, donc rien d'autre ne réclame votre attention dans la "
+          "première minute. Le téléphone est toujours à portée de main, mais les notifications sont "
+          "exactement ce qui ramène l'esprit vers la journée et chasse le rêve ; si vous l'utilisez, "
+          "ouvrez la note avant toute autre chose.",
+          "La dictée marche bien quand vous êtes encore à moitié endormi : enregistrez un mémo vocal "
+          "avec les mots-clés et l'histoire, et retranscrivez-le dans la journée. Quel que soit l'outil, "
+          "gardez le même, au même moment chaque matin, pour que la routine ne demande aucune décision."],
+         []),
+        ("Garder son journal pour soi",
+         ["Un journal de rêves est intime. Les rêves mettent régulièrement en scène des proches, des "
+          "situations gênantes, de la violence, la mort ou une chute : c'est la matière ordinaire des "
+          "rêves, pas le signe que quelque chose ne va pas. Gardez le journal là où vous seul le lisez, "
+          "et si votre application de notes se synchronise en ligne, sachez où vont vos textes.",
+          "Vous ne devez d'interprétation à personne. Les rêves ne sont ni des prédictions ni des "
+          "messages, et aucun dictionnaire des rêves ne peut vous dire ce que signifient les vôtres. Si "
+          "vous le souhaitez, ajoutez une ligne sur ce qu'un rêve vous a évoqué : c'est à vous d'en "
+          "juger."],
+         []),
+        ("Ce que montrent les études",
+         ["L'étude principale comparait les questionnaires et les journaux comme moyens de mesurer le "
+          "souvenir des rêves. Parmi ses résultats : sur 285 participants, tenir un journal pendant deux "
+          "semaines a augmenté le souvenir chez les personnes qui se rappelaient peu ou moyennement "
+          "leurs rêves. Chez celles qui s'en souvenaient déjà beaucoup, le journal n'a pas augmenté le "
+          "souvenir {S1}.",
+          "Une étude plus récente sur la même question a retrouvé cet « effet carnet » sur quatre "
+          "semaines de journal. Elle observe aussi que l'effet a tendance à s'estomper après la première "
+          "semaine quand la motivation baisse {S2}.",
+          "Des études plus anciennes avaient montré que de simples encouragements augmentaient le "
+          "souvenir (Halliday, 1992 ; Redfering et Keller, 1974). Nous les connaissons par une revue "
+          "ultérieure, pas par les articles d'origine {S3}."],
+         []),
+        ("Les limites",
+         ["Les études sur le journal ont duré de deux à quatre semaines {S1, S2} : personne n'a mesuré ce "
+          "que donne un journal sur un an. Le souvenir y est ce que les gens rapportent, puisqu'un rêve "
+          "oublié ne peut pas être compté directement. Les personnes qui se souviennent déjà de la "
+          "plupart de leurs rêves ne doivent pas attendre du journal qu'il en ajoute {S1}. Et les "
+          "études sur l'encouragement sont anciennes et connues de seconde main {S3}.",
+          "Rien de cela ne rend le journal moins utile. Cela veut dire que son effet démontré est modeste "
+          "et précis : davantage de rêves retenus, surtout chez ceux qui en retiennent peu, à condition "
+          "de continuer à écrire après la première semaine."],
+         []),
+    ],
+    "faq": [
+        ("Quelle longueur pour une entrée ?",
+         "Le temps de poser le rêve sur le papier, pas plus. Un mot-clé est une entrée valable un matin "
+         "pressé. Ce qui compte, c'est d'écrire chaque jour, pas d'écrire bien."),
+        ("Faut-il écrire au milieu de la nuit ?",
+         "Si vous vous réveillez naturellement après un rêve, un mot-clé noté dans le noir suffit à le "
+         "retrouver le matin. Inutile de vous réveiller exprès pour tenir un journal : les réveils "
+         "volontaires relèvent de l'entraînement au rêve lucide, qui coûte du sommeil."),
+        ("Je me souviens déjà de mes rêves presque chaque matin. Est-ce utile ?",
+         "Le journal n'a pas augmenté le souvenir chez les personnes qui se souvenaient déjà beaucoup "
+         "{S1}. Il peut rester utile pour d'autres raisons : repérer des motifs et des signes de rêve, "
+         "ou préparer une pratique du rêve lucide."),
+        ("Ma motivation a baissé au bout d'une semaine. C'est normal ?",
+         "Oui, et la recherche l'a observé aussi : l'effet tend à s'estomper quand la motivation baisse "
+         "après la première semaine {S2}. Réduisez la tâche plutôt que d'arrêter : une ligne, ou un mot, "
+         "chaque matin."),
+        ("Que veulent dire mes rêves ?",
+         "Onira n'interprète pas les rêves et n'utilise pas de dictionnaire des rêves. Les rêves ne sont "
+         "ni des prédictions ni des messages. Si un rêve revient sans cesse, ou si des cauchemars "
+         "perturbent votre sommeil, parlez-en à un médecin ou à un spécialiste du sommeil."),
+    ],
+}
+
+FR["guides"]["mild"] = {
+    "slug": "technique-mild-reve-lucide",
+    "nav": "La MILD, pas à pas",
+    "card": "La MILD, la technique de rêve lucide la mieux étudiée : les quatre étapes, le bon moment et "
+            "les preuves.",
+    "title": "Technique MILD pour le rêve lucide, pas à pas | Onira",
+    "desc": "La MILD, technique de rêve lucide la mieux étudiée : les quatre étapes, quand la pratiquer, les "
+            "erreurs courantes et ce qu'ont trouvé les études.",
+    "h1": "La MILD pas à pas : la technique de rêve lucide la mieux étudiée",
+    "lede": "MILD signifie « Mnemonic Induction of Lucid Dreams », induction mnémonique du rêve lucide : "
+            "vous entraînez votre mémoire à remarquer, la prochaine fois, que vous rêvez. C'est la "
+            "technique la mieux étayée par la recherche récente, et elle est plus simple que son nom.",
+    "answer": "Pendant un bref réveil nocturne, en général après environ cinq heures de sommeil : rappelez-vous "
+              "le rêve que vous venez de quitter, répétez une intention comme « la prochaine fois que je "
+              "rêve, je me souviendrai que je rêve », imaginez-vous de retour dans ce rêve en comprenant "
+              "que c'en est un, et endormez-vous avec cette intention. La MILD arrive en tête d'une "
+              "synthèse des études des dix dernières années {S6}, mais c'est un entraînement, jamais une "
+              "garantie : aucune technique ne marche à coup sûr pour tout le monde {S5}.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S5", "S6", "S7", "S9", "S11"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Ce qu'est la MILD",
+         ["« Mnémonique » veut dire « qui concerne la mémoire ». La MILD fait appel à la mémoire qui vous "
+          "permet de penser à faire quelque chose plus tard, comme poster une lettre en rentrant : vous "
+          "répétez à l'avance le moment que vous voulez remarquer, pour qu'il vous revienne quand il "
+          "arrive. Ici, ce moment est le prochain rêve, et ce que vous voulez remarquer, c'est qu'il "
+          "s'agit d'un rêve.",
+          "Elle se pratique pendant un réveil nocturne, en général après environ cinq heures de sommeil "
+          "{S7}. Ce créneau, le [réveil nocturne (WBTB)](/fr/guides/technique-wbtb-reveil-nocturne/), "
+          "est celui où la recherche a obtenu ses meilleurs résultats."],
+         []),
+        ("La méthode",
+         ["Les quatre étapes, telles qu'elles ont été pratiquées dans les études {S7}, et ce que chacune "
+          "vous demande :"],
+         ["Rappelez-vous en détail le rêve dont vous sortez. Restez immobile, les yeux fermés, et "
+          "parcourez-le : les lieux, les personnes, ce qui s'est passé, ce que vous ressentiez. Si rien "
+          "ne revient, prenez un rêve récent de votre [journal](/fr/guides/journal-de-reves-methode/).",
+          "Répétez l'intention : « La prochaine fois que je rêve, je me souviendrai que je rêve. » "
+          "Dites-la intérieurement, lentement, en la pensant vraiment à chaque fois ; vos propres mots "
+          "conviennent tant que le sens reste le même.",
+          "Imaginez-vous de retour dans ce rêve, remarquant un détail étrange et comprenant que c'est un "
+          "rêve. Choisissez le détail qui n'avait pas de sens (un lieu, une personne, un texte qui a "
+          "changé) et voyez-vous vous arrêter dessus en pensant : je rêve. Puis imaginez calmement ce "
+          "que vous feriez : regarder autour de vous, laisser le rêve continuer.",
+          "Endormez-vous avec cette intention. Ne forcez pas, ne continuez pas à réciter ; laissez "
+          "l'intention être la dernière chose présente à votre esprit au moment de glisser dans le "
+          "sommeil."]),
+        ("Quand, et combien de temps",
+         ["En fin de nuit, les phases de sommeil paradoxal, celles où l'on rêve le plus, sont plus "
+          "longues, et un bref réveil laisse l'esprit plus alerte au moment d'y retourner {S7, S9}. "
+          "C'est pourquoi la MILD se pratique en général après environ cinq heures de sommeil, pendant "
+          "un bref réveil, plutôt qu'au coucher.",
+          "Gardez ce réveil court. Dans la plus grande étude, se rendormir vite après la technique "
+          "faisait partie de ce qui prédisait la réussite : les participants qui terminaient la MILD et "
+          "s'endormaient en moins de cinq minutes ont rapporté un rêve lucide 45,8 % de ces nuits-là "
+          "{S7}. C'est un chiffre conditionnel, qui porte sur les nuits où l'endormissement a été rapide, "
+          "pas un taux de réussite global.",
+          "Les étapes elles-mêmes prennent quelques minutes. Comme le réveil nocturne coûte du sommeil, "
+          "limitez la pratique à deux ou trois nuits par semaine, et lisez l'encadré de précautions "
+          "plus bas avant de commencer."],
+         []),
+        ("Les erreurs courantes",
+         ["Rester éveillé trop longtemps. Un long réveil rend plus difficile de se rendormir vite, et "
+          "se rendormir vite allait avec la réussite {S7}.",
+          "Sauter l'étape du souvenir. Un bon souvenir des rêves prédisait lui aussi la réussite {S7} ; "
+          "c'est la première étape qui donne sa matière à la répétition.",
+          "Réciter la phrase machinalement. L'intention agit comme une décision, pas comme une formule : "
+          "quelques fois avec attention valent mieux que beaucoup sans.",
+          "S'entraîner toutes les nuits. Cela coûte du sommeil, et des nuits écourtées n'aident personne.",
+          "Attendre un résultat en quelques nuits. Les études ont testé une semaine de pratique {S7}, et "
+          "aucune technique ne marche à coup sûr pour tout le monde {S5}. Raisonnez en semaines, et "
+          "comptez chaque nuit comme de l'entraînement, même quand rien ne se passe."],
+         []),
+        ("Ce que montrent les études",
+         ["Une revue systématique de 2012 a rassemblé 35 études sur l'induction du rêve lucide. La "
+          "plupart étaient de faible qualité méthodologique, et aucune technique ne provoquait de rêves "
+          "lucides de façon fiable et constante ; certaines étaient prometteuses {S5}.",
+          "Une étude australienne menée auprès de 169 personnes a montré que les tests de réalité, le "
+          "réveil nocturne et la MILD, combinés, augmentaient les rêves lucides, et que les tests de "
+          "réalité seuls étaient les moins efficaces {S9}.",
+          "L'International Lucid Dream Induction Study (ILDIS, 355 participants) comportait une semaine "
+          "de référence puis une semaine de pratique. La MILD et la SSILD ont été d'une efficacité "
+          "comparable, et un hybride des deux n'a rien ajouté. Dans le groupe qui combinait tests de "
+          "réalité, réveil nocturne et MILD, des rêves lucides ont été rapportés 17,4 % des nuits "
+          "pendant la semaine de pratique, contre 9,4 % pendant la semaine de référence. Se rendormir "
+          "vite après la technique et bien se souvenir de ses rêves prédisaient la réussite {S7}.",
+          "Une revue systématique de 2023, portant sur 19 études plus récentes et 14 techniques, désigne "
+          "la MILD comme la plus efficace {S6}."],
+         []),
+        ("Les limites",
+         ["Les études les plus solides n'ont testé qu'une semaine de pratique {S7} : personne ne peut "
+          "dire comment les résultats évoluent sur plusieurs mois. Les rêves lucides étaient rapportés "
+          "par les participants, pas vérifiés en laboratoire. Dans le groupe combiné, la MILD était "
+          "pratiquée avec les tests de réalité et un réveil nocturne, si bien que sa part propre dans "
+          "le résultat ne peut pas être isolée exactement. Le chiffre de 45,8 % décrit une partie des "
+          "nuits, pas ce qu'on peut attendre d'une nuit quelconque {S7}. Et le constat d'ensemble tient "
+          "toujours : aucune technique ne marche à coup sûr pour tout le monde {S5}."],
+         []),
+        ("La place de l'hypnose",
+         ["Les étapes deux et trois sont une intention et une répétition mentale, exactement ce qu'une "
+          "séance d'hypnose apporte naturellement, et une séance qui se termine en vous laissant "
+          "glisser dans le sommeil convient à la dernière étape. L'hypnose est donc une façon "
+          "confortable de pratiquer la MILD.",
+          "Elle ne rend pas la MILD plus efficace. Dans le seul test de laboratoire rigoureux, ajouter "
+          "l'hypnose n'a pas donné plus de rêves lucides que la même suggestion sans hypnose {S11}. Le "
+          "détail est sur la page [hypnose et rêve lucide](/fr/guides/hypnose-et-reve-lucide/)."],
+         []),
+    ],
+    "faq": [
+        ("Peut-on pratiquer la MILD au coucher, sans se réveiller la nuit ?",
+         "C'est possible, mais les études aux meilleurs résultats l'ont pratiquée pendant un réveil "
+         "nocturne, après environ cinq heures de sommeil {S7, S9}. Au coucher, la prochaine phase de "
+         "rêve est plus lointaine et plus courte."),
+        ("Faut-il utiliser exactement cette phrase ?",
+         "Non. « La prochaine fois que je rêve, je me souviendrai que je rêve » est la formule classique ; "
+         "toute phrase courte, dans vos mots, avec le même sens, convient. Gardez la même d'une nuit à "
+         "l'autre."),
+        ("Au bout de combien de temps la MILD marche-t-elle ?",
+         "Personne ne peut donner de délai fiable. La plus grande étude a testé une semaine de pratique "
+         "{S7}, et aucune technique ne marche à coup sûr pour tout le monde {S5}. Voyez-la comme une "
+         "compétence qui se travaille sur des semaines."),
+        ("MILD ou SSILD ?",
+         "Dans la plus grande étude, elles ont été d'une efficacité comparable, et les combiner n'a rien "
+         "ajouté {S7}. Choisissez celle qui vous convient : la MILD si vous aimez une intention claire, "
+         "la [SSILD](/fr/guides/technique-ssild/) si vous préférez simplement suivre vos sens."),
+        ("Faut-il aussi faire des tests de réalité ?",
+         "Seuls, ils ont été la technique la moins efficace {S9}. Ils faisaient partie de la pratique "
+         "combinée dans les études, ils peuvent donc aider à côté de la MILD, mais ils n'en sont pas le "
+         "cœur. Voir [les tests de réalité](/fr/guides/tests-de-realite-reve-lucide/)."),
+    ],
+}
+
+FR["guides"]["wbtb"] = {
+    "slug": "technique-wbtb-reveil-nocturne",
+    "nav": "Le réveil nocturne (WBTB)",
+    "card": "Le réveil nocturne (WBTB) : quand mettre le réveil, combien de temps rester debout, quoi faire, "
+            "et ce que cela coûte.",
+    "title": "Réveil nocturne (WBTB) : moment et coût | Onira",
+    "desc": "Le réveil nocturne (WBTB) pour le rêve lucide : quand se réveiller, combien de temps rester "
+            "éveillé, que faire, et ce que cela coûte au sommeil.",
+    "h1": "Le réveil nocturne (WBTB) : le bon moment, la méthode, le coût",
+    "lede": "Le WBTB (« wake back to bed », se réveiller puis se recoucher) est moins une technique qu'un "
+            "créneau : un bref réveil en fin de nuit, pendant lequel on pratique la MILD ou la SSILD. Il "
+            "fait partie de ce qui a donné les meilleurs résultats de la recherche, et c'est aussi ce qui "
+            "coûte du sommeil.",
+    "answer": "Programmez un réveil doux environ cinq heures après votre endormissement, restez éveillé peu de "
+              "temps, pratiquez la MILD ou la SSILD, et rendormez-vous vite : dans la plus grande étude, "
+              "se rendormir rapidement après la technique prédisait la réussite {S7}. Ce réveil fragmente "
+              "le sommeil par principe {S16} : limitez-le à deux ou trois nuits par semaine, et "
+              "abstenez-vous en période d'insomnie ou avant une journée où vous devez conduire tôt ou "
+              "être pleinement alerte.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S7", "S9", "S16", "S17"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Pourquoi se réveiller la nuit",
+         ["Le sommeil avance par cycles, et les phases de sommeil paradoxal, celles où l'on rêve le plus, "
+          "s'allongent en fin de nuit. Un bref réveil à ce moment-là laisse l'esprit plus alerte quand "
+          "il retourne dans le sommeil paradoxal {S7, S9}. Le WBTB joue sur les deux : vous vous "
+          "réveillez là où les longs rêves sont proches, et vous y retournez l'esprit plus frais.",
+          "Il est rarement pratiqué seul. C'est le créneau dans lequel se pratiquent les techniques les "
+          "mieux étayées, la [MILD](/fr/guides/technique-mild-reve-lucide/) et la "
+          "[SSILD](/fr/guides/technique-ssild/) {S7, S9}."],
+         []),
+        ("La méthode",
+         [],
+         ["Choisissez la nuit. Pas avant une journée où vous devez conduire tôt ou être pleinement "
+          "alerte, pas si vous travaillez de nuit, pas en période d'insomnie, et pas plus de deux ou "
+          "trois nuits par semaine.",
+          "Programmez une alarme environ cinq heures après votre endormissement, et non à une heure "
+          "fixe. Choisissez un son doux, à faible volume, placé de façon à pouvoir l'éteindre sans vous "
+          "lever.",
+          "Au réveil, rappelez-vous le rêve dont vous sortez et notez quelques mots dans votre "
+          "[journal](/fr/guides/journal-de-reves-methode/), sous une lumière faible.",
+          "Restez éveillé peu de temps. Gardez la lumière basse et laissez de côté messages et "
+          "actualités : le but est d'avoir l'esprit clair, pas de commencer la journée.",
+          "Recouchez-vous et pratiquez la MILD ou la SSILD, quelques minutes tout au plus.",
+          "Laissez venir le sommeil. S'il ne vient pas, abandonnez l'exercice pour cette nuit et "
+          "reposez-vous simplement : une nuit de sommeil perdue est un résultat pire qu'une nuit sans "
+          "rêve lucide."]),
+        ("Combien de temps rester éveillé",
+         ["Peu de temps. Les études sur lesquelles nous nous appuyons décrivent le moment du réveil, "
+          "environ cinq heures après l'endormissement, et elles ont constaté que se rendormir vite après "
+          "la technique allait avec la réussite : dans la plus grande étude, les participants qui "
+          "terminaient la MILD et s'endormaient en moins de cinq minutes ont rapporté un rêve lucide "
+          "45,8 % de ces nuits-là {S7}. Ce chiffre est conditionnel : il ne concerne que ces nuits, ce "
+          "n'est pas un taux de réussite global.",
+          "Nous n'avons trouvé aucune preuve qu'un long moment d'éveil aide, et un long réveil coûte "
+          "davantage de sommeil et rend le rendormissement plus difficile."],
+         []),
+        ("Ce que cela coûte",
+         ["Le WBTB interrompt le sommeil, c'est son principe. Des chercheurs du sommeil ont soutenu que "
+          "l'intérêt porté aux bienfaits du rêve lucide avait fait négliger les risques de l'induction "
+          "volontaire et fréquente, à commencer par la perturbation du sommeil {S16}.",
+          "Il y a un second coût, moins évident. Dans une étude qui a suivi des personnes pendant deux "
+          "mois, les tentatives volontaires d'induire des rêves lucides prédisaient une hausse des "
+          "symptômes de dissociation et de schizotypie, alors que la fréquence des rêves lucides "
+          "n'était pas liée, elle, à des difficultés psychologiques {S17}. Ce sont des résultats encore "
+          "préliminaires, mais ils incitent à garder la pratique occasionnelle.",
+          "D'où notre prudence : deux ou trois nuits par semaine au plus, jamais en période d'insomnie, "
+          "jamais avant une conduite matinale ou une journée où vous devez être pleinement alerte. Le "
+          "tableau complet est sur la page "
+          "[risques du rêve lucide](/fr/guides/risques-du-reve-lucide-etudes/)."],
+         []),
+        ("Ce que montrent les études",
+         ["Une étude australienne menée auprès de 169 personnes a montré que tests de réalité, réveil "
+          "nocturne et MILD, combinés, augmentaient les rêves lucides ; les tests de réalité seuls "
+          "étaient les moins efficaces {S9}.",
+          "Dans l'International Lucid Dream Induction Study (355 participants, une semaine de référence "
+          "puis une semaine de pratique), le groupe qui combinait tests de réalité, réveil nocturne et "
+          "MILD a rapporté des rêves lucides 17,4 % des nuits pendant la semaine de pratique, contre "
+          "9,4 % pendant la semaine de référence {S7}."],
+         []),
+        ("Les limites",
+         ["Dans ces études, le réveil nocturne est toujours combiné à une autre technique : son effet "
+          "propre ne peut pas être isolé {S7, S9}. La pratique a duré une semaine {S7}. Les rêves "
+          "lucides étaient rapportés par les participants. Et « environ cinq heures » est un repère "
+          "habituel, pas un chiffre ajusté à vos nuits : si vous vous réveillez régulièrement d'un rêve "
+          "à une autre heure, c'est peut-être votre créneau."],
+         []),
+    ],
+    "faq": [
+        ("À quelle heure mettre le réveil ?",
+         "Comptez environ cinq heures à partir de votre endormissement, pas à partir d'une heure fixe. "
+         "Si vous vous endormez à 23 h, cela fait vers 4 h du matin."),
+        ("Peut-on le faire toutes les nuits ?",
+         "Nous le déconseillons. Le réveil nocturne fragmente le sommeil par principe {S16} : limitez-le "
+         "à deux ou trois nuits par semaine, et arrêtez si votre sommeil ou vos journées se dégradent."),
+        ("Et si je n'arrive pas à me rendormir ?",
+         "Arrêtez l'exercice pour cette nuit et reposez-vous. Si cela arrive souvent, le réveil nocturne "
+         "n'est pas pour vous en ce moment, et si vous traversez une période d'insomnie, renoncez-y "
+         "complètement."),
+        ("Faut-il forcément se réveiller la nuit pour faire un rêve lucide ?",
+         "Non. Certaines personnes font des rêves lucides sans aucun entraînement. Mais les meilleurs "
+         "résultats de la recherche viennent de techniques pratiquées pendant un réveil nocturne "
+         "{S7, S9}."),
+        ("Puis-je utiliser mon téléphone pendant que je suis éveillé ?",
+         "Seulement pour couper l'alarme ou noter votre rêve. Les messages et les actualités tirent "
+         "l'esprit vers la journée, l'inverse de ce que vous cherchez avant de vous rendormir."),
+    ],
+}
+
+FR["guides"]["ssild"] = {
+    "slug": "technique-ssild",
+    "nav": "La SSILD : la technique des sens",
+    "card": "La SSILD, la technique des sens : les étapes, pourquoi elle se prête à un guidage audio, et ce "
+            "que disent les preuves.",
+    "title": "Technique SSILD : étapes et preuves | Onira",
+    "desc": "La SSILD, technique de rêve lucide par les sens : les étapes (vue, ouïe, toucher), quand la "
+            "pratiquer, et comment elle se compare à la MILD dans les études.",
+    "h1": "La SSILD : la technique des sens pour le rêve lucide",
+    "lede": "La SSILD (« Senses Initiated Lucid Dream », rêve lucide initié par les sens) ne demande ni "
+            "phrase à répéter ni scène à imaginer : seulement une attention qui passe lentement d'un sens "
+            "à l'autre, après un réveil nocturne. Dans la plus grande étude à ce jour, elle a fait jeu "
+            "égal avec la MILD.",
+    "answer": "Après un bref réveil nocturne, installez-vous confortablement et faites passer votre attention "
+              "par la vue (l'obscurité derrière vos paupières fermées), l'ouïe (les sons autour de vous) "
+              "et le toucher (les sensations du corps) : quelques cycles rapides, puis plusieurs cycles "
+              "lents, puis arrêtez et laissez-vous glisser dans le sommeil. Dans la plus grande étude, la "
+              "SSILD a été à peu près aussi efficace que la MILD {S7} ; une revue ultérieure y voit une "
+              "candidate sérieuse qui reste à confirmer {S6}. C'est un entraînement, jamais une garantie.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S7", "S6", "S5"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Ce qu'est la SSILD",
+         ["La SSILD n'est pas née en laboratoire. Elle s'est diffusée entre pratiquants sur internet, et "
+          "les chercheurs l'ont testée ensuite, aux côtés de la MILD, dans l'International Lucid Dream "
+          "Induction Study {S7}.",
+          "Là où la MILD travaille avec une intention et une scène imaginée, la SSILD ne travaille "
+          "qu'avec l'attention. Vous ne cherchez pas à voir, entendre ou sentir quoi que ce soit de "
+          "particulier ; vous remarquez seulement ce qui est déjà là, un sens après l'autre, puis vous "
+          "lâchez prise. Pas de phrase à retenir, pas de respiration à contrôler, rien à réussir."],
+         []),
+        ("La méthode",
+         ["Pratiquez-la pendant un [réveil nocturne](/fr/guides/technique-wbtb-reveil-nocturne/), après "
+          "environ cinq heures de sommeil, comme dans les études {S7}."],
+         ["Installez-vous dans votre position habituelle pour dormir, les yeux fermés.",
+          "La vue : portez votre attention sur l'obscurité derrière vos paupières. Ne cherchez pas "
+          "d'images ; remarquez seulement ce qui est là, même si ce n'est que du noir.",
+          "L'ouïe : passez aux sons, dans la pièce, dehors, dans votre propre corps. Remarquez-les, sans "
+          "les nommer ni les juger.",
+          "Le toucher : passez au corps, son poids sur le matelas, la couverture, la chaleur, les "
+          "picotements, toute sensation.",
+          "Commencez par quelques cycles rapides : quelques secondes par sens, puis le suivant.",
+          "Puis plusieurs cycles lents : restez plus longtemps sur chaque sens, sans vous presser.",
+          "Lâchez prise. Arrêtez les cycles et endormez-vous comme d'habitude, sans chercher à retenir "
+          "quoi que ce soit."]),
+        ("Ce que vous pouvez remarquer",
+         ["En glissant vers le sommeil, vous verrez peut-être des images ou ressentirez des sensations "
+          "d'endormissement : les images hypnagogiques que la plupart des gens connaissent au bord du "
+          "sommeil. Elles sont normales. Laissez-les passer, sans les poursuivre.",
+          "Ne vous souciez pas de compter exactement les cycles ni de les faire parfaitement. Si vous "
+          "vous endormez au milieu d'un cycle, tant mieux : se rendormir vite après la technique allait "
+          "avec la réussite dans la plus grande étude {S7}."],
+         []),
+        ("Pourquoi elle se prête à un guidage audio",
+         ["La SSILD est la technique la plus facile à suivre avec une voix. La voix rythme les cycles, "
+          "vous n'avez rien à compter ni à retenir, elle peut ralentir quand les cycles ralentissent, "
+          "puis se taire au moment de lâcher prise.",
+          "Elle ne demande en outre aucune consigne de respiration, ce qui la rend adaptée aux personnes "
+          "que l'attention au souffle crispe."],
+         []),
+        ("Ce que montrent les études",
+         ["L'International Lucid Dream Induction Study comptait 355 participants, avec une semaine de "
+          "référence puis une semaine de pratique. La MILD et la SSILD ont été d'une efficacité "
+          "comparable, et un hybride des deux n'a rien ajouté. Se rendormir vite après la technique et "
+          "bien se souvenir de ses rêves prédisaient la réussite {S7}.",
+          "Une revue systématique de 2023, portant sur 19 études récentes et 14 techniques, désigne la "
+          "MILD comme la plus efficace et range la SSILD parmi les candidates sérieuses qui doivent "
+          "encore être confirmées {S6}."],
+         []),
+        ("Les limites",
+         ["L'essentiel des preuves en faveur de la SSILD vient d'une seule grande étude, avec une semaine "
+          "de pratique et des rêves lucides rapportés par les participants {S7}. La revue qui a suivi "
+          "demande d'autres études avant de conclure fermement {S6}. Et, comme pour toutes les "
+          "techniques, aucune méthode ne marche à coup sûr pour tout le monde {S5}."],
+         []),
+        ("MILD ou SSILD ?",
+         ["La recherche ne les départage pas : choisissez selon votre tempérament. Si vous aimez une "
+          "intention claire et une scène à répéter, essayez la "
+          "[MILD](/fr/guides/technique-mild-reve-lucide/). Si répéter une phrase vous pèse, ou si votre "
+          "esprit s'échappe quand vous imaginez, la SSILD vous conviendra peut-être mieux. Les combiner "
+          "la même nuit n'a rien ajouté dans l'étude {S7} : choisissez-en une et gardez-la quelques "
+          "semaines."],
+         []),
+    ],
+    "faq": [
+        ("Combien de cycles faut-il faire ?",
+         "La description habituelle parle de quelques cycles rapides, puis de plusieurs cycles lents. "
+         "Aucun nombre n'a été testé : ne comptez pas précisément, et arrêtez quand vous sentez venir le "
+         "sommeil."),
+        ("Et si je m'endors pendant les cycles ?",
+         "C'est très bien. Se rendormir vite après la technique allait avec la réussite dans la plus "
+         "grande étude {S7}."),
+        ("Peut-on pratiquer la SSILD au coucher ?",
+         "C'est possible, mais elle a été testée après un réveil nocturne, environ cinq heures après "
+         "l'endormissement {S7}, quand les phases de rêve sont plus longues."),
+        ("Peut-on combiner SSILD et MILD ?",
+         "Un hybride MILD/SSILD n'a rien ajouté dans la plus grande étude {S7}. Choisissez celle que vous "
+         "préférez."),
+        ("La SSILD comporte-t-elle des exercices de respiration ?",
+         "Non. Elle fait seulement passer l'attention par la vue, l'ouïe et le toucher : elle convient "
+         "donc aux personnes qui préfèrent laisser leur respiration tranquille."),
+    ],
+}
+
+FR["guides"]["reality_checks"] = {
+    "slug": "tests-de-realite-reve-lucide",
+    "nav": "Les tests de réalité",
+    "card": "Les tests de réalité : les plus courants, ce qu'ont trouvé les études, et quand ils peuvent "
+            "encore servir.",
+    "title": "Tests de réalité : marchent-ils vraiment ? | Onira",
+    "desc": "Les tests de réalité, conseil de rêve lucide le plus répandu en ligne : ce que c'est, ce "
+            "qu'ont trouvé deux grandes études, quand ils restent utiles.",
+    "h1": "Les tests de réalité marchent-ils pour le rêve lucide ?",
+    "lede": "Relire un texte, appuyer un doigt contre sa paume, regarder deux fois l'heure : les tests de "
+            "réalité sont la première chose qu'on rencontre en s'intéressant au rêve lucide. La recherche "
+            "leur accorde une place modeste.",
+    "answer": "Seuls, pas beaucoup. Dans deux des plus grandes études, les tests de réalité pratiqués seuls "
+              "ont été la technique la moins efficace {S9} et n'ont pas eu d'effet sur une semaine de "
+              "pratique {S7}. Ils peuvent servir dans le cadre d'une pratique combinée : le groupe qui les "
+              "associait à un réveil nocturne et à la MILD a rapporté des rêves lucides 17,4 % des nuits "
+              "pendant la semaine de pratique, contre 9,4 % la semaine précédente {S7}. Si vous n'avez le "
+              "temps que pour une technique, choisissez la MILD.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S9", "S7", "S5", "S6"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Ce que sont les tests de réalité",
+         ["Un test de réalité est une courte vérification, faite plusieurs fois par jour, pour savoir si "
+          "l'on rêve. L'idée : une habitude pratiquée souvent à l'état de veille finira par se glisser "
+          "dans les rêves. Une nuit, vous ferez le test en rêve, il échouera, et vous comprendrez que "
+          "vous rêvez.",
+          "L'idée est séduisante et facile à expliquer, ce qui explique sans doute qu'elle soit le "
+          "conseil le plus répandu sur internet. Reste à savoir si elle marche."],
+         []),
+        ("Les tests les plus courants",
+         ["Les tests habituels s'appuient sur des choses qui ont tendance à se comporter bizarrement en "
+          "rêve. Lire un texte, détourner le regard et le relire, pour voir s'il a changé. Appuyer un "
+          "doigt contre la paume de l'autre main, pour voir s'il la traverse. Regarder l'heure deux "
+          "fois, pour voir si elle a un sens.",
+          "Aucune étude à notre connaissance n'a comparé un test à un autre : il n'existe donc pas de "
+          "« meilleur » test. Choisissez-en un ou deux que vous pouvez faire discrètement, n'importe où."],
+         []),
+        ("La méthode, si vous les pratiquez",
+         [],
+         ["Choisissez un ou deux tests et tenez-vous-y ; en changer tous les jours disperse votre "
+          "attention.",
+          "Associez-les à des moments plutôt qu'à une minuterie : quand quelque chose vous surprend, "
+          "quand vous passez une porte, quand vous prenez votre téléphone.",
+          "Posez-vous vraiment la question : « Est-ce que je rêve, là ? » Regardez autour de vous s'il y a "
+          "quelque chose d'étrange avant de répondre. Un test fait machinalement a peu de chances de "
+          "revenir en rêve.",
+          "Notez dans votre [journal](/fr/guides/journal-de-reves-methode/) ce qui revient dans vos "
+          "rêves. Faire un test quand vous croisez l'un de ces éléments dans la journée relie "
+          "l'habitude à vos propres rêves.",
+          "Associez-les à une pratique de nuit, la MILD après un bref réveil, quelques nuits par "
+          "semaine. C'est dans ce cadre qu'ils ont fait partie d'un résultat {S7, S9}."]),
+        ("Ce que montrent les études",
+         ["Une étude australienne menée auprès de 169 personnes a comparé tests de réalité, réveil "
+          "nocturne et MILD. Les trois combinés augmentaient les rêves lucides ; les tests de réalité "
+          "seuls étaient les moins efficaces {S9}.",
+          "L'International Lucid Dream Induction Study (355 participants, une semaine de référence puis "
+          "une semaine de pratique) a trouvé les tests de réalité sans effet sur une semaine. Dans le "
+          "groupe qui combinait tests de réalité, réveil nocturne et MILD, des rêves lucides ont été "
+          "rapportés 17,4 % des nuits pendant la semaine de pratique, contre 9,4 % pendant la semaine de "
+          "référence {S7}.",
+          "Les revues vont dans le même sens : aucune technique ne provoque de rêves lucides de façon "
+          "fiable {S5}, et parmi les techniques étudiées ces dix dernières années, la MILD arrive en "
+          "tête {S6}."],
+         []),
+        ("Quand ils peuvent encore servir",
+         ["Dans une pratique combinée. Les tests de réalité faisaient partie du groupe combiné qui a "
+          "progressé {S7}, même s'ils faisaient peu de chose seuls. Ils ne coûtent rien la nuit, "
+          "prennent quelques secondes, et entraînent l'habitude de remarquer les bizarreries, celle "
+          "même que la MILD répète en imagination.",
+          "S'ils vous plaisent, gardez-les en complément. S'ils deviennent une corvée, laissez-les et "
+          "mettez plutôt votre énergie dans le souvenir des rêves et une technique de nuit."],
+         []),
+        ("Les limites",
+         ["Les preuves portent sur des périodes courtes, une semaine de pratique dans la plus grande étude "
+          "{S7} : un effet plus lent, sur des mois, ne peut pas être exclu. Les rêves lucides étaient "
+          "rapportés par les participants. Et dans le groupe combiné, la part de chaque technique ne peut "
+          "pas être isolée exactement {S7, S9}."],
+         []),
+        ("Notre avis, honnêtement",
+         ["Les tests de réalité ne sont pas inutiles, mais ils ne sont pas la méthode qu'on présente "
+          "souvent. Seuls, ils ont fait peu de chose dans les meilleures études ; leur place est à côté "
+          "d'une technique de nuit, pas à sa place. Si votre temps est compté, consacrez-le au souvenir "
+          "de vos rêves et à la [MILD](/fr/guides/technique-mild-reve-lucide/)."],
+         []),
+    ],
+    "faq": [
+        ("Quel est le meilleur test de réalité ?",
+         "Aucune étude à notre connaissance ne les compare. Choisissez-en un que vous pouvez faire "
+         "partout, et faites-le avec une vraie attention."),
+        ("Combien de tests par jour ?",
+         "Aucun nombre n'a été testé. Quelques tests attentifs, liés à des moments de votre journée, "
+         "servent davantage que des dizaines faits en pilote automatique."),
+        ("Les tests de réalité marchent-ils seuls ?",
+         "Pas dans les meilleures études : les moins efficaces dans l'une {S9}, sans effet sur une "
+         "semaine dans l'autre {S7}."),
+        ("Les tests de réalité peuvent-ils faire du mal ?",
+         "Ils ne coûtent pas de sommeil. Mais si vérifier vous fait douter de ce qui est réel quand vous "
+         "êtes éveillé, ou vous rend anxieux, arrêtez, et parlez-en à un professionnel si cette "
+         "impression persiste."),
+        ("Pourquoi sont-ils recommandés partout, alors ?",
+         "Ils sont faciles à expliquer et ne demandent aucun réveil nocturne. La recherche ne les "
+         "soutient que dans le cadre d'une pratique combinée {S7}."),
+    ],
+}
+
+FR["guides"]["hypnosis_lucid"] = {
+    "slug": "hypnose-et-reve-lucide",
+    "nav": "Hypnose et rêve lucide",
+    "card": "Hypnose et rêve lucide : ce que montrent les études, ce qu'elles ne montrent pas, et ce "
+            "qu'Onira affirme.",
+    "title": "Hypnose et rêve lucide : ce que montre la recherche | Onira",
+    "desc": "L'hypnose favorise-t-elle les rêves lucides ? Ce qu'ont trouvé une étude de 1984 et une "
+            "réplication rigoureuse de 2023, et ce qu'Onira affirme ou non.",
+    "h1": "Hypnose et rêve lucide : ce que montre la recherche",
+    "lede": "Onira est une application d'hypnose : cette page compte donc pour nous plus que d'autres. Elle "
+            "dit clairement ce que la recherche a trouvé sur l'hypnose et le rêve lucide, y compris le "
+            "résultat qui n'est pas flatteur pour l'hypnose.",
+    "answer": "Il n'a pas été montré que l'hypnose donne plus de rêves lucides que la même technique sans "
+              "elle. Une petite étude de 1984 rapportait des résultats frappants avec la suggestion "
+              "post-hypnotique {S10}, mais une réplication en laboratoire plus rigoureuse, en 2023, a "
+              "trouvé qu'un signal sonore pendant le sommeil aidait, alors que l'hypnose n'ajoutait rien : "
+              "3 %, 6 % et 6 % des récits de rêve étaient lucides dans les conditions contrôle, signal "
+              "sonore et hypnose {S11}. Ce que l'hypnose peut offrir, c'est une façon confortable de se "
+              "détendre, de poser l'intention et de la répéter.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S10", "S11", "S5", "S4", "S6", "S7"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("L'idée : une suggestion qui agit plus tard",
+         ["Une suggestion post-hypnotique est une suggestion donnée pendant l'hypnose, destinée à agir "
+          "ensuite. Appliquée au rêve lucide, elle ressemblerait à ceci : « cette nuit, quand quelque "
+          "chose d'étrange arrivera dans un rêve, vous comprendrez que vous rêvez ».",
+          "L'idée est ancienne et séduisante, et une revue systématique de 2012 classait la suggestion "
+          "post-hypnotique parmi les méthodes prometteuses mais non confirmées {S5}. Deux études l'ont "
+          "testée directement."],
+         []),
+        ("L'étude de 1984",
+         ["La thèse de J. R. Dane à l'université de Virginie, dont un résumé a paru dans Lucidity Letter, "
+          "comparait deux groupes de 15 personnes : l'un recevait des consignes de rêve lucide à l'état "
+          "de veille, l'autre les mêmes consignes plus une suggestion post-hypnotique. Elle rapportait "
+          "des résultats frappants pour le groupe hypnose {S10}.",
+          "Ce résultat est souvent cité, mais il ne peut pas porter grand-chose : deux petits groupes, "
+          "une thèse plutôt qu'un article relu par des pairs, et seulement un résumé disponible."],
+         []),
+        ("La réplication de 2023",
+         ["Peters, Erlacher, Müller et Schredl ont mené une étude de laboratoire plus rigoureuse, publiée "
+          "dans Somnologie. Pendant le sommeil, les participants entendaient soit un signal sonore "
+          "disant « tu rêves », soit un signal neutre (leur prénom), avec ou sans renforcement "
+          "hypnotique au préalable {S11}.",
+          "Le signal sonore a donné plus de rêves lucides que le signal neutre. Le renforcement "
+          "hypnotique n'a rien ajouté. Selon des critères stricts, la lucidité apparaissait dans 3 % des "
+          "récits de rêve en condition contrôle, 6 % avec le signal sonore et 6 % avec l'hypnose {S11}.",
+          "Autrement dit, ce qui comptait, c'était un signal qui atteignait le rêveur pendant son "
+          "sommeil, pas l'hypnose. Et même avec ce signal, les rêves lucides restaient rares selon des "
+          "critères stricts."],
+         []),
+        ("Ce que les études montrent, et ce qu'elles ne montrent pas",
+         ["Elles montrent que, dans le test le plus rigoureux à ce jour, l'hypnose n'a pas ajouté de "
+          "rêves lucides à la même suggestion sans hypnose {S11}. C'est ce résultat que suit la façon "
+          "dont Onira en parle.",
+          "Elles ne montrent pas que l'hypnose est inutile pour tout ce qui entoure le rêve lucide. "
+          "Personne n'a mesuré si une séance d'hypnose rend la MILD plus facile à pratiquer, plus "
+          "agréable, ou plus facile à tenir sur des semaines. Et une seule étude de laboratoire n'est "
+          "pas le dernier mot. Mais en attendant de meilleures preuves, la position honnête est que "
+          "l'hypnose est une manière de pratiquer une technique, pas un moyen d'en améliorer les "
+          "résultats."],
+         []),
+        ("Hypnose et souvenir des rêves",
+         ["L'hypnose est aussi utilisée pour le souvenir des rêves. Deirdre Barrett, psychologue à "
+          "Harvard, a décrit des suggestions directes de se souvenir de leurs rêves données à des "
+          "personnes qui s'en souviennent rarement {S4}. Ce sont des observations cliniques, pas un "
+          "essai contrôlé : elles montrent un usage, pas un effet démontré."],
+         []),
+        ("Comment l'hypnose s'accorde avec les techniques qui marchent",
+         ["La technique la mieux étudiée, la MILD, arrive en tête d'une synthèse des études des dix "
+          "dernières années {S6}. Son cœur est une intention et une répétition mentale : s'imaginer de "
+          "retour dans un rêve, remarquer un détail étrange, comprendre que c'est un rêve. C'est "
+          "exactement ce qu'une séance d'hypnose apporte naturellement. La SSILD, qui a fait jeu égal "
+          "avec la MILD dans la plus grande étude {S7}, est un balayage rythmé de l'attention à travers "
+          "les sens, qu'une voix peut guider.",
+          "Et dans cette étude, se rendormir vite après la technique allait avec la réussite {S7}. Une "
+          "séance qui se termine en vous laissant glisser dans le sommeil, plutôt qu'en vous réveillant, "
+          "va dans ce sens."],
+         []),
+        ("La méthode : une MILD guidée par l'hypnose",
+         ["Si vous voulez associer les deux, voici la forme que nous conseillons, pendant un bref réveil "
+          "après environ cinq heures de sommeil, quelques nuits par semaine :"],
+         ["Installez-vous et détendez-vous : une courte induction, ou votre propre routine "
+          "d'[auto-hypnose](/fr/guides/apprendre-l-auto-hypnose/).",
+          "Rappelez-vous en détail le rêve dont vous sortez.",
+          "Posez l'intention : « la prochaine fois que je rêve, je me souviendrai que je rêve ».",
+          "Répétez en imagination : voyez-vous de retour dans le rêve, remarquant un détail étrange et "
+          "comprenant, calmement, que c'est un rêve.",
+          "Laissez la séance se fondre dans le sommeil, sans phase de réveil à la fin."]),
+        ("Ce qu'Onira affirme, et ce qu'elle n'affirme pas",
+         ["Onira utilise l'hypnose pour ce qu'elle fait bien ici : se détendre, poser clairement "
+          "l'intention, la répéter, et vous laisser vous endormir. Nous n'affirmons pas que l'hypnose "
+          "rend les rêves lucides plus probables que la même technique sans elle, nous ne promettons de "
+          "rêve lucide pour aucune nuit, et nous ne proposons ni substance ni complément.",
+          "Si vous lisez ailleurs que l'hypnose est un raccourci vers le rêve lucide, vérifiez la source. "
+          "L'étude la plus rigoureuse que nous connaissions dit le contraire {S11}."],
+         []),
+    ],
+    "faq": [
+        ("L'hypnose peut-elle me donner des rêves lucides ?",
+         "Cela n'a pas été montré. Dans l'étude la plus rigoureuse, le renforcement hypnotique n'a rien "
+         "ajouté au même signal sans hypnose {S11}. L'hypnose peut vous aider à vous détendre, à poser "
+         "l'intention et à la répéter."),
+        ("L'étude de 1984 s'est-elle trompée ?",
+         "Nous ne pouvons pas le dire. Elle rapportait des résultats frappants avec deux groupes de 15 "
+         "personnes {S10}, mais c'était une thèse connue par un résumé, et la réplication plus rigoureuse "
+         "de 2023 n'a pas trouvé d'effet de l'hypnose {S11}."),
+        ("L'hypnose est-elle le même état qu'un rêve lucide ?",
+         "Non. L'hypnose se pratique éveillé, avec une attention concentrée ; le rêve lucide a lieu "
+         "pendant le sommeil. L'hypnose peut vous conduire vers le sommeil, et c'est pour cela qu'une "
+         "séance peut se terminer en vous laissant vous endormir."),
+        ("L'hypnose peut-elle m'aider à me souvenir de mes rêves ?",
+         "Des suggestions hypnotiques pour se souvenir des rêves sont utilisées en pratique clinique, y "
+         "compris avec des personnes qui s'en souviennent rarement {S4}. C'est de l'expérience clinique, "
+         "pas un essai."),
+        ("Pourquoi Onira utilise-t-elle quand même l'hypnose pour les rêves ?",
+         "Parce que les techniques les mieux étayées demandent de la détente, une intention et une "
+         "répétition mentale {S6, S7}, et qu'une séance guidée est une façon confortable de faire les "
+         "trois. Nous disons ce qu'elle fait, et rien de plus."),
+    ],
+}
+
+FR["guides"]["tlr"] = {
+    "slug": "signal-sonore-reve-lucide-tlr",
+    "nav": "Signaux sonores pendant le sommeil (TLR)",
+    "card": "Les signaux sonores pendant le sommeil (TLR) : le principe, les études en laboratoire et à "
+            "domicile, ce qu'un téléphone peut faire.",
+    "title": "Signaux sonores et rêve lucide (TLR) | Onira",
+    "desc": "La TLR : un son appris avant de dormir puis rejoué pendant le sommeil paradoxal. Études en "
+            "laboratoire et à domicile, limites, ce qu'un téléphone peut faire.",
+    "h1": "Signaux sonores pendant le sommeil (TLR) : la méthode la plus récente",
+    "lede": "L'approche la plus récente du rêve lucide ne repose pas seulement sur ce que vous faites avant "
+            "de dormir : elle envoie un rappel dans le rêve lui-même. Les premiers résultats sont "
+            "prometteurs, et la méthode reste expérimentale.",
+    "answer": "La TLR (« targeted lucidity reactivation », réactivation ciblée de la lucidité) associe un son, "
+              "parfois accompagné d'une lumière, à un court exercice de lucidité avant le sommeil, puis le "
+              "rejoue doucement pendant le sommeil paradoxal pour que vous le reconnaissiez dans le rêve. "
+              "Lors d'une sieste en laboratoire, 50 % des participants exposés au signal ont fait un rêve "
+              "lucide vérifié, contre 17 % sans signal {S12} ; avec une application de téléphone à "
+              "domicile, les rêves lucides sont passés de 0,74 à 2,11 par semaine en moyenne {S15}. "
+              "Prometteur, encore expérimental.",
+    "level": "advanced",
+    "parent": "what_is_lucid",
+    "safety_box": True,
+    "sources": sources("S12", "S15", "S11"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Le principe",
+         ["Avant de dormir, vous faites un exercice destiné à vous mettre dans un état d'esprit lucide, "
+          "pendant qu'un son particulier (et, dans certaines études, une lumière) est diffusé. Le signal "
+          "se trouve associé à cet état d'esprit. Plus tard, pendant le sommeil paradoxal, le même "
+          "signal est rejoué doucement. Le but : que le rêveur le reconnaisse dans le rêve et pense à se "
+          "demander s'il rêve {S12, S15}.",
+          "Le nom le dit : le signal réactive, à un moment ciblé, ce qui a été entraîné avant le "
+          "sommeil."],
+         []),
+        ("La méthode, telle que les études l'ont menée",
+         ["Voici comment fonctionnaient les protocoles de recherche. C'est une description, pas un mode "
+          "d'emploi pour la maison."],
+         ["Avant le sommeil : une séance d'entraînement pendant laquelle le signal est diffusé tandis que "
+          "le participant pratique l'exercice de lucidité {S12, S15}.",
+          "Pendant le sommeil : le signal est rejoué doucement. En laboratoire, le sommeil était "
+          "enregistré pour diffuser le signal pendant le sommeil paradoxal {S12} ; à domicile, une "
+          "application de téléphone le diffusait sans connaître la phase de sommeil {S15}.",
+          "Dans le rêve : le rêveur peut reconnaître le signal et comprendre qu'il rêve.",
+          "En laboratoire, le rêve lucide était confirmé par un signal que le dormeur envoyait depuis "
+          "l'intérieur du rêve {S12}."]),
+        ("L'étude en laboratoire",
+         ["Carr, Konkoly, Mallett et leurs collègues ont testé la TLR pendant une sieste matinale en "
+          "laboratoire. Parmi les participants qui recevaient les signaux pendant le sommeil, 50 % ont "
+          "fait un rêve lucide confirmé par signal, contre 17 % de ceux qui n'en recevaient pas pendant "
+          "le sommeil. L'échantillon était petit {S12}."],
+         []),
+        ("L'étude à domicile",
+         ["Konkoly, Whitmore, Mallett, Mazurek et Paller ont transposé la méthode à domicile, avec une "
+          "application pour smartphone et sans enregistrement du sommeil. En moyenne, les rêves lucides "
+          "sont passés de 0,74 à 2,11 par semaine. Lors de nuits alternées, le signal entraîné a fait "
+          "mieux que des signaux factices ou que l'absence de signal : 17 % contre 5 % des participants "
+          "sur l'une des comparaisons {S15}."],
+         []),
+        ("Un résultat voisin",
+         ["Une étude de laboratoire de 2023 a trouvé quelque chose de proche : un signal parlé pendant le "
+          "sommeil, « tu rêves », a donné plus de rêves lucides qu'un signal neutre, alors qu'ajouter "
+          "l'hypnose au préalable n'a pas aidé {S11}. Dans cette étude, c'est le signal pendant le "
+          "sommeil qui a compté, pas l'hypnose."],
+         []),
+        ("Les limites",
+         ["L'échantillon du laboratoire était petit {S12}. À domicile, les auteurs signalent eux-mêmes "
+          "deux limites : sans enregistrement du sommeil, l'application ne peut pas viser le sommeil "
+          "paradoxal, et les signaux peuvent réveiller le dormeur {S15}. Les chiffres à domicile sont "
+          "des moyennes, et ce ne sont que les premières études de la méthode."],
+         []),
+        ("Ce qu'un téléphone peut faire, et ce qu'il ne peut pas faire",
+         ["Un téléphone peut mener l'entraînement avant le sommeil et diffuser le signal pendant la nuit. "
+          "C'est ce qui fait de la TLR la méthode « technologique » la plus prometteuse, et la seule "
+          "qu'un téléphone puisse en partie assurer.",
+          "Ce qu'il ne peut pas faire, sans moyen de mesurer les phases de sommeil, c'est savoir quand "
+          "vous êtes en sommeil paradoxal. Un signal diffusé au mauvais moment peut ne rien faire, et un "
+          "signal trop fort peut vous réveiller {S15}, ce qui coûte du sommeil comme tout réveil "
+          "nocturne. Onira ne propose pas de signaux sonores aujourd'hui."],
+         []),
+    ],
+    "faq": [
+        ("Peut-on essayer la TLR chez soi ?",
+         "L'étude à domicile utilisait une application de recherche {S15}. Nous ne connaissons pas de "
+         "preuves pour d'autres applications : voyez toute installation maison comme une expérience, "
+         "gardez le son bas, et arrêtez si cela vous réveille."),
+        ("Le son va-t-il me réveiller ?",
+         "C'est possible : les auteurs de l'étude à domicile citent le réveil du dormeur parmi les limites "
+         "{S15}. C'est le principal inconvénient d'un signal diffusé sans connaître la phase de sommeil."),
+        ("La TLR est-elle meilleure que la MILD ?",
+         "Elles n'ont pas été comparées directement dans les études sur lesquelles nous nous appuyons. La "
+         "TLR ajoute un signal pendant le sommeil à un exercice d'avant le coucher ; ses résultats sont "
+         "prometteurs mais viennent d'études petites ou récentes {S12, S15}."),
+        ("Est-ce la même chose qu'écouter de l'hypnose en dormant ?",
+         "Non. La TLR utilise un signal court, lié à un exercice d'entraînement. Dans une étude voisine, "
+         "un signal pendant le sommeil a aidé et l'hypnose n'a rien ajouté {S11}."),
+        ("Est-ce sans danger ?",
+         "Les études n'ont pas détaillé les risques. Des signaux qui vous réveillent coûtent du sommeil : "
+         "les précautions de la pratique de nuit, ci-dessous, s'appliquent."),
+    ],
+}
+
+FR["guides"]["lucid_risks"] = {
+    "slug": "risques-du-reve-lucide-etudes",
+    "nav": "Risques du rêve lucide : les études",
+    "card": "Les risques de l'entraînement au rêve lucide, étude par étude : sommeil, dissociation, "
+            "paralysie du sommeil, cauchemars.",
+    "title": "Risques du rêve lucide : ce que disent les études | Onira",
+    "desc": "Les études sur les risques du rêve lucide : sommeil fragmenté, dissociation après "
+            "l'entraînement, paralysie du sommeil, cauchemars. Ce qu'elles montrent.",
+    "h1": "Les risques du rêve lucide : ce que disent les études",
+    "lede": "La page pour débuter donne la réponse pratique. Celle-ci reprend les études sur lesquelles elle "
+            "s'appuie, ce que chacune a trouvé, et le poids qu'on peut lui accorder.",
+    "answer": "Le principal coût connu est le sommeil : les techniques fondées sur un réveil nocturne le "
+              "fragmentent par principe {S16}. Dans une étude qui a suivi des personnes pendant deux mois, "
+              "l'induction volontaire prédisait davantage de symptômes de dissociation et de schizotypie, "
+              "alors que la fréquence des rêves lucides n'était pas liée à des troubles psychiques {S17}. "
+              "Paralysie du sommeil et rêve lucide vont souvent de pair {S21}. Les preuves sont encore "
+              "minces et contrastées {S18} : de quoi être prudent, pas de quoi s'alarmer.",
+    "level": "advanced",
+    "parent": "lucid_safe",
+    "safety_box": True,
+    "sources": sources("S16", "S17", "S18", "S21", "S19", "S13", "S14"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Deux questions différentes",
+         ["« Le rêve lucide est-il risqué ? » mélange deux questions. L'une porte sur le fait de faire des "
+          "rêves lucides, ce qui est arrivé au moins une fois à environ la moitié des adultes {S14}. "
+          "L'autre porte sur l'entraînement volontaire, avec réveils nocturnes, techniques et semaines "
+          "d'efforts.",
+          "La recherche distingue les deux, et la différence compte : les coûts observés concernent "
+          "l'entraînement volontaire, pas les rêves lucides en eux-mêmes {S17}."],
+         []),
+        ("Un sommeil fragmenté",
+         ["Les techniques les mieux étayées se pratiquent pendant un réveil nocturne, qui interrompt le "
+          "sommeil par principe. Vallat et Ruby soutiennent que l'attention portée aux bienfaits du rêve "
+          "lucide a fait négliger les risques de l'induction volontaire et fréquente, à commencer par "
+          "la perturbation du sommeil {S16}.",
+          "C'est le coût que paie, plus ou moins, toute personne qui s'entraîne. C'est pourquoi nous "
+          "conseillons deux ou trois nuits par semaine au plus, et aucune en période d'insomnie."],
+         []),
+        ("Dissociation et schizotypie",
+         ["Aviram et Soffer-Dudek ont étudié 187 personnes, dont 78 ont été revues deux mois plus tard. "
+          "Les tentatives volontaires d'induire des rêves lucides prédisaient, sur ces deux mois, une "
+          "hausse de la dissociation (se sentir détaché de soi-même ou de ce qui nous entoure) et de la "
+          "schizotypie (une tendance aux perceptions et aux croyances inhabituelles). La fréquence des "
+          "rêves lucides n'était pas liée aux troubles psychiques, et l'intensité des rêves lucides "
+          "était inversement liée à plusieurs symptômes {S17}.",
+          "Dans un commentaire ultérieur, Soffer-Dudek se demande si les rêves lucides nous font du bien "
+          "et juge les preuves contrastées {S18}. Lus ensemble : il n'est pas montré que les rêves "
+          "lucides nuisent, mais les rechercher volontairement peut ne pas convenir à tout le monde, en "
+          "particulier aux personnes sujettes à la dissociation."],
+         []),
+        ("La paralysie du sommeil",
+         ["La paralysie du sommeil, c'est l'esprit qui se réveille alors que le corps est encore dans "
+          "l'immobilité du sommeil où l'on rêve, parfois avec des images vives et effrayantes. Dans une "
+          "enquête menée auprès de 1 928 personnes, Denis et Poerio ont trouvé que la paralysie du "
+          "sommeil et la fréquence des rêves lucides étaient liées positivement, surtout pour les "
+          "épisodes accompagnés de sensations vestibulo-motrices (impressions de mouvement, comme de "
+          "flotter). Les expériences dissociatives prédisaient les deux {S21}.",
+          "Un lien dans une enquête ne montre pas que l'un cause l'autre. Mais si la paralysie du sommeil "
+          "vous fait peur, c'est une bonne raison de ne pas vous entraîner. Elle passe d'elle-même ; se "
+          "concentrer sur un petit mouvement, un doigt, un orteil, ou sur un son de la pièce peut aider "
+          "à en sortir. Ce conseil relève de la pratique courante, pas d'un essai. Des épisodes fréquents "
+          "ou effrayants méritent un médecin."],
+         []),
+        ("Cauchemars et thérapie par le rêve lucide",
+         ["Le rêve lucide est étudié comme traitement des cauchemars. Une revue de 2019 a recensé 10 "
+          "études, surtout des cas individuels, et jugé les preuves rares et contradictoires {S19}.",
+          "Cela reste donc de la recherche, pas un traitement à tenter seul. Des cauchemars à répétition, "
+          "surtout après un événement traumatique, méritent un médecin ou un spécialiste du sommeil ; "
+          "Onira ne propose pas de séances contre les cauchemars."],
+         []),
+        ("Ce que les études ne montrent pas",
+         ["Elles ne montrent pas que les rêves lucides eux-mêmes sont nocifs. Dans l'étude de suivi, la "
+          "fréquence des rêves lucides n'était pas liée aux troubles psychiques, et des rêves lucides "
+          "plus intenses allaient avec moins de symptômes {S17}. La plupart des résultats sont des "
+          "associations tirées d'enquêtes, qui ne disent pas ce qui cause quoi {S18, S21}.",
+          "Elles ne montrent pas non plus que l'entraînement est sans risque pour tout le monde. Le suivi "
+          "sur deux mois portait sur 78 personnes {S17} : un signal d'alerte à prendre au sérieux, pas "
+          "une mesure du risque."],
+         []),
+        ("Les substances",
+         ["Certaines substances sont vendues ou présentées comme des aides au rêve lucide. Elles relèvent "
+          "de la médecine : parlez-en à un médecin. Onira ne propose rien de tel."],
+         []),
+        ("Comment en tenir compte",
+         ["Une façon raisonnable de mettre ces résultats en pratique :"],
+         ["Commencez par vous souvenir de vos rêves. Aucun inconvénient n'est connu, et un bon souvenir "
+          "vient de toute façon en premier.",
+          "Lisez les contre-indications de l'encadré ci-dessous. Si l'une vous concerne, ne vous "
+          "entraînez pas.",
+          "Si vous vous entraînez, limitez les réveils nocturnes à deux ou trois nuits par semaine, "
+          "jamais avant une journée où vous devez conduire tôt ou être pleinement alerte.",
+          "Surveillez trois signes : votre sommeil se dégrade, la pratique vous rend anxieux, ou vos "
+          "rêves deviennent difficiles à distinguer de la vie éveillée.",
+          "Si l'un apparaît, arrêtez la pratique de nuit et parlez-en à un professionnel. Gardez le "
+          "journal si vous l'aimez."]),
+        ("Les bienfaits, en bref",
+         ["On se sert du rêve lucide pour profiter du rêve, pour répéter un geste ou pour explorer une "
+          "idée {S13}. La recherche sur ces usages est encore jeune : ce sont des raisons de pratiquer, "
+          "pas des bienfaits démontrés à mettre en balance avec les coûts."],
+         []),
+    ],
+    "faq": [
+        ("Le rêve lucide peut-il faire perdre le contact avec la réalité ?",
+         "La recherche ne montre pas que les rêves lucides le font. Elle associe en revanche "
+         "l'entraînement volontaire à davantage de dissociation chez certaines personnes {S17}. Si vos "
+         "rêves deviennent difficiles à distinguer de la vie éveillée, arrêtez et parlez-en à un "
+         "professionnel."),
+        ("Le rêve lucide nuit-il au sommeil ?",
+         "Les rêves lucides eux-mêmes ne sont pas connus pour nuire au sommeil. L'entraînement qui vous "
+         "réveille la nuit, lui, en coûte {S16} : d'où notre conseil de deux ou trois nuits par semaine "
+         "au plus."),
+        ("La paralysie du sommeil est-elle dangereuse ?",
+         "Elle est effrayante plutôt que connue pour être dangereuse, et elle passe d'elle-même. Elle est "
+         "liée au rêve lucide {S21}. Si les épisodes sont fréquents ou vous font peur, parlez-en à un "
+         "médecin, et ne vous entraînez pas au rêve lucide."),
+        ("Le rêve lucide peut-il guérir les cauchemars ?",
+         "C'est à l'étude, mais les preuves sont rares et contradictoires {S19}. Pour des cauchemars à "
+         "répétition, consultez un médecin ou un spécialiste du sommeil."),
+        ("Et la galantamine ou les compléments ?",
+         "Cela relève de la médecine. Parlez-en à un médecin ; Onira ne propose rien de tel."),
+    ],
+}
+
+
+# Dreams guides in ES/PT/DE (#68): a module of their own, see its docstring.
+from content_dreams_i18n import register as _register_dreams_i18n  # noqa: E402
+_register_dreams_i18n(ES, PT, DE, sources)
+
+
 LANGS = [EN, FR, ES, PT, DE]

@@ -56,6 +56,14 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Remembering your dreams](https://onirahypno.com/guides/how-to-remember-your-dreams/): How to remember your dreams: set the intention at bedtime, stay still when you wake, replay the dream, write one word. And why a dream journal works.
 - [What is a lucid dream?](https://onirahypno.com/guides/what-is-a-lucid-dream/): A lucid dream is knowing you are dreaming while you dream. How common it is, what it feels like, which techniques have evidence and what to expect.
 - [Is lucid dreaming safe?](https://onirahypno.com/guides/is-lucid-dreaming-safe/): Remembering dreams has no known downside. Training for lucid dreams costs sleep and is not for everyone: who should not, sleep paralysis, when to stop.
+- [The dream journal](https://onirahypno.com/guides/dream-journal-method/): How to keep a dream journal that works: what to write, when, paper or phone, and what the studies found about dream recall. With sources.
+- [MILD, step by step](https://onirahypno.com/guides/mild-technique-lucid-dreams/): MILD, the best-studied lucid dream technique: the four steps, when to practise them, common mistakes, and what the studies found. With sources.
+- [Wake back to bed (WBTB)](https://onirahypno.com/guides/wake-back-to-bed-technique/): Wake back to bed (WBTB) for lucid dreams: when to wake, how long to stay up, what to do while awake, and the cost to your sleep. With sources.
+- [SSILD: the senses technique](https://onirahypno.com/guides/ssild-technique/): SSILD, the senses-initiated lucid dream technique: the steps (sight, hearing, touch), when to practise, and how it compared with MILD in the studies.
+- [Reality checks](https://onirahypno.com/guides/do-reality-checks-work/): Reality checks are the most popular lucid dream advice online. What they are, what two large studies found, and when they may still be worth doing.
+- [Hypnosis and lucid dreams](https://onirahypno.com/guides/hypnosis-and-lucid-dreaming/): Can hypnosis bring on lucid dreams? What a 1984 study and a strict 2023 replication found, what they don't show, and what Onira does and does not claim.
+- [Sound cues during sleep (TLR)](https://onirahypno.com/guides/sound-cues-lucid-dreaming-tlr/): Targeted lucidity reactivation (TLR): a sound learned before sleep, replayed during dreaming sleep. Lab and home studies, limits, and what a phone can do.
+- [Lucid dreaming risks: the studies](https://onirahypno.com/guides/lucid-dreaming-risks-studies/): The studies on lucid dreaming risks: fragmented sleep, dissociation after deliberate training, sleep paralysis, nightmares. What they show, how to weigh them.
 
 ## Session themes (Français)
 
@@ -100,6 +108,14 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Se souvenir de ses rêves](https://onirahypno.com/fr/guides/comment-se-souvenir-de-ses-reves/): Comment se souvenir de ses rêves : poser l'intention au coucher, rester immobile au réveil, remonter le rêve, noter un mot. Pourquoi le journal marche.
 - [Qu'est-ce qu'un rêve lucide ?](https://onirahypno.com/fr/guides/qu-est-ce-qu-un-reve-lucide/): Un rêve lucide, c'est savoir que l'on rêve pendant le rêve. Sa fréquence, ce qu'on y vit, les techniques qui ont des preuves et ce qu'on peut en attendre.
 - [Le rêve lucide est-il dangereux ?](https://onirahypno.com/fr/guides/le-reve-lucide-est-il-dangereux/): Se souvenir de ses rêves n'a pas d'inconvénient connu. S'entraîner au rêve lucide coûte du sommeil : qui doit s'abstenir, paralysie du sommeil, quand arrêter.
+- [Le journal de rêves](https://onirahypno.com/fr/guides/journal-de-reves-methode/): Tenir un journal de rêves qui marche : quoi écrire, à quel moment, papier ou téléphone, et ce que les études ont montré sur le souvenir des rêves.
+- [La MILD, pas à pas](https://onirahypno.com/fr/guides/technique-mild-reve-lucide/): La MILD, technique de rêve lucide la mieux étudiée : les quatre étapes, quand la pratiquer, les erreurs courantes et ce qu'ont trouvé les études.
+- [Le réveil nocturne (WBTB)](https://onirahypno.com/fr/guides/technique-wbtb-reveil-nocturne/): Le réveil nocturne (WBTB) pour le rêve lucide : quand se réveiller, combien de temps rester éveillé, que faire, et ce que cela coûte au sommeil.
+- [La SSILD : la technique des sens](https://onirahypno.com/fr/guides/technique-ssild/): La SSILD, technique de rêve lucide par les sens : les étapes (vue, ouïe, toucher), quand la pratiquer, et comment elle se compare à la MILD dans les études.
+- [Les tests de réalité](https://onirahypno.com/fr/guides/tests-de-realite-reve-lucide/): Les tests de réalité, conseil de rêve lucide le plus répandu en ligne : ce que c'est, ce qu'ont trouvé deux grandes études, quand ils restent utiles.
+- [Hypnose et rêve lucide](https://onirahypno.com/fr/guides/hypnose-et-reve-lucide/): L'hypnose favorise-t-elle les rêves lucides ? Ce qu'ont trouvé une étude de 1984 et une réplication rigoureuse de 2023, et ce qu'Onira affirme ou non.
+- [Signaux sonores pendant le sommeil (TLR)](https://onirahypno.com/fr/guides/signal-sonore-reve-lucide-tlr/): La TLR : un son appris avant de dormir puis rejoué pendant le sommeil paradoxal. Études en laboratoire et à domicile, limites, ce qu'un téléphone peut faire.
+- [Risques du rêve lucide : les études](https://onirahypno.com/fr/guides/risques-du-reve-lucide-etudes/): Les études sur les risques du rêve lucide : sommeil fragmenté, dissociation après l'entraînement, paralysie du sommeil, cauchemars. Ce qu'elles montrent.
 
 ## Session themes (Español)
 
@@ -141,6 +157,10 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Onira o Hypnothera](https://onirahypno.com/es/guias/onira-o-hypnothera/): Onira o Hypnothera: qué es gratis, cuenta, sin conexión, voces, idiomas y precios comparados con la web de Hypnothera. Para elegir según lo que importa.
 - [Onira o InTheMoment](https://onirahypno.com/es/guias/onira-o-inthemoment/): Onira o InTheMoment: sesiones gratis, cuenta, sin conexión, idiomas y precios comparados con la web de InTheMoment. Para elegir la app que te va.
 - [Onira o Hypnova](https://onirahypno.com/es/guias/onira-o-hypnova/): Onira o Hypnova: biblioteca, créditos, cuenta, sin conexión y precios comparados con la web de Hypnova. Para elegir según cómo escuchas.
+- [Sueños: por dónde empezar](https://onirahypno.com/es/guias/recordar-suenos-y-suenos-lucidos/): Por dónde empezar para recordar tus sueños y entrenar los sueños lúcidos: qué funciona, qué dice la investigación y cuándo tener cuidado. Con fuentes.
+- [Recordar tus sueños](https://onirahypno.com/es/guias/como-recordar-tus-suenos/): Cómo recordar tus sueños: fija la intención al acostarte, no te muevas al despertar, repasa el sueño, anota una palabra. Y por qué funciona un diario.
+- [¿Qué es un sueño lúcido?](https://onirahypno.com/es/guias/que-es-un-sueno-lucido/): Un sueño lúcido es saber que sueñas mientras sueñas. Cuánta gente los tiene, cómo se viven, qué técnicas tienen evidencia y qué esperar.
+- [¿Son peligrosos los sueños lúcidos?](https://onirahypno.com/es/guias/son-peligrosos-los-suenos-lucidos/): Recordar los sueños no tiene inconvenientes conocidos. Entrenar los sueños lúcidos resta sueño: quién no debería, parálisis del sueño, cuándo parar.
 
 ## Session themes (Português)
 
@@ -180,6 +200,10 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Onira ou Hypnothera](https://onirahypno.com/pt/guias/onira-ou-hypnothera/): Onira ou Hypnothera: plano grátis, conta, uso offline, vozes, idiomas e preços comparados pelo site do Hypnothera, para escolher pelo que importa para você.
 - [Onira ou InTheMoment](https://onirahypno.com/pt/guias/onira-ou-inthemoment/): Onira ou InTheMoment: sessões grátis, conta, uso offline, idiomas e preços comparados pelo site do InTheMoment, para escolher o app que combina com você.
 - [Onira ou Hypnova](https://onirahypno.com/pt/guias/onira-ou-hypnova/): Onira ou Hypnova: biblioteca, créditos, conta, uso offline e preços comparados pelo site do Hypnova, para escolher pelo seu jeito de ouvir.
+- [Sonhos: por onde começar](https://onirahypno.com/pt/guias/lembrar-sonhos-e-sonho-lucido/): Por onde começar para lembrar dos seus sonhos e treinar o sonho lúcido: o que funciona, o que diz a pesquisa e quando ter cuidado. Com fontes.
+- [Lembrar dos sonhos](https://onirahypno.com/pt/guias/como-lembrar-dos-sonhos/): Como lembrar dos sonhos: defina a intenção ao deitar, fique imóvel ao acordar, reconstrua o sonho, anote uma palavra. E por que um diário funciona.
+- [O que é sonho lúcido?](https://onirahypno.com/pt/guias/o-que-e-sonho-lucido/): Sonho lúcido é saber que você está sonhando durante o sonho. Quão comum é, como é, quais técnicas têm evidências e o que esperar.
+- [Sonho lúcido é perigoso?](https://onirahypno.com/pt/guias/sonho-lucido-e-perigoso/): Lembrar dos sonhos não tem desvantagem conhecida. Treinar o sonho lúcido custa sono e não é para todos: quem não deve, paralisia do sono, quando parar.
 
 ## Session themes (Deutsch)
 
@@ -219,6 +243,10 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Onira oder Hypnothera](https://onirahypno.com/de/ratgeber/onira-oder-hypnothera/): Onira oder Hypnothera: Gratis-Version, Konto, offline, Stimmen, Sprachen und Preise, verglichen anhand der Hypnothera-Website.
 - [Onira oder InTheMoment](https://onirahypno.com/de/ratgeber/onira-oder-inthemoment/): Onira oder InTheMoment: kostenlose Sitzungen, Konto, offline, Sprachen und Preise, verglichen anhand der InTheMoment-Website.
 - [Onira oder Hypnova](https://onirahypno.com/de/ratgeber/onira-oder-hypnova/): Onira oder Hypnova: Bibliothek, Credits, Konto, Offline-Nutzung und Preise, verglichen anhand der Hypnova-Website, damit du nach deiner Art zu hören wählst.
+- [Träume: der Einstieg](https://onirahypno.com/de/ratgeber/traeume-erinnern-und-klartraeumen/): Wie du anfängst, dich an Träume zu erinnern und Klarträumen zu üben: was funktioniert, was die Forschung sagt, wann Vorsicht gilt. Mit Quellen.
+- [Sich an Träume erinnern](https://onirahypno.com/de/ratgeber/wie-man-sich-an-traeume-erinnert/): So erinnerst du dich an Träume: Absicht setzen, beim Aufwachen still liegen, den Traum zurückverfolgen, ein Wort notieren. Und warum ein Tagebuch wirkt.
+- [Was ist ein Klartraum?](https://onirahypno.com/de/ratgeber/was-ist-ein-klartraum/): Ein Klartraum heißt: Du weißt im Traum, dass du träumst. Wie häufig das ist, wie es sich anfühlt, welche Techniken belegt sind und was dich erwartet.
+- [Ist Klarträumen gefährlich?](https://onirahypno.com/de/ratgeber/ist-klartraeumen-gefaehrlich/): Sich an Träume zu erinnern hat keinen bekannten Nachteil. Klartraumtraining kostet Schlaf: wer es lassen sollte, Schlafparalyse, wann aufhören.
 
 ## Optional
 

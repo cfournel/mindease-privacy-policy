@@ -206,11 +206,15 @@ def rich(s):
         nums = [CITES[i.strip()] for i in m.group(1).split(",")]
         return "<sup>%s</sup>" % ", ".join(
             '<a href="#source-%d">[%d]</a>' % (n, n) for n in nums)
-    return _CITE_RE.sub(cite, _LINK_RE.sub(link, esc(s)))
+    return _BOLD_RE.sub(r"<strong>\1</strong>", _CITE_RE.sub(cite, _LINK_RE.sub(link, esc(s))))
+
+
+# **bold** in the copy: rendered by rich(), stripped by plain().
+_BOLD_RE = re.compile(r"\*\*(.+?)\*\*")
 
 
 def plain(s):
-    return _CITE_RE.sub("", _LINK_RE.sub(r"\1", s))
+    return _BOLD_RE.sub(r"\1", _CITE_RE.sub("", _LINK_RE.sub(r"\1", s)))
 
 
 def faq_jsonld(lang, entries):
