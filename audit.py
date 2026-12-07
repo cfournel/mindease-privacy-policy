@@ -6,6 +6,7 @@
     python3 audit.py --lighthouse    # + Lighthouse on a sample (home + 1 theme per language)
     python3 audit.py --lighthouse --all
     python3 audit.py --live          # audit https://onirahypno.com instead of the build
+    python3 audit.py --doi           # + resolve every cited DOI on doi.org (network)
 
 Exit code is 1 if anything failed, so this can gate a deploy.
 
@@ -317,6 +318,72 @@ def check_guides(pages):
                 fail(path, "does not link back to the %s home page" % lang["code"])
 
 
+def check_guide_tree(pages):
+    """Hub guides (the dreams pages): parent/children wiring and sources.
+
+    * `parent` must name a guide published in every language that publishes the page,
+      or its breadcrumb points nowhere (fail).
+    * `children` must be GUIDES keys (fail on a typo). A child published in another
+      language but not in this one is a missing translation (warn); a child published
+      nowhere yet is a planned page and is skipped: the "Go further" cards only show
+      published pages.
+    * An advanced page cites at least two sources (fail).
+    * A source the research dossier has not verified yet (`checked` False, ⚠️ in
+      docs/dreams/RESEARCH.md) is a warning on every page citing it: fix the entry
+      before the page goes live.
+    """
+    published = {key for l in LANGS for key in l["guides"]}
+    for lang in LANGS:
+        prefix = "/%s" % lang["base"] if lang["base"] else ""
+        for key in GUIDES:
+            g = lang["guides"].get(key)
+            if g is None:
+                continue
+            path = "%s/%s/%s/" % (prefix, lang["guide_dir"], g["slug"])
+            parent = g.get("parent")
+            if parent and parent not in lang["guides"]:
+                fail(path, "parent %r is not published in %s" % (parent, lang["code"]))
+            for child in g.get("children") or []:
+                if child not in GUIDES:
+                    fail(path, "child %r is not a GUIDES key" % child)
+                elif child not in lang["guides"] and child in published:
+                    warn(path, "child %r exists in another language but not in %s"
+                         % (child, lang["code"]))
+            sources = g.get("sources") or []
+            if g.get("level") == "advanced" and len(sources) < 2:
+                fail(path, "advanced page with %d source(s), needs at least 2" % len(sources))
+            for src in sources:
+                if src.get("checked") is False:
+                    warn(path, "source %s not verified yet (RESEARCH.md ⚠️)" % src.get("id"))
+
+
+def check_dois():
+    """HEAD every DOI cited on a published page through doi.org (network; --doi)."""
+    import urllib.request
+    seen = {}
+    for lang in LANGS:
+        for g in lang["guides"].values():
+            for src in g.get("sources") or []:
+                if src.get("doi"):
+                    seen.setdefault(src["doi"], src.get("id"))
+    print("checking %d DOIs on doi.org" % len(seen))
+    for doi, sid in sorted(seen.items()):
+        url = "https://doi.org/" + doi
+        req = urllib.request.Request(url, method="HEAD",
+                                     headers={"User-Agent": "onirahypno-audit"})
+        try:
+            urllib.request.urlopen(req, timeout=20)
+        except urllib.error.HTTPError as exc:
+            # Publishers often refuse HEAD or bots once redirected (403/405); only a
+            # doi.org 404 means the DOI itself does not exist.
+            if exc.code == 404 and "doi.org" in (exc.url or url):
+                fail("/sources", "%s: DOI %s does not resolve (404)" % (sid, doi))
+            elif exc.code >= 500:
+                warn("/sources", "%s: DOI %s answered %d" % (sid, doi, exc.code))
+        except OSError as exc:
+            warn("/sources", "%s: DOI %s not reachable: %s" % (sid, doi, exc))
+
+
 def check_sitemap(pages):
     path = os.path.join(ROOT, "sitemap.xml")
     if not os.path.exists(path):
@@ -473,6 +540,8 @@ def main():
     ap.add_argument("--lighthouse", action="store_true", help="also run Lighthouse")
     ap.add_argument("--all", action="store_true",
                     help="with --lighthouse, run every page instead of a sample")
+    ap.add_argument("--doi", action="store_true",
+                    help="also resolve every cited DOI on doi.org (needs network)")
     ap.add_argument("--live", action="store_true",
                     help="point Lighthouse at %s instead of the local build" % ORIGIN)
     args = ap.parse_args()
@@ -483,8 +552,11 @@ def main():
     check_pages(pages)
     check_orphans(pages)
     check_guides(pages)
+    check_guide_tree(pages)
     check_sitemap(pages)
     check_agents(pages)
+    if args.doi:
+        check_dois()
 
     if args.lighthouse:
         targets = sorted(pages) if args.all else sample_paths(pages)

@@ -181,17 +181,36 @@ _LINK_RE = re.compile(r"\[([^\]]+)\]\((/[^)\s]*|https://[^)\s]+)\)")
 LINKED = set()
 
 
+# A guide that carries `sources` cites them in its copy by their research-dossier number,
+# `{S7}` or `{S5, S6}` (the S-numbers of docs/dreams/RESEARCH.md in the app repo). The page
+# numbers its own Sources list in the order of its `sources` field, and build_guide() sets
+# CITES to that id -> number map while it renders, so `{S7}` becomes a superscript link to
+# that entry. Outside a page with sources CITES is empty and a citation is a build error
+# (validate_content() catches it first, by name).
+_CITE_RE = re.compile(r"\s*\{(S\d+(?:\s*,\s*S\d+)*)\}")
+CITES = {}
+
+
+def cite_ids(s):
+    return [i.strip() for m in _CITE_RE.finditer(s) for i in m.group(1).split(",")]
+
+
 def rich(s):
     def link(m):
         href = m.group(2)
         if href.startswith("/"):
             LINKED.add(href)
         return '<a href="%s">%s</a>' % (href, m.group(1))
-    return _LINK_RE.sub(link, esc(s))
+
+    def cite(m):
+        nums = [CITES[i.strip()] for i in m.group(1).split(",")]
+        return "<sup>%s</sup>" % ", ".join(
+            '<a href="#source-%d">[%d]</a>' % (n, n) for n in nums)
+    return _CITE_RE.sub(cite, _LINK_RE.sub(link, esc(s)))
 
 
 def plain(s):
-    return _LINK_RE.sub(r"\1", s)
+    return _CITE_RE.sub("", _LINK_RE.sub(r"\1", s))
 
 
 def faq_jsonld(lang, entries):
@@ -473,10 +492,16 @@ def theme_cards(lang, exclude=None):
     return '<ul class="cards tiles">%s</ul>\n' % "".join(lis)
 
 
-def guide_cards(lang, exclude=None):
+def guide_cards(lang, exclude=None, keys=None):
+    """Cards to guides. By default every top-level guide: a guide with a `parent` is
+    reached through that parent (a hub and its pages), so site-wide lists show only the
+    hub. `keys` lists specific guides instead (a page's own children), skipping any not
+    published in this language."""
     lis = []
-    for key in guides_for(lang):
-        if key == exclude:
+    if keys is None:
+        keys = [k for k in guides_for(lang) if not lang["guides"][k].get("parent")]
+    for key in keys:
+        if key == exclude or key not in lang["guides"]:
             continue
         g = lang["guides"][key]
         lis.append('<li><a href="%s"><strong>%s</strong><span>%s</span></a></li>'
@@ -727,6 +752,68 @@ def build_theme(lang, key):
     return write(url, markup)
 
 
+def guide_ancestors(lang, key):
+    """The guide's parent chain, outermost first: [hub, parent] for a page two levels
+    down, [] for a stand-alone guide. Stops at a parent this language does not publish
+    (validate_content() reports that as an error before anything is built)."""
+    chain, seen = [], {key}
+    parent = lang["guides"][key].get("parent")
+    while parent and parent in lang["guides"] and parent not in seen:
+        chain.insert(0, parent)
+        seen.add(parent)
+        parent = lang["guides"][parent].get("parent")
+    return chain
+
+
+def source_link(src):
+    """A source's link: its DOI resolved through doi.org when it has one, else its URL."""
+    if src.get("doi"):
+        return "https://doi.org/" + src["doi"]
+    return src.get("url") or ""
+
+
+def sources_html(lang, sources):
+    """The numbered Sources list. Each entry is anchored (#source-N) so the citation
+    marks in the copy can point at it."""
+    items = []
+    for n, src in enumerate(sources, 1):
+        href = source_link(src)
+        text = "%s (%s). %s." % (esc(src["authors"]), esc(str(src["year"])),
+                                 esc(src["title"].rstrip(".")))
+        if src.get("journal"):
+            text += " <em>%s</em>." % esc(src["journal"])
+        if href:
+            label = ("doi:" + src["doi"]) if src.get("doi") else href
+            text += ' <a href="%s" rel="noopener">%s</a>' % (esc(href), esc(label))
+        items.append('<li id="source-%d">%s</li>' % (n, text))
+    return '<h2 id="sources">%s</h2>\n<ol class="sources">%s</ol>\n' % (
+        esc(lang["ui"]["sources_title"]), "".join(items))
+
+
+def citation_ld(src):
+    node = {"@type": "ScholarlyArticle", "headline": src["title"],
+            "author": src["authors"], "datePublished": str(src["year"])}
+    if src.get("journal"):
+        node["isPartOf"] = {"@type": "Periodical", "name": src["journal"]}
+    if src.get("doi"):
+        node["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI", "value": src["doi"]}
+    if source_link(src):
+        node["url"] = source_link(src)
+    return node
+
+
+def safety_box(lang):
+    """The lucid-dreaming caution: three lines and a link to the page that explains them.
+    The link is left out where that page is not published in this language."""
+    box = lang["ui"]["safety_box"]
+    lines = "".join("<li>%s</li>" % rich(l) for l in box["lines"])
+    more = ""
+    if box.get("guide") in lang["guides"]:
+        more = '<p><a href="%s">%s</a></p>' % (guide_url(lang, box["guide"]), esc(box["link"]))
+    return ('<aside class="callout"><p><strong>%s</strong></p><ul>%s</ul>%s</aside>\n'
+            % (esc(box["title"]), lines, more))
+
+
 def build_guide(lang, key):
     """A question page: the direct answer first, then the reasoning, then the app.
 
@@ -734,6 +821,14 @@ def build_guide(lang, key):
     has a question, not an intent to install; answering it in the first screen is
     what earns the rest of the page, and the CTA sits after the method rather
     than in front of it.
+
+    Optional fields, for guides grouped under a hub (the dreams guides): `level`
+    (a badge), `parent` (breadcrumbs run home -> hub -> parent -> page), `children`
+    (cards to the pages below: right under the answer on a hub, "Go further" at the
+    end otherwise; only children published in this language), `sources` (a numbered
+    Sources list, cited in the copy as {S7}, and `citation` in the Article JSON-LD),
+    `safety_box`, and `cta` (a title and a line replacing the generic call to action).
+    A guide without them renders exactly as before.
     """
     global _PAGE
     _PAGE = "guide-%s-%s" % (lang["code"], key)
@@ -741,16 +836,19 @@ def build_guide(lang, key):
     ui = lang["ui"]
     url = guide_url(lang, key)
     alts = alternates_guide(key)
+    sources = g.get("sources") or []
+    CITES.clear()
+    CITES.update({src["id"]: n for n, src in enumerate(sources, 1) if src.get("id")})
+    trail = [(lang["guides"][k]["nav"], guide_url(lang, k)) for k in guide_ancestors(lang, key)]
 
     faq_ld = faq_jsonld(lang, g["faq"])
+    crumbs = [(ui["home_crumb"], home_url(lang))] + trail + [(g["nav"], url)]
     crumbs_ld = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": ui["home_crumb"],
-             "item": ORIGIN + home_url(lang)},
-            {"@type": "ListItem", "position": 2, "name": g["nav"],
-             "item": ORIGIN + url},
+            {"@type": "ListItem", "position": n, "name": name, "item": ORIGIN + href}
+            for n, (name, href) in enumerate(crumbs, 1)
         ],
     }
     # The lede answers the headline question in one paragraph, which is the shape
@@ -767,17 +865,26 @@ def build_guide(lang, key):
         "publisher": {"@type": "Organization", "name": "Onira", "url": ORIGIN + "/"},
         "dateModified": LASTMOD_TOKEN,
     }
+    if sources:
+        article_ld["citation"] = [citation_ld(src) for src in sources]
 
-    body = ['<p class="crumbs"><a href="%s">%s</a> &rsaquo; %s</p>\n'
-            % (home_url(lang), esc(ui["home_crumb"]), esc(g["nav"]))]
+    body = ['<p class="crumbs">%s &rsaquo; %s</p>\n' % (
+        " &rsaquo; ".join('<a href="%s">%s</a>' % (href, esc(name)) for name, href in crumbs[:-1]),
+        esc(g["nav"]))]
     body.append("<h1>%s</h1>\n" % esc(g["h1"]))
     # Visible date: every comparison page that ranks shows one, and the date is
     # the page's real last change (see "dates" above), never a frozen constant.
-    body.append('<p class="muted updated">%s <time class="updated" datetime="%s">%s</time></p>\n'
-                % (esc(ui["updated_label"]), LASTMOD_TOKEN, LASTMOD_HUMAN % lang["code"]))
+    level = ("<strong>%s</strong> &middot; " % esc(ui["level_labels"][g["level"]])
+             if g.get("level") else "")
+    body.append('<p class="muted updated">%s%s <time class="updated" datetime="%s">%s</time></p>\n'
+                % (level, esc(ui["updated_label"]), LASTMOD_TOKEN, LASTMOD_HUMAN % lang["code"]))
     body.append('<p class="lede">%s</p>\n' % rich(g["lede"]))
     body.append('<div class="callout"><p><strong>%s</strong> %s</p></div>\n'
                 % (esc(ui["guide_answer_title"]), rich(g["answer"])))
+    children = guide_cards(lang, keys=g.get("children") or [])
+    is_hub = not g.get("parent")
+    if "<li>" in children and is_hub:
+        body.append("<h2>%s</h2>\n%s" % (esc(ui["paths_title"]), children))
     if g.get("table"):
         body.append(table_html(g["table"]))
     for title, paras, bullets in g["sections"]:
@@ -786,10 +893,19 @@ def build_guide(lang, key):
         if bullets:
             body.append("<ol class=\"steps\">%s</ol>\n"
                         % "".join("<li>%s</li>" % rich(b) for b in bullets))
-    body.append("<h2>%s</h2>\n" % esc(ui["guide_cta_title"]))
+    if g.get("safety_box"):
+        body.append(safety_box(lang))
+    if "<li>" in children and not is_hub:
+        body.append("<h2>%s</h2>\n%s" % (esc(ui["go_further_title"]), children))
+    if g.get("cta"):
+        body.append("<h2>%s</h2>\n<p>%s</p>\n" % (esc(g["cta"]["title"]), rich(g["cta"]["body"])))
+    else:
+        body.append("<h2>%s</h2>\n" % esc(ui["guide_cta_title"]))
     body.append(screens(lang, only={"session"}))
     body.append(cta(lang))
     body.append(faq_html(lang, g["faq"]))
+    if sources:
+        body.append(sources_html(lang, sources))
     body.append(privacy_and_safety(lang))
     body.append("<h2>%s</h2>\n%s" % (esc(ui["works_title"]), theme_cards(lang)))
     related = guide_cards(lang, exclude=key)
@@ -798,6 +914,7 @@ def build_guide(lang, key):
 
     markup = (head(lang, g["title"], g["desc"], url, alts, [crumbs_ld, article_ld, faq_ld])
               + header(lang, nav_langs(guide=key), g["title"]) + "".join(body) + footer(lang))
+    CITES.clear()
     return write(url, markup)
 
 
@@ -1177,6 +1294,81 @@ def _faq(entries, where, problems):
                             % (where, i, len(pair) if hasattr(pair, "__len__") else 1))
 
 
+LEVELS = ("beginner", "advanced")
+SOURCE_KEYS = ("id", "authors", "year", "title")
+
+
+def _guide_texts(guide):
+    """Every string of a guide that goes through rich() (and so may carry citations)."""
+    out = [guide.get("lede", ""), guide.get("answer", "")]
+    for section in guide.get("sections", []):
+        if isinstance(section, (list, tuple)) and len(section) == 3:
+            out += list(section[1]) + list(section[2])
+    out += [a for pair in guide.get("faq", []) if len(pair) == 2 for a in pair]
+    if isinstance(guide.get("cta"), dict):
+        out.append(guide["cta"].get("body", ""))
+    for row in (guide.get("table") or {}).get("rows", []):
+        out += row
+    return [t for t in out if isinstance(t, str)]
+
+
+def _guide_extras(lang, key, guide, where, problems):
+    """The optional hub fields: level, parent, children, sources, safety_box, cta."""
+    ui = lang["ui"]
+    level = guide.get("level")
+    if level is not None:
+        if level not in LEVELS:
+            problems.append("%s: level %r, expected one of %s" % (where, level, LEVELS))
+        elif level not in ui.get("level_labels", {}):
+            problems.append("%s: no ui level_labels[%r] in this language" % (where, level))
+    parent = guide.get("parent")
+    if parent is not None:
+        if parent not in GUIDES:
+            problems.append("%s: parent %r is not listed in GUIDES" % (where, parent))
+        elif parent not in lang["guides"]:
+            problems.append("%s: parent %r is not published in this language "
+                            "(the breadcrumb would break)" % (where, parent))
+        elif parent == key:
+            problems.append("%s: is its own parent" % where)
+    children = guide.get("children") or []
+    _strings(children, where + " children", problems)
+    for child in children:
+        if child not in GUIDES:
+            problems.append("%s: child %r is not listed in GUIDES" % (where, child))
+    if children:
+        title = "paths_title" if not parent else "go_further_title"
+        if title not in ui:
+            problems.append("%s: has children but no ui %r in this language" % (where, title))
+    sources = guide.get("sources") or []
+    ids = set()
+    for i, src in enumerate(sources):
+        if not isinstance(src, dict):
+            problems.append("%s source %d: expected a dict" % (where, i))
+            continue
+        for field in SOURCE_KEYS:
+            if not src.get(field):
+                problems.append("%s source %d: missing %r" % (where, i, field))
+        if not (src.get("doi") or src.get("url")):
+            problems.append("%s source %s: neither a doi nor a url" % (where, src.get("id", i)))
+        if src.get("id") in ids:
+            problems.append("%s: source %s listed twice" % (where, src["id"]))
+        ids.add(src.get("id"))
+    if sources and "sources_title" not in ui:
+        problems.append("%s: has sources but no ui 'sources_title' in this language" % where)
+    cited = set()
+    for text in _guide_texts(guide):
+        cited.update(cite_ids(text))
+    for missing in sorted(cited - ids):
+        problems.append("%s: cites {%s}, which is not in its sources" % (where, missing))
+    for unused in sorted(ids - cited):
+        problems.append("%s: source %s is listed but never cited" % (where, unused))
+    if guide.get("safety_box") and "safety_box" not in ui:
+        problems.append("%s: safety_box set but no ui 'safety_box' in this language" % where)
+    cta_ = guide.get("cta")
+    if cta_ is not None and not (isinstance(cta_, dict) and cta_.get("title") and cta_.get("body")):
+        problems.append("%s: cta must be {'title': ..., 'body': ...}" % where)
+
+
 def validate_content():
     """Fail loudly, and by name, before a single file is written."""
     problems = []
@@ -1221,6 +1413,7 @@ def validate_content():
                 _strings(section[1], label + " paragraphs", problems)
                 _strings(section[2], label + " bullets", problems)
             _faq(guide.get("faq", []), where + " faq", problems)
+            _guide_extras(lang, key, guide, where, problems)
 
     if problems:
         print("content.py is malformed -- nothing was written:\n")

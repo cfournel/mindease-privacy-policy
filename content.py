@@ -6747,4 +6747,912 @@ DE["themes"]["sport"] = {
 }
 
 
+# ----------------------------------------------------------------- dreams ----
+#
+# Remembering dreams and lucid dreaming (#68 in the app repo): one hub, three beginner
+# pages and seven advanced ones, specified in the app repo's docs/dreams/SITE_GUIDES.md.
+# Every claim and figure comes from docs/dreams/RESEARCH.md and is cited in the copy by
+# its number there, {S7}; the risk wording follows docs/dreams/SAFETY.md. Wording rules:
+# lucid dreams are only "train / practise / increase your chances", never promised, and
+# hypnosis is never said to make them more likely than the same technique without it.
+#
+# The guide fields used here beyond the usual ones (see build.build_guide): `level`,
+# `parent`, `children`, `sources`, `safety_box`, `cta`. The advanced pages are planned but
+# not written yet: their keys are in GUIDES and in the `children` lists, and the "Go
+# further" cards appear by themselves once a page is published in that language.
+
+# The research dossier's sources. `checked` is False where RESEARCH.md marks the entry
+# ⚠️ (cited second-hand or a detail unconfirmed): audit.py warns about every published
+# page citing one, because the dossier says to fix it before the page goes live.
+SOURCES = {
+    "S1": {"authors": "Schredl, M.", "year": 2002,
+           "title": "Questionnaires and diaries as research instruments in dream research: Methodological issues",
+           "journal": "Dreaming, 12(1), 17–26", "doi": "",
+           "url": "https://asdreams.org/journal/issues/asdj12-1.htm", "checked": True},
+    "S2": {"authors": "Schredl, M.", "year": 2025,
+           "title": "Measuring dream recall frequency with questionnaire scales and diaries: reliability and validity",
+           "journal": "International Journal of Dream Research", "doi": "",
+           "url": "https://heibib.ub.uni-heidelberg.de/search/Record/1942671954", "checked": True},
+    "S3": {"authors": "Halliday, G.; Redfering, D. L. & Keller, J. N.", "year": "1992; 1974",
+           "title": "Encouragement alone raises dream recall (studies cited in the International Journal of Dream Research)",
+           "journal": "", "doi": "",
+           "url": "https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/view/9963", "checked": True},
+    "S4": {"authors": "Barrett, D.", "year": 1995, "title": "Using hypnosis to work with dreams",
+           "journal": "Self & Society, 23(4)", "doi": "10.1080/03060497.1995.11085559",
+           "url": "https://cdn.ahpweb.org/AHPb/self-and-society/23_04/RSEL_A_11085559_O.pdf", "checked": True},
+    "S5": {"authors": "Stumbrys, T., Erlacher, D., Schädlich, M. & Schredl, M.", "year": 2012,
+           "title": "Induction of lucid dreams: A systematic review of evidence",
+           "journal": "Consciousness and Cognition, 21(3), 1456–1475", "doi": "10.1016/j.concog.2012.07.003",
+           "url": "https://pubmed.ncbi.nlm.nih.gov/22841958/", "checked": True},
+    "S6": {"authors": "Tan, S. & Fan, J.", "year": 2023,
+           "title": "A systematic review of new empirical data on lucid dream induction techniques",
+           "journal": "Journal of Sleep Research, 32(3), e13786", "doi": "",
+           "url": "https://pubmed.ncbi.nlm.nih.gov/36408823/", "checked": True},
+    "S7": {"authors": "Aspy, D. J., Delfabbro, P., Proeve, M. & Mohr, P.", "year": 2020,
+           "title": "Findings from the International Lucid Dream Induction Study",
+           "journal": "Frontiers in Psychology, 11, 1746", "doi": "10.3389/fpsyg.2020.01746",
+           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7379166", "checked": True},
+    "S8": {"authors": "LaBerge, S.", "year": 1980,
+           "title": "Lucid dreaming as a learnable skill: A case study",
+           "journal": "Perceptual and Motor Skills, 51(3), 1039–1042", "doi": "", "url": "",
+           "checked": True},
+    "S9": {"authors": "Aspy, D. J., Delfabbro, P., Proeve, M. & Mohr, P.", "year": 2017,
+           "title": "Reality testing and the mnemonic induction of lucid dreams: Findings from the "
+                    "National Australian Lucid Dream Induction Study",
+           "journal": "Dreaming, 27(3), 206–231", "doi": "10.1037/drm0000059", "url": "", "checked": True},
+    "S10": {"authors": "Dane, J. R.", "year": 1984,
+            "title": "A comparison of waking instruction and posthypnotic suggestion for lucid dream "
+                     "induction (dissertation summary)",
+            "journal": "Lucidity Letter", "doi": "",
+            "url": "https://journals.macewan.ca/lucidity/article/view/444", "checked": True},
+    "S11": {"authors": "Peters, E., Erlacher, D., Müller, F. & Schredl, M.", "year": 2023,
+            "title": "Using hypnotic enhancement with auditory suggestion for lucid dream induction",
+            "journal": "Somnologie, 27(3), 198–205", "doi": "10.1007/s11818-023-00414-7",
+            "url": "https://boris.unibe.ch/185974", "checked": True},
+    "S12": {"authors": "Carr, M., Konkoly, K., Mallett, R., Edwards, C., Appel, K. & Blagrove, M.", "year": 2023,
+            "title": "Combining presleep cognitive training and REM-sleep stimulation in a laboratory "
+                     "morning nap for lucid dream induction",
+            "journal": "Psychology of Consciousness, 10(4), 413–430", "doi": "10.1037/cns0000227",
+            "url": "https://cronfa.swan.ac.uk/Record/cronfa53997", "checked": True},
+    "S13": {"authors": "Baird, B., Mota-Rolim, S. A. & Dresler, M.", "year": 2019,
+            "title": "The cognitive neuroscience of lucid dreaming",
+            "journal": "Neuroscience & Biobehavioral Reviews, 100, 305–323",
+            "doi": "10.1016/j.neubiorev.2019.03.008",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6451677", "checked": True},
+    "S14": {"authors": "Saunders, D. T., Roe, C. A., Smith, G. & Clegg, H.", "year": 2016,
+            "title": "Lucid dreaming incidence: A quality effects meta-analysis of 50 years of research",
+            "journal": "Consciousness and Cognition, 43", "doi": "",
+            "url": "https://nectar.northampton.ac.uk/id/eprint/9185/", "checked": True},
+    "S15": {"authors": "Konkoly, K. R., Whitmore, N. W., Mallett, R., Mazurek, C. Y. & Paller, K. A.", "year": 2024,
+            "title": "Provoking lucid dreams at home with sensory cues paired with pre-sleep cognitive training",
+            "journal": "Consciousness and Cognition", "doi": "",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11542932", "checked": True},
+    "S16": {"authors": "Vallat, R. & Ruby, P. M.", "year": 2019,
+            "title": "Is it a good idea to cultivate lucid dreaming?",
+            "journal": "Frontiers in Psychology, 10, 2585", "doi": "10.3389/fpsyg.2019.02585",
+            "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2019.02585/full", "checked": True},
+    "S17": {"authors": "Aviram, L. & Soffer-Dudek, N.", "year": 2018,
+            "title": "Lucid dreaming: Intensity, but not frequency, is inversely related to psychopathology",
+            "journal": "Frontiers in Psychology, 9, 384", "doi": "10.3389/fpsyg.2018.00384",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5875414", "checked": True},
+    "S18": {"authors": "Soffer-Dudek, N.", "year": 2020,
+            "title": "Are lucid dreams good for us? Are we asking the right question?",
+            "journal": "Frontiers in Neuroscience, 13, 1423", "doi": "",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6993576", "checked": True},
+    "S19": {"authors": "de Macêdo, T. C. F. et al.", "year": 2019,
+            "title": "My dream, my rules: Can lucid dreaming treat nightmares?",
+            "journal": "Frontiers in Psychology, 10, 2618", "doi": "10.3389/fpsyg.2019.02618",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6902039", "checked": True},
+    # S20: RESEARCH.md has only press coverage for it so far (no journal record or DOI),
+    # so it carries no link until that is found; no page may cite it before then.
+    "S20": {"authors": "Stumbrys, T.", "year": 2023,
+            "title": "Dispelling the shadows of the lucid night: An exploration of potential adverse "
+                     "effects of lucid dreaming",
+            "journal": "Psychology of Consciousness: Theory, Research, and Practice", "doi": "", "url": "",
+            "checked": True},
+    "S21": {"authors": "Denis, D. & Poerio, G. L.", "year": 2017,
+            "title": "Terror and bliss? Commonalities and distinctions between sleep paralysis, lucid "
+                     "dreaming, and their associations with waking life experiences",
+            "journal": "Journal of Sleep Research, 26(1), 38–47", "doi": "",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5245115", "checked": True},
+    "S22": {"authors": "", "year": 2023,
+            "title": "Sleep paralysis and lucid dreaming — between waking and dreaming: A review about "
+                     "two extraordinary states",
+            "journal": "Journal of Clinical Medicine", "doi": "",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37240545/", "checked": True},
+}
+for _id, _src in SOURCES.items():
+    _src["id"] = _id
+
+
+def sources(*ids):
+    """A guide's `sources` field: the dossier entries it cites, numbered on the page in
+    this order."""
+    return [SOURCES[i] for i in ids]
+
+
+GUIDES += ["dreams_hub", "remember_dreams", "what_is_lucid", "lucid_safe",
+           "dream_journal", "mild", "wbtb", "ssild", "reality_checks", "hypnosis_lucid",
+           "tlr", "lucid_risks"]
+
+LUCID_CHILDREN = ["mild", "wbtb", "ssild", "reality_checks", "hypnosis_lucid", "tlr"]
+
+EN["ui"]["level_labels"] = {"beginner": "Beginner", "advanced": "In depth"}
+EN["ui"]["paths_title"] = "Where do you want to start?"
+EN["ui"]["go_further_title"] = "Go further"
+EN["ui"]["sources_title"] = "Sources"
+EN["ui"]["safety_box"] = {
+    "title": "Before you train for lucid dreams",
+    "lines": [
+        "Training often means waking in the night, which costs sleep: two or three nights a week at "
+        "most, never if you work night shifts or before a day when you must drive early or be fully alert.",
+        "Don't start, or stop, if you have had psychosis or episodes where it was hard to tell what was "
+        "real, if you have nightmares after a traumatic event, if you are dealing with insomnia, or if "
+        "sleep paralysis frightens you.",
+        "Stop and talk to a professional if dreams start to feel hard to tell apart from waking life, if "
+        "your sleep gets worse, or if the practice makes you anxious.",
+    ],
+    "guide": "lucid_safe",
+    "link": "Is lucid dreaming safe? The full answer",
+}
+
+FR["ui"]["level_labels"] = {"beginner": "Débutant", "advanced": "Approfondi"}
+FR["ui"]["paths_title"] = "Par où voulez-vous commencer ?"
+FR["ui"]["go_further_title"] = "Pour aller plus loin"
+FR["ui"]["sources_title"] = "Sources"
+FR["ui"]["safety_box"] = {
+    "title": "Avant de vous entraîner au rêve lucide",
+    "lines": [
+        "S'entraîner demande souvent de se réveiller la nuit, ce qui coûte du sommeil : deux ou trois "
+        "nuits par semaine au plus, jamais si vous travaillez de nuit, ni avant une journée où vous devez "
+        "conduire tôt ou être pleinement alerte.",
+        "Ne commencez pas, ou arrêtez, si vous avez vécu un épisode psychotique ou des moments où il était "
+        "difficile de savoir ce qui était réel, si vous faites des cauchemars après un événement "
+        "traumatique, si vous traversez une période d'insomnie, ou si la paralysie du sommeil vous fait peur.",
+        "Arrêtez et parlez-en à un professionnel si vos rêves deviennent difficiles à distinguer de la vie "
+        "éveillée, si votre sommeil se dégrade ou si la pratique vous rend anxieux.",
+    ],
+    "guide": "lucid_safe",
+    "link": "Le rêve lucide est-il dangereux ? La réponse complète",
+}
+
+# Until the dream sessions ship (phase 1 in the app), the call to action points to the
+# Sleep theme. Switch these two when they do (SITE_GUIDES.md, "Order" step 6).
+DREAMS_CTA = {
+    "en": {"title": "Dream sessions are coming to Onira",
+           "body": "Dream sessions are coming to Onira. Meanwhile, the [Sleep sessions](/hypnosis/sleep/) "
+                   "help you fall asleep calmly."},
+    "fr": {"title": "Des séances consacrées aux rêves arrivent dans Onira",
+           "body": "Des séances consacrées aux rêves arrivent bientôt dans Onira. En attendant, les "
+                   "[séances Sommeil](/fr/hypnose/sommeil/) vous aident à vous endormir calmement."},
+}
+
+EN["guides"]["dreams_hub"] = {
+    "slug": "remember-dreams-and-lucid-dreaming",
+    "nav": "Dreams: where to start",
+    "card": "Remembering your dreams and lucid dreaming, from the first morning to what the research says.",
+    "title": "Remember Your Dreams and Lucid Dreaming | Onira",
+    "desc": "Where to start with remembering your dreams and lucid dreaming: what works, what the "
+            "research says, and when to be careful. Plain answers, with sources.",
+    "h1": "Remember your dreams and lucid dreaming: where to start",
+    "lede": "Three questions bring most people here: how to remember dreams at all, whether lucid "
+            "dreaming can be learned, and whether it is safe. This page sends you to the right answer "
+            "for each, and says what the research supports.",
+    "answer": "Everyone dreams; what differs is how much survives waking, and remembering takes only a "
+              "little attention each morning. Lucid dreaming, knowing you are dreaming while the dream "
+              "goes on, is a skill some people learn with practice over weeks. It is never a guarantee: "
+              "no technique works reliably for everyone {S5}. Start with remembering your dreams; "
+              "everything else builds on it.",
+    "level": "beginner",
+    "children": ["remember_dreams", "what_is_lucid", "lucid_safe"],
+    "safety_box": True,
+    "sources": sources("S5", "S6", "S7", "S11", "S14"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("What a lucid dream is",
+         ["A lucid dream is a dream in which you know you are dreaming while it is happening. "
+          "Sometimes, not always, that comes with some say over what happens next. It is not "
+          "daydreaming, which is mind-wandering while awake: you are asleep, and dreaming.",
+          "It is not rare. About half of adults remember at least one lucid dream in their life, and "
+          "about a quarter have one a month or more {S14}."],
+         []),
+        ("Why start with remembering",
+         ["Remembering dreams is the plain, low-risk part, and it comes first for a practical reason: "
+          "good dream recall was one of the things that predicted success with lucid dream techniques "
+          "in the largest study so far {S7}. A dream you cannot remember is a dream you cannot "
+          "recognise, then or later.",
+          "Remembering dreams can also be enough on its own. Plenty of people only want to know what "
+          "their nights are made of, and a few minutes each morning does that."],
+         []),
+        ("Which techniques have the best evidence",
+         ["Reviews of the research agree on two points. Most studies are small and short, and no "
+          "technique reliably produces lucid dreams in everyone {S5}. Among the techniques tested over "
+          "the last decade, MILD (rehearsing the intention to notice you are dreaming, usually during a "
+          "short awakening in the night) came out best {S6}.",
+          "Reality checks during the day, the most common advice online, were among the weakest on "
+          "their own {S7}. The page on [what a lucid dream is](/guides/what-is-a-lucid-dream/) goes "
+          "through each technique and what to expect."],
+         []),
+        ("Where hypnosis fits",
+         ["Hypnosis is a comfortable way to do three things these techniques ask for: relax at "
+          "bedtime, set the intention clearly, and rehearse it in imagination. That is all it is "
+          "claimed to do here. In the one strict laboratory test, adding hypnosis did not produce more "
+          "lucid dreams than the same suggestion without it {S11}. If you are curious about the method "
+          "itself, see [how to learn self-hypnosis](/guides/how-to-learn-self-hypnosis/)."],
+         []),
+    ],
+    "faq": [
+        ("Does everyone dream?",
+         "Yes. What differs between people is how much of a dream survives waking, which depends "
+         "mostly on attention and on the first seconds after you wake. People who say they never "
+         "dream usually lose their dreams in those seconds."),
+        ("Can anyone learn lucid dreaming?",
+         "Many people can increase their chances with practice, especially once they remember their "
+         "dreams well {S7}. No technique works reliably for everyone {S5}, so treat it as a skill to "
+         "practise, not a result to expect on a given night."),
+        ("Is a lucid dream the same as daydreaming?",
+         "No. Daydreaming is mind-wandering while you are awake. A lucid dream happens during sleep: "
+         "you are dreaming, and you know it."),
+        ("Can hypnosis give me lucid dreams?",
+         "It can help you relax, set the intention and rehearse it, which is what the best-studied "
+         "technique asks for. It has not been shown to add anything beyond the technique itself {S11}, "
+         "and Onira does not claim it does."),
+        ("Is it safe?",
+         "Remembering dreams has no known downside. Training for lucid dreams costs some sleep and is "
+         "not for everyone: read [is lucid dreaming safe?](/guides/is-lucid-dreaming-safe/) before "
+         "you practise at night."),
+    ],
+}
+
+EN["guides"]["remember_dreams"] = {
+    "slug": "how-to-remember-your-dreams",
+    "nav": "Remembering your dreams",
+    "card": "I want to remember my dreams: a four-step morning routine, and why a journal works.",
+    "title": "How to Remember Your Dreams: A 4-Step Routine | Onira",
+    "desc": "How to remember your dreams: set the intention at bedtime, stay still when you wake, "
+            "replay the dream, write one word. And why a dream journal works.",
+    "h1": "How to remember your dreams",
+    "lede": "Everyone dreams. Remembering is mostly a matter of attention, and of what you do in the "
+            "first minute after waking, which is why it usually gets easier with practice.",
+    "answer": "Before you fall asleep, decide that you will remember your dreams. When you wake, stay "
+              "still with your eyes closed and let the last image come back; follow it backwards, scene "
+              "by scene, then write something down before you move or think about the day, even a single "
+              "word. Do it every morning, including the mornings when nothing comes: keeping a dream "
+              "diary raised recall in people who remembered few or some of their dreams {S1}.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": ["dream_journal"],
+    "sources": sources("S1", "S2", "S3", "S4", "S7"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("Why dreams fade so fast",
+         ["Forgetting a dream does not mean you did not have one. What differs between people is how "
+          "much of it survives waking. A dream is fragile in the first moments after you wake, and "
+          "anything that pulls your attention elsewhere (an alarm, getting up, the first thought about "
+          "the day) tends to push it out.",
+          "That is why the first seconds matter more than anything you do later, and why the routine "
+          "below is built around them."],
+         []),
+        ("The four-step morning routine",
+         ["This is the standard advice in the dream-recall literature. It has not been tested step by "
+          "step in a trial, but each step follows from why dreams fade."],
+         ["Set the intention at bedtime. Tell yourself, simply, once or twice, that you will remember "
+          "your dreams when you wake. In older studies, encouragement alone was enough to raise "
+          "recall {S3}.",
+          "When you wake, don't move. Keep your eyes closed and your body still: moving, opening your "
+          "eyes and reaching for the phone are the moments when dreams slip away.",
+          "Let the last image come back, then follow it backwards. Start from what you were seeing or "
+          "feeling just before waking, and ask what came before that, and before that.",
+          "Write before anything else. A keyword, a sentence, a feeling, on paper or on your phone, "
+          "before you look at a single message. More details often come back while you write."]),
+        ("Why a dream journal works",
+         ["Writing every morning is the most reliable way to remember more. In a study of 285 people, "
+          "keeping a dream diary for two weeks raised recall in those who remembered few or some "
+          "dreams; in people who already remembered a lot, it did not add more {S1}. The same "
+          "\"logbook effect\" was seen again over four weeks {S2}.",
+          "The effect tends to fade when motivation drops after the first week {S2}, so make it "
+          "effortless: a notebook and a pen by the bed, or one note on your phone, a few lines, no "
+          "pressure to write well."],
+         []),
+        ("What if nothing comes back?",
+         ["Write \"no dream\" and the date anyway. It sounds pointless, but it keeps the habit and the "
+          "attention going, which is what the journal effect rests on. Fragments count: a colour, a "
+          "place, a mood, a face.",
+          "People who remember little to begin with are the ones who tend to gain the most from a "
+          "journal {S1}, so a blank first week is not a sign that it will not work for you."],
+         []),
+        ("Can hypnosis help you remember dreams?",
+         ["It can be a comfortable way to do the first step: relax at bedtime and set the intention "
+          "clearly. Hypnotic suggestions to remember dreams have been used in clinical practice, "
+          "including with people who rarely recall them {S4}.",
+          "That is clinical experience, not a controlled trial, so take hypnosis as a pleasant way to "
+          "set the intention rather than as a proven extra."],
+         []),
+    ],
+    "faq": [
+        ("How long does it take to start remembering dreams?",
+         "There is no fixed timeline. In the diary study, recall rose over two weeks of daily notes in "
+         "people who remembered few or some dreams {S1}. If you already remember your dreams most "
+         "mornings, a journal may not add more."),
+        ("Is it normal never to remember dreams?",
+         "It is common, and it does not mean you do not dream. It usually means little of the dream "
+         "survives the first moments after waking, which is exactly what the morning routine and the "
+         "journal work on."),
+        ("Paper or phone?",
+         "Whichever you will use with the least effort. A phone is handy; just write the dream before "
+         "opening messages or the news, since anything that pulls your attention to the day can push "
+         "the dream out."),
+        ("Is remembering dreams the first step to lucid dreaming?",
+         "Yes. Good dream recall was one of the things that predicted success with lucid dream "
+         "techniques in the largest study so far {S7}. See [what a lucid dream is](/guides/what-is-a-lucid-dream/)."),
+        ("Does remembering dreams have any downside?",
+         "None is known. It is different from training for lucid dreams, which involves waking in the "
+         "night and [has costs for some people](/guides/is-lucid-dreaming-safe/)."),
+    ],
+}
+
+EN["guides"]["what_is_lucid"] = {
+    "slug": "what-is-a-lucid-dream",
+    "nav": "What is a lucid dream?",
+    "card": "I want to try lucid dreaming: what it is, who has it, and which techniques have evidence.",
+    "title": "What Is a Lucid Dream, and Can Anyone Learn It? | Onira",
+    "desc": "A lucid dream is knowing you are dreaming while you dream. How common it is, what it "
+            "feels like, which techniques have evidence and what to expect.",
+    "h1": "What is a lucid dream, and can anyone learn it?",
+    "lede": "A plain explanation of lucid dreaming: what it is, how many people have them, and what the "
+            "research says about learning to have more.",
+    "answer": "A lucid dream is a dream in which you know you are dreaming while it is still going on. "
+              "About half of adults have had at least one, and about a quarter have one a month or more "
+              "{S14}. Many people can increase their chances with practice; the best-studied technique, "
+              "MILD, is usually practised during a short awakening in the night {S6, S7}. Expect weeks "
+              "rather than nights, and no guarantee: no technique works reliably for everyone {S5}.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": LUCID_CHILDREN,
+    "safety_box": True,
+    "sources": sources("S14", "S6", "S7", "S5", "S13", "S19", "S9", "S12", "S11"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("What it feels like",
+         ["Usually something odd in the dream gives it away: a place that makes no sense, a person who "
+          "could not be there, a text that changes when you read it again. Then comes the realisation: "
+          "this is a dream. Sometimes, not always, that comes with some say over what happens next "
+          "{S14}; often you simply carry on, aware.",
+          "People who practise also report false awakenings: dreaming that you woke up, got up and "
+          "started the day, before waking for real."],
+         []),
+        ("What people use it for",
+         ["People use lucid dreams to enjoy the dream, to rehearse a movement or a skill, or to explore "
+          "an idea {S13}. Research on these uses exists but is early, so read them as what people do "
+          "with lucid dreams rather than as proven benefits.",
+          "Lucid dreaming is also studied as a way to treat nightmares, but that evidence is scarce and "
+          "inconsistent {S19}. Recurring nightmares deserve a doctor or a sleep specialist, not a "
+          "technique from a website."],
+         []),
+        ("How people learn it",
+         ["Most techniques combine two things: a stronger habit of noticing that you are dreaming, and "
+          "a moment in the night when you are likely to dream. The main ones, and what the research "
+          "says about each:"],
+         ["MILD (Mnemonic Induction of Lucid Dreams). After waking in the night, you recall the dream "
+          "you just left, repeat an intention such as \"next time I'm dreaming, I will remember that "
+          "I'm dreaming\", and imagine yourself back in that dream, realising it is one. It came out "
+          "best in a review of the last decade's studies {S6}.",
+          "Wake back to bed (WBTB). You wake after about five hours of sleep, stay up briefly, then go "
+          "back to bed and practise MILD or SSILD. Dreaming sleep (REM) periods are longer later in "
+          "the night, which is why this timing helps {S7}. It costs some sleep.",
+          "SSILD (Senses Initiated Lucid Dream). After a night awakening, you move your attention "
+          "through sight, hearing and body sensations in a few slow cycles, then let go into sleep. In "
+          "the largest study it worked about as well as MILD {S7}.",
+          "Reality checks. Checking several times a day whether you are dreaming, for example by "
+          "reading a text twice. Very popular online, and among the weakest on their own {S7, S9}; they "
+          "may help as part of a combined practice.",
+          "Sound cues during sleep. A sound learned before sleep is played softly during the night, so "
+          "that you recognise it inside the dream. Promising in recent laboratory work {S12}, still "
+          "experimental."]),
+        ("Does hypnosis help?",
+         ["Hypnosis is a comfortable way to relax, set the intention and rehearse it, which is what "
+          "MILD asks for. But in the one strict laboratory test, adding hypnosis did not produce more "
+          "lucid dreams than the same suggestion without it {S11}. So hypnosis is a pleasant way to do "
+          "the technique, not a shortcut, and Onira does not claim otherwise."],
+         []),
+        ("What to expect",
+         ["Expect weeks of practice, not a lucid dream tonight. The largest study tested one week of "
+          "practice: in the group that combined reality checks, a night awakening and MILD, lucid "
+          "dreams were reported on 17.4 % of nights in the practice week, against 9.4 % in the week "
+          "before {S7}.",
+          "In that study, the people who fell asleep quickly after the technique did best, and so did "
+          "those who already remembered their dreams well {S7}. So the most useful first step is often "
+          "the plainest one: [learn to remember your dreams](/guides/how-to-remember-your-dreams/)."],
+         []),
+    ],
+    "faq": [
+        ("Are lucid dreams real?",
+         "Yes. They are studied in sleep laboratories, where a lucid dream can be confirmed by a signal "
+         "the sleeper makes from inside the dream {S12}, and they have their own neuroscience "
+         "literature {S13}."),
+        ("Can anyone learn to lucid dream?",
+         "Many people can increase their chances with practice, especially with good dream recall and "
+         "a technique such as MILD. No technique works reliably for everyone {S5}, so it is a skill to "
+         "practise, not a result to expect."),
+        ("How long does it take?",
+         "Nobody can give a reliable timeline: the largest study tested a single week of practice {S7}, "
+         "and most studies are small {S5}. Treat any promise of a lucid dream \"tonight\" or \"in three "
+         "nights\" as marketing."),
+        ("Do I have to wake up in the night?",
+         "Not necessarily, but the best-supported techniques are practised during a short night "
+         "awakening {S7}. That costs sleep, so keep it to two or three nights a week, and skip it if you "
+         "are dealing with insomnia."),
+        ("Is it dangerous?",
+         "For most people, lucid dreams themselves seem harmless. Deliberately training for them costs "
+         "sleep and is not advised for everyone: see [is lucid dreaming safe?](/guides/is-lucid-dreaming-safe/)."),
+    ],
+}
+
+EN["guides"]["lucid_safe"] = {
+    "slug": "is-lucid-dreaming-safe",
+    "nav": "Is lucid dreaming safe?",
+    "card": "Is it safe? Who should not train for lucid dreams, sleep paralysis, and when to stop.",
+    "title": "Is Lucid Dreaming Safe? Who Should Not Try | Onira",
+    "desc": "Remembering dreams has no known downside. Training for lucid dreams costs sleep and is "
+            "not for everyone: who should not, sleep paralysis, when to stop.",
+    "h1": "Is lucid dreaming safe?",
+    "lede": "The short version: remembering dreams is fine for everyone, lucid dreams themselves seem "
+            "harmless for most people, and deliberately training for them has real costs for some.",
+    "answer": "Remembering your dreams has no known downside, and lucid dreaming itself seems harmless "
+              "for most people. Deliberately training for it is different: the usual techniques wake you "
+              "in the night, which costs sleep {S16}, and deliberate induction has been linked with more "
+              "dissociation in some people {S17}. Don't train if you have had psychosis or episodes "
+              "where it was hard to tell what was real, nightmares after a traumatic event, insomnia "
+              "right now, or sleep paralysis that frightens you.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": ["lucid_risks"],
+    "sources": sources("S16", "S17", "S19", "S21"),
+    "cta": DREAMS_CTA["en"],
+    "sections": [
+        ("Remembering and training are two different things",
+         ["Remembering dreams means paying attention in the morning and writing a few lines. No risk "
+          "has been found in that.",
+          "Training for lucid dreams usually adds a night awakening a few times a week and a practice "
+          "before going back to sleep. That is where the costs are, and they are the subject of the "
+          "rest of this page."],
+         []),
+        ("What the research says",
+         ["Night awakenings fragment sleep by design, and sleep researchers have warned that the "
+          "attention paid to the benefits of lucid dreaming has neglected that cost {S16}.",
+          "In a study that followed people over two months, deliberate attempts to induce lucid dreams "
+          "predicted a rise in dissociation (feeling detached from yourself or your surroundings) and "
+          "schizotypy (a tendency towards unusual perceptions and beliefs). How often people had lucid "
+          "dreams was not itself linked to psychological problems {S17}. These are early findings, not "
+          "a verdict, but they are enough to be careful."],
+         []),
+        ("Who should not train for lucid dreams",
+         ["Don't start lucid dream training, or stop it, if you:"],
+         ["have had psychosis, or episodes where it was hard to tell what was real (dissociation, "
+          "derealisation), or are followed for one of these;",
+          "have nightmares linked to a traumatic event (post-traumatic nightmares): these deserve a "
+          "professional, and lucid dreaming therapy for nightmares is still experimental {S19};",
+          "currently have insomnia, or are following Onira's Sleep journey for it: night awakenings "
+          "work against what you are trying to rebuild;",
+          "have frequent sleep paralysis that frightens you;",
+          "work night shifts, or have to drive or be fully alert early the morning after a night "
+          "awakening."]),
+        ("Sleep paralysis, calmly",
+         ["Sleep paralysis is waking up in your mind while your body is still in the stillness of "
+          "dreaming sleep, sometimes with vivid and frightening images. It is linked with lucid "
+          "dreaming: people who report more of one tend to report more of the other {S21}. It passes "
+          "on its own, and focusing on a small movement, a finger or a toe, or on a sound in the room "
+          "can help it end.",
+          "That last piece of advice is common practice, not trial evidence. If episodes are frequent "
+          "or frighten you, talk to a doctor."],
+         []),
+        ("When to stop",
+         ["Stop, and talk to a professional, if dreams start to feel hard to tell apart from waking "
+          "life, if your sleep gets worse, or if the practice makes you anxious. Stopping is simple: "
+          "drop the night awakenings, and keep the morning journal if you enjoy it.",
+          "These cautions are drawn from the research, not medical criteria; if in doubt, ask your "
+          "doctor. And substances sold to bring on lucid dreams are medical territory: talk to a "
+          "doctor; they are not something Onira offers."],
+         []),
+    ],
+    "faq": [
+        ("Is lucid dreaming bad for your sleep?",
+         "Lucid dreams themselves are not known to harm sleep. Training methods that wake you in the "
+         "night do cost sleep {S16}: keep them to two or three nights a week, and never before a day "
+         "when you must drive early or be fully alert."),
+        ("Can lucid dreaming cause sleep paralysis?",
+         "The two are linked: people who report more of one tend to report more of the other {S21}. A "
+         "link does not prove that one causes the other, but if sleep paralysis frightens you, it is a "
+         "good reason not to train."),
+        ("Is remembering dreams safe?",
+         "Yes. No downside has been found to paying attention to your dreams and writing them down. The "
+         "cautions on this page are about training for lucid dreams."),
+        ("Can lucid dreaming help with nightmares?",
+         "It is being studied, but the evidence is scarce and inconsistent {S19}. Recurring nightmares, "
+         "especially after a traumatic event, deserve a doctor or a sleep specialist."),
+        ("What about supplements for lucid dreams?",
+         "Substances are medical territory. Talk to a doctor; they are not something Onira offers."),
+    ],
+}
+
+FR["guides"]["dreams_hub"] = {
+    "slug": "se-souvenir-de-ses-reves-et-reve-lucide",
+    "nav": "Rêves : par où commencer",
+    "card": "Se souvenir de ses rêves et le rêve lucide, du premier matin à ce que dit la recherche.",
+    "title": "Se souvenir de ses rêves et rêve lucide | Onira",
+    "desc": "Par où commencer pour se souvenir de ses rêves et s'entraîner au rêve lucide : ce qui "
+            "marche, ce que dit la recherche, les précautions. Avec les sources.",
+    "h1": "Se souvenir de ses rêves et rêve lucide : par où commencer",
+    "lede": "Trois questions amènent la plupart des gens ici : comment se souvenir de ses rêves, si le "
+            "rêve lucide s'apprend, et si c'est sans danger. Cette page vous oriente vers la bonne "
+            "réponse et dit ce que la recherche permet d'affirmer.",
+    "answer": "Tout le monde rêve ; ce qui change d'une personne à l'autre, c'est ce qui reste au réveil, "
+              "et s'en souvenir demande seulement un peu d'attention chaque matin. Le rêve lucide, "
+              "savoir que l'on rêve pendant le rêve, s'apprend chez certaines personnes, avec des "
+              "semaines d'entraînement. Ce n'est jamais garanti : aucune technique ne fonctionne à coup "
+              "sûr pour tout le monde {S5}. Commencez par vous souvenir de vos rêves ; tout le reste "
+              "repose là-dessus.",
+    "level": "beginner",
+    "children": ["remember_dreams", "what_is_lucid", "lucid_safe"],
+    "safety_box": True,
+    "sources": sources("S5", "S6", "S7", "S11", "S14"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("De quoi parle-t-on",
+         ["Un rêve lucide est un rêve pendant lequel vous savez que vous rêvez. Parfois, pas toujours, "
+          "vous avez alors une certaine prise sur la suite du rêve.",
+          "Attention au vocabulaire : « rêver éveillé » veut souvent dire rêvasser, laisser son esprit "
+          "vagabonder en pleine journée. Ici, il s'agit de savoir que l'on rêve pendant que l'on rêve, "
+          "en dormant.",
+          "Ce n'est pas si rare : environ la moitié des adultes se souviennent d'au moins un rêve "
+          "lucide dans leur vie, et environ un quart en font un par mois ou plus {S14}."],
+         []),
+        ("Pourquoi commencer par le souvenir",
+         ["Se souvenir de ses rêves est la partie simple et sans risque, et elle vient en premier pour "
+          "une raison pratique : dans la plus grande étude menée à ce jour, un bon souvenir des rêves "
+          "faisait partie de ce qui prédisait la réussite des techniques de rêve lucide {S7}. Un rêve "
+          "dont on ne se souvient pas est un rêve que l'on ne peut pas reconnaître.",
+          "Et le souvenir peut suffire. Beaucoup de gens veulent simplement savoir de quoi leurs nuits "
+          "sont faites ; quelques minutes chaque matin y suffisent."],
+         []),
+        ("Les techniques qui ont le plus de preuves",
+         ["Les synthèses de la recherche s'accordent sur deux points. La plupart des études sont "
+          "petites et courtes, et aucune technique ne produit de rêves lucides de façon fiable chez "
+          "tout le monde {S5}. Parmi les techniques évaluées ces dix dernières années, la MILD "
+          "(répéter l'intention de remarquer que l'on rêve, en général pendant un bref réveil "
+          "nocturne) arrive en tête {S6}.",
+          "Les tests de réalité dans la journée, le conseil le plus répandu sur internet, font partie "
+          "des moins efficaces lorsqu'ils sont pratiqués seuls {S7}. La page "
+          "[qu'est-ce qu'un rêve lucide](/fr/guides/qu-est-ce-qu-un-reve-lucide/) passe en revue chaque "
+          "technique et ce qu'on peut en attendre."],
+         []),
+        ("La place de l'hypnose",
+         ["L'hypnose est une façon confortable de faire trois choses que demandent ces techniques : se "
+          "détendre au coucher, poser clairement l'intention et la répéter en imagination. Nous ne lui "
+          "prêtons rien de plus. Dans le seul test de laboratoire rigoureux, ajouter l'hypnose n'a pas "
+          "donné plus de rêves lucides que la même suggestion sans hypnose {S11}. Pour la méthode "
+          "elle-même, voir [apprendre l'auto-hypnose](/fr/guides/apprendre-l-auto-hypnose/)."],
+         []),
+    ],
+    "faq": [
+        ("Tout le monde rêve-t-il ?",
+         "Oui. Ce qui change d'une personne à l'autre, c'est ce qui reste du rêve au réveil, et cela "
+         "dépend surtout de l'attention et des premières secondes après le réveil. Les personnes qui "
+         "disent ne jamais rêver perdent en général leurs rêves dans ces secondes-là."),
+        ("Tout le monde peut-il apprendre le rêve lucide ?",
+         "Beaucoup de gens peuvent augmenter leurs chances en s'entraînant, surtout une fois qu'ils se "
+         "souviennent bien de leurs rêves {S7}. Aucune technique ne marche à coup sûr pour tout le "
+         "monde {S5} : c'est une pratique, pas un résultat à attendre telle ou telle nuit."),
+        ("« Rêver éveillé », c'est la même chose ?",
+         "Pas forcément. Dans le langage courant, rêver éveillé, c'est rêvasser, l'esprit qui vagabonde "
+         "en pleine journée. Le rêve lucide a lieu pendant le sommeil : vous rêvez, et vous le savez."),
+        ("L'hypnose peut-elle me donner des rêves lucides ?",
+         "Elle peut vous aider à vous détendre, à poser l'intention et à la répéter, ce que demande la "
+         "technique la mieux étudiée. Il n'a pas été montré qu'elle apporte quelque chose de plus que la "
+         "technique elle-même {S11}, et Onira ne le prétend pas."),
+        ("Est-ce dangereux ?",
+         "Se souvenir de ses rêves n'a pas d'inconvénient connu. S'entraîner au rêve lucide coûte un "
+         "peu de sommeil et ne convient pas à tout le monde : lisez "
+         "[le rêve lucide est-il dangereux ?](/fr/guides/le-reve-lucide-est-il-dangereux/) avant toute "
+         "pratique de nuit."),
+    ],
+}
+
+FR["guides"]["remember_dreams"] = {
+    "slug": "comment-se-souvenir-de-ses-reves",
+    "nav": "Se souvenir de ses rêves",
+    "card": "Je veux me souvenir de mes rêves : une routine du matin en quatre gestes, et pourquoi le "
+            "journal marche.",
+    "title": "Comment se souvenir de ses rêves : la méthode | Onira",
+    "desc": "Comment se souvenir de ses rêves : poser l'intention au coucher, rester immobile au réveil, "
+            "remonter le rêve, noter un mot. Pourquoi le journal marche.",
+    "h1": "Comment se souvenir de ses rêves",
+    "lede": "Tout le monde rêve. S'en souvenir est surtout une affaire d'attention, et de ce que vous "
+            "faites dans la première minute après le réveil : c'est pour cela que cela s'améliore en "
+            "général avec un peu de pratique.",
+    "answer": "Avant de vous endormir, décidez que vous vous souviendrez de vos rêves. Au réveil, restez "
+              "immobile, les yeux fermés, et laissez revenir la dernière image ; remontez le fil, scène "
+              "après scène, puis notez quelque chose avant de bouger ou de penser à la journée, ne "
+              "serait-ce qu'un mot. Faites-le chaque matin, y compris quand rien ne revient : tenir un "
+              "journal de rêves a augmenté le souvenir chez les personnes qui se rappelaient peu ou "
+              "moyennement leurs rêves {S1}.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": ["dream_journal"],
+    "sources": sources("S1", "S2", "S3", "S4", "S7"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Pourquoi les rêves s'effacent si vite",
+         ["Oublier un rêve ne veut pas dire que vous n'avez pas rêvé. Ce qui varie d'une personne à "
+          "l'autre, c'est la part du rêve qui survit au réveil. Dans les premiers instants, le rêve est "
+          "fragile, et tout ce qui détourne l'attention (le réveil qui sonne, le fait de se lever, la "
+          "première pensée pour la journée) a tendance à l'effacer.",
+          "C'est pour cela que les premières secondes comptent plus que tout ce que vous ferez ensuite, "
+          "et que la routine ci-dessous est construite autour d'elles."],
+         []),
+        ("La routine du matin en quatre gestes",
+         ["Ce sont les conseils habituels de la littérature sur le souvenir des rêves. Ils n'ont pas été "
+          "testés un par un dans un essai, mais chacun découle de la façon dont les rêves s'effacent."],
+         ["Posez l'intention au coucher. Dites-vous simplement, une ou deux fois, que vous vous "
+          "souviendrez de vos rêves au réveil. Dans des études plus anciennes, de simples "
+          "encouragements suffisaient à augmenter le souvenir {S3}.",
+          "Au réveil, ne bougez pas. Gardez les yeux fermés et le corps immobile : bouger, ouvrir les "
+          "yeux, attraper le téléphone, c'est le moment où le rêve file.",
+          "Laissez revenir la dernière image, puis remontez le fil. Partez de ce que vous voyiez ou "
+          "ressentiez juste avant le réveil, et demandez-vous ce qui venait avant, et encore avant.",
+          "Notez avant tout le reste. Un mot-clé, une phrase, une impression, sur papier ou sur le "
+          "téléphone, avant de regarder le moindre message. D'autres détails reviennent souvent en "
+          "écrivant."]),
+        ("Pourquoi le journal de rêves marche",
+         ["Écrire chaque matin est le moyen le plus sûr de se souvenir davantage. Dans une étude menée "
+          "auprès de 285 personnes, tenir un journal de rêves pendant deux semaines a augmenté le "
+          "souvenir chez celles qui se rappelaient peu ou moyennement leurs rêves ; chez celles qui "
+          "s'en souvenaient déjà beaucoup, il n'a rien ajouté {S1}. Ce même « effet carnet » a été "
+          "retrouvé sur quatre semaines {S2}.",
+          "L'effet a tendance à s'estomper quand la motivation baisse après la première semaine {S2} : "
+          "rendez-le donc facile. Un carnet et un stylo à côté du lit, ou une note dans le téléphone, "
+          "quelques lignes, sans chercher à bien écrire."],
+         []),
+        ("Et si rien ne revient ?",
+         ["Notez quand même « pas de rêve » et la date. Cela paraît inutile, mais cela entretient "
+          "l'habitude et l'attention, et c'est sur elles que repose l'effet du journal. Les fragments "
+          "comptent : une couleur, un lieu, une ambiance, un visage.",
+          "Ce sont les personnes qui se souviennent peu au départ qui tendent à gagner le plus avec un "
+          "journal {S1} : une première semaine blanche ne veut pas dire que cela ne marchera pas pour "
+          "vous."],
+         []),
+        ("L'hypnose peut-elle aider à se souvenir de ses rêves ?",
+         ["Elle peut être une façon agréable de faire le premier geste : se détendre au coucher et poser "
+          "clairement l'intention. Des suggestions hypnotiques pour se souvenir des rêves sont utilisées "
+          "en pratique clinique, y compris avec des personnes qui s'en souviennent rarement {S4}.",
+          "Il s'agit d'expérience clinique, pas d'un essai contrôlé : voyez l'hypnose comme une manière "
+          "agréable de poser l'intention, pas comme un plus démontré."],
+         []),
+    ],
+    "faq": [
+        ("Combien de temps faut-il pour commencer à se souvenir de ses rêves ?",
+         "Il n'y a pas de délai fixe. Dans l'étude sur le journal, le souvenir a augmenté sur deux "
+         "semaines de notes quotidiennes chez les personnes qui se rappelaient peu ou moyennement leurs "
+         "rêves {S1}. Si vous vous en souvenez déjà presque chaque matin, un journal n'ajoutera "
+         "peut-être pas grand-chose."),
+        ("Est-ce normal de ne jamais se souvenir de ses rêves ?",
+         "C'est fréquent, et cela ne veut pas dire que vous ne rêvez pas. En général, peu de choses du "
+         "rêve survivent aux premiers instants du réveil, et c'est précisément sur ce moment que "
+         "travaillent la routine du matin et le journal."),
+        ("Carnet ou téléphone ?",
+         "Celui que vous utiliserez avec le moins d'effort. Le téléphone est pratique ; écrivez "
+         "simplement le rêve avant d'ouvrir vos messages ou les actualités, car tout ce qui ramène "
+         "l'attention vers la journée peut effacer le rêve."),
+        ("Se souvenir de ses rêves, est-ce la première étape vers le rêve lucide ?",
+         "Oui. Un bon souvenir des rêves faisait partie de ce qui prédisait la réussite des techniques "
+         "de rêve lucide dans la plus grande étude à ce jour {S7}. Voir "
+         "[qu'est-ce qu'un rêve lucide](/fr/guides/qu-est-ce-qu-un-reve-lucide/)."),
+        ("Se souvenir de ses rêves a-t-il des inconvénients ?",
+         "Aucun n'est connu. C'est différent de l'entraînement au rêve lucide, qui demande de se "
+         "réveiller la nuit et [a un coût pour certaines personnes](/fr/guides/le-reve-lucide-est-il-dangereux/)."),
+    ],
+}
+
+FR["guides"]["what_is_lucid"] = {
+    "slug": "qu-est-ce-qu-un-reve-lucide",
+    "nav": "Qu'est-ce qu'un rêve lucide ?",
+    "card": "Je veux essayer le rêve lucide : ce que c'est, qui en fait, et quelles techniques ont des "
+            "preuves.",
+    "title": "Qu'est-ce qu'un rêve lucide ? Peut-on l'apprendre ? | Onira",
+    "desc": "Un rêve lucide, c'est savoir que l'on rêve pendant le rêve. Sa fréquence, ce qu'on y vit, "
+            "les techniques qui ont des preuves et ce qu'on peut en attendre.",
+    "h1": "Qu'est-ce qu'un rêve lucide, et peut-on apprendre à en faire ?",
+    "lede": "Le rêve lucide expliqué simplement : ce que c'est, combien de personnes en font, et ce que "
+            "dit la recherche sur l'entraînement pour en faire davantage.",
+    "answer": "Un rêve lucide est un rêve pendant lequel vous savez que vous rêvez, alors qu'il continue. "
+              "Environ la moitié des adultes en ont déjà fait au moins un, et environ un quart en font un "
+              "par mois ou plus {S14}. Beaucoup de gens peuvent augmenter leurs chances en s'entraînant ; "
+              "la technique la mieux étudiée, la MILD, se pratique en général pendant un bref réveil "
+              "nocturne {S6, S7}. Comptez des semaines plutôt que des nuits, et sans garantie : aucune "
+              "technique ne marche à coup sûr pour tout le monde {S5}.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": LUCID_CHILDREN,
+    "safety_box": True,
+    "sources": sources("S14", "S6", "S7", "S5", "S13", "S19", "S9", "S12", "S11"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("À quoi cela ressemble",
+         ["En général, un détail étrange trahit le rêve : un lieu qui n'a pas de sens, une personne qui "
+          "ne pourrait pas être là, un texte qui change quand on le relit. Puis vient la prise de "
+          "conscience : je rêve. Parfois, pas toujours, vous avez alors une certaine prise sur la suite "
+          "{S14} ; souvent, le rêve continue simplement, et vous le savez.",
+          "Les personnes qui s'entraînent rapportent aussi des faux réveils : rêver que l'on se réveille, "
+          "que l'on se lève et que la journée commence, avant de se réveiller pour de bon."],
+         []),
+        ("À quoi cela sert",
+         ["On se sert du rêve lucide pour profiter du rêve, pour répéter un geste ou une compétence, ou "
+          "pour explorer une idée {S13}. Ces usages sont étudiés, mais la recherche est encore jeune : "
+          "voyez-les comme ce que les gens en font, pas comme des bienfaits démontrés.",
+          "Le rêve lucide est aussi étudié comme traitement des cauchemars, mais les preuves restent "
+          "rares et contradictoires {S19}. Des cauchemars à répétition méritent un médecin ou un "
+          "spécialiste du sommeil, pas une technique trouvée sur internet."],
+         []),
+        ("Comment on s'y entraîne",
+         ["La plupart des techniques combinent deux choses : une habitude plus forte de remarquer que "
+          "l'on rêve, et un moment de la nuit où l'on a des chances de rêver. Les principales, et ce "
+          "qu'en dit la recherche :"],
+         ["La MILD (induction mnémonique du rêve lucide). Après un réveil nocturne, vous vous rappelez "
+          "le rêve que vous venez de quitter, vous répétez une intention comme « la prochaine fois que je "
+          "rêve, je me souviendrai que je rêve », et vous vous imaginez de retour dans ce rêve, en "
+          "comprenant que c'en est un. C'est la technique arrivée en tête dans une synthèse des études "
+          "des dix dernières années {S6}.",
+          "Le réveil nocturne (WBTB, « wake back to bed »). Vous vous réveillez après environ cinq heures "
+          "de sommeil, restez éveillé un court moment, puis vous recouchez en pratiquant la MILD ou la "
+          "SSILD. Les phases de sommeil paradoxal, celles où l'on rêve le plus, sont plus longues en fin "
+          "de nuit : d'où ce moment {S7}. Cela coûte du sommeil.",
+          "La SSILD (rêve lucide initié par les sens). Après un réveil nocturne, vous faites passer votre "
+          "attention par la vue, l'ouïe et les sensations du corps, en quelques cycles lents, puis vous "
+          "lâchez prise et vous endormez. Dans la plus grande étude, elle a fait à peu près jeu égal "
+          "avec la MILD {S7}.",
+          "Les tests de réalité. Vérifier plusieurs fois par jour si l'on rêve, par exemple en relisant "
+          "un texte. Très populaires sur internet, et parmi les moins efficaces pratiqués seuls {S7, S9} ; "
+          "ils peuvent aider dans le cadre d'une pratique combinée.",
+          "Les signaux sonores pendant le sommeil. Un son appris avant de dormir est rejoué doucement "
+          "pendant la nuit, pour que vous le reconnaissiez dans le rêve. Prometteur dans des travaux de "
+          "laboratoire récents {S12}, encore expérimental."]),
+        ("Et l'hypnose ?",
+         ["L'hypnose est une façon confortable de se détendre, de poser l'intention et de la répéter, ce "
+          "que demande justement la MILD. Mais dans le seul test de laboratoire rigoureux, ajouter "
+          "l'hypnose n'a pas donné plus de rêves lucides que la même suggestion sans hypnose {S11}. "
+          "L'hypnose est donc une manière agréable de pratiquer la technique, pas un raccourci, et "
+          "Onira ne prétend pas le contraire."],
+         []),
+        ("À quoi s'attendre",
+         ["Comptez des semaines d'entraînement, pas un rêve lucide dès ce soir. La plus grande étude a "
+          "testé une semaine de pratique : dans le groupe qui combinait tests de réalité, réveil "
+          "nocturne et MILD, des rêves lucides ont été rapportés 17,4 % des nuits pendant la semaine "
+          "d'entraînement, contre 9,4 % la semaine précédente {S7}.",
+          "Dans cette étude, les personnes qui se rendormaient vite après la technique réussissaient le "
+          "mieux, tout comme celles qui se souvenaient déjà bien de leurs rêves {S7}. Le premier pas le "
+          "plus utile est donc souvent le plus simple : "
+          "[apprendre à se souvenir de ses rêves](/fr/guides/comment-se-souvenir-de-ses-reves/)."],
+         []),
+    ],
+    "faq": [
+        ("Le rêve lucide existe-t-il vraiment ?",
+         "Oui. Il est étudié en laboratoire du sommeil, où un rêve lucide peut être confirmé par un "
+         "signal que le dormeur envoie depuis l'intérieur du rêve {S12}, et il a sa propre littérature "
+         "en neurosciences {S13}."),
+        ("Tout le monde peut-il apprendre à faire des rêves lucides ?",
+         "Beaucoup de gens peuvent augmenter leurs chances en s'entraînant, surtout avec un bon souvenir "
+         "des rêves et une technique comme la MILD. Aucune technique ne marche à coup sûr pour tout le "
+         "monde {S5} : c'est une pratique, pas un résultat promis."),
+        ("Combien de temps faut-il ?",
+         "Personne ne peut donner de délai fiable : la plus grande étude n'a testé qu'une semaine de "
+         "pratique {S7}, et la plupart des études sont petites {S5}. Méfiez-vous de toute promesse d'un "
+         "rêve lucide « dès ce soir » ou « en trois nuits »."),
+        ("Faut-il forcément se réveiller la nuit ?",
+         "Pas forcément, mais les techniques les mieux étayées se pratiquent pendant un bref réveil "
+         "nocturne {S7}. Cela coûte du sommeil : pas plus de deux ou trois nuits par semaine, et pas du "
+         "tout si vous traversez une période d'insomnie."),
+        ("Est-ce dangereux ?",
+         "Pour la plupart des gens, les rêves lucides eux-mêmes semblent sans danger. S'y entraîner "
+         "volontairement coûte du sommeil et ne convient pas à tout le monde : voir "
+         "[le rêve lucide est-il dangereux ?](/fr/guides/le-reve-lucide-est-il-dangereux/)"),
+    ],
+}
+
+FR["guides"]["lucid_safe"] = {
+    "slug": "le-reve-lucide-est-il-dangereux",
+    "nav": "Le rêve lucide est-il dangereux ?",
+    "card": "Est-ce sans danger ? Qui doit s'abstenir, la paralysie du sommeil, et quand arrêter.",
+    "title": "Le rêve lucide est-il dangereux ? Les précautions | Onira",
+    "desc": "Se souvenir de ses rêves n'a pas d'inconvénient connu. S'entraîner au rêve lucide coûte du "
+            "sommeil : qui doit s'abstenir, paralysie du sommeil, quand arrêter.",
+    "h1": "Le rêve lucide est-il dangereux ?",
+    "lede": "En bref : se souvenir de ses rêves convient à tout le monde, les rêves lucides eux-mêmes "
+            "semblent sans danger pour la plupart des gens, et s'y entraîner volontairement a un vrai "
+            "coût pour certaines personnes.",
+    "answer": "Se souvenir de ses rêves n'a pas d'inconvénient connu, et le rêve lucide lui-même semble "
+              "sans danger pour la plupart des gens. S'y entraîner volontairement, c'est autre chose : "
+              "les techniques habituelles vous réveillent la nuit, ce qui coûte du sommeil {S16}, et "
+              "l'induction volontaire a été associée à davantage de dissociation chez certaines "
+              "personnes {S17}. Ne vous entraînez pas si vous avez vécu un épisode psychotique ou des "
+              "moments où il était difficile de savoir ce qui était réel, si vous faites des cauchemars "
+              "après un événement traumatique, si vous traversez une période d'insomnie, ou si la "
+              "paralysie du sommeil vous fait peur.",
+    "level": "beginner",
+    "parent": "dreams_hub",
+    "children": ["lucid_risks"],
+    "sources": sources("S16", "S17", "S19", "S21"),
+    "cta": DREAMS_CTA["fr"],
+    "sections": [
+        ("Se souvenir et s'entraîner : deux choses différentes",
+         ["Se souvenir de ses rêves, c'est faire attention le matin et écrire quelques lignes. Aucun "
+          "risque n'y a été trouvé.",
+          "S'entraîner au rêve lucide ajoute en général un réveil nocturne quelques fois par semaine, et "
+          "un exercice avant de se rendormir. C'est là que se trouve le coût, et c'est l'objet de la "
+          "suite de cette page."],
+         []),
+        ("Ce que dit la recherche",
+         ["Les réveils nocturnes fragmentent le sommeil, c'est leur principe même, et des chercheurs du "
+          "sommeil ont souligné que l'intérêt pour les bienfaits du rêve lucide avait fait négliger ce "
+          "coût {S16}.",
+          "Dans une étude qui a suivi des personnes pendant deux mois, les tentatives volontaires "
+          "d'induire des rêves lucides prédisaient une hausse de la dissociation (se sentir détaché de "
+          "soi-même ou de ce qui nous entoure) et de la schizotypie (une tendance aux perceptions et aux "
+          "croyances inhabituelles). La fréquence des rêves lucides, elle, n'était pas liée à des "
+          "difficultés psychologiques {S17}. Ce sont des résultats encore préliminaires, pas un verdict, "
+          "mais ils suffisent pour être prudent."],
+         []),
+        ("Qui ne devrait pas s'entraîner",
+         ["Ne commencez pas l'entraînement au rêve lucide, ou arrêtez-le, si vous :"],
+         ["avez vécu un épisode psychotique, ou des moments où il était difficile de savoir ce qui était "
+          "réel (dissociation, déréalisation), ou êtes suivi pour l'un de ces troubles ;",
+          "faites des cauchemars liés à un événement traumatique (cauchemars post-traumatiques) : ils "
+          "méritent un professionnel, et la thérapie des cauchemars par le rêve lucide reste "
+          "expérimentale {S19} ;",
+          "souffrez d'insomnie en ce moment, ou suivez pour cela le parcours Sommeil d'Onira : les "
+          "réveils nocturnes vont à l'encontre de ce que vous cherchez à reconstruire ;",
+          "faites souvent des paralysies du sommeil qui vous effraient ;",
+          "travaillez de nuit, ou devez conduire ou être pleinement alerte tôt le matin qui suit un "
+          "réveil nocturne."]),
+        ("La paralysie du sommeil, calmement",
+         ["La paralysie du sommeil, c'est l'esprit qui se réveille alors que le corps est encore dans "
+          "l'immobilité du sommeil où l'on rêve, parfois avec des images vives et effrayantes. Elle est "
+          "liée au rêve lucide : les personnes qui rapportent davantage de l'un rapportent aussi "
+          "davantage de l'autre {S21}. Elle passe d'elle-même, et se concentrer sur un petit mouvement, "
+          "un doigt, un orteil, ou sur un son de la pièce peut aider à en sortir.",
+          "Ce dernier conseil relève de la pratique courante, pas d'un essai. Si les épisodes sont "
+          "fréquents ou vous font peur, parlez-en à un médecin."],
+         []),
+        ("Quand arrêter",
+         ["Arrêtez, et parlez-en à un professionnel, si vos rêves deviennent difficiles à distinguer de "
+          "la vie éveillée, si votre sommeil se dégrade ou si la pratique vous rend anxieux. Arrêter est "
+          "simple : supprimez les réveils nocturnes, et gardez le journal du matin si vous l'aimez.",
+          "Ces précautions s'appuient sur la recherche ; ce ne sont pas des critères médicaux. Dans le "
+          "doute, demandez à votre médecin. Quant aux substances vendues pour provoquer des rêves "
+          "lucides, elles relèvent de la médecine : parlez-en à un médecin ; Onira ne propose rien de "
+          "tel."],
+         []),
+    ],
+    "faq": [
+        ("Le rêve lucide nuit-il au sommeil ?",
+         "Les rêves lucides eux-mêmes ne sont pas connus pour nuire au sommeil. Les méthodes "
+         "d'entraînement qui vous réveillent la nuit, elles, en coûtent {S16} : pas plus de deux ou "
+         "trois nuits par semaine, et jamais avant une journée où vous devez conduire tôt ou être "
+         "pleinement alerte."),
+        ("Le rêve lucide peut-il provoquer des paralysies du sommeil ?",
+         "Les deux sont liés : les personnes qui rapportent davantage de l'un rapportent aussi davantage "
+         "de l'autre {S21}. Un lien ne prouve pas que l'un cause l'autre, mais si la paralysie du "
+         "sommeil vous fait peur, c'est une bonne raison de ne pas vous entraîner."),
+        ("Se souvenir de ses rêves est-il sans danger ?",
+         "Oui. Aucun inconvénient n'a été trouvé au fait de prêter attention à ses rêves et de les "
+         "noter. Les précautions de cette page concernent l'entraînement au rêve lucide."),
+        ("Le rêve lucide peut-il aider contre les cauchemars ?",
+         "C'est à l'étude, mais les preuves sont rares et contradictoires {S19}. Des cauchemars à "
+         "répétition, surtout après un événement traumatique, méritent un médecin ou un spécialiste du "
+         "sommeil."),
+        ("Et les compléments pour faire des rêves lucides ?",
+         "Les substances relèvent de la médecine. Parlez-en à un médecin ; Onira ne propose rien de tel."),
+    ],
+}
+
+
 LANGS = [EN, FR, ES, PT, DE]
