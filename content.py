@@ -112,7 +112,7 @@ EN = {
             "Onira now speaks Brazilian Portuguese and German, with its own hypnosis voice in each: soft and slow, it changes tone as the session deepens.",
             "On first launch the app now starts in your phone's language.",
         ],
-        "title": "Onira — Self-Hypnosis Sessions Written for You",
+        "title": "Onira Hypnosis: Self-Hypnosis App for Sleep & Anxiety",
         "desc": "Onira writes a personal hypnosis session on your phone and narrates it aloud — "
                 "sleep, anxiety, stress, confidence, focus. It can run fully offline.",
         "h1": "Self-hypnosis sessions written for you, on your phone",
@@ -1212,7 +1212,7 @@ FR = {
             "slug": "perte-de-poids",
             "nav": "Poids",
             "card": "Travailler les habitudes et le rapport à la nourriture, pas les règles.",
-            "title": "Auto-hypnose pour le poids et l'alimentation | Onira",
+            "title": "Hypnose pour maigrir : vos habitudes alimentaires | Onira",
             "desc": "Auto-hypnose guidée pour le poids et les habitudes alimentaires, écrite sur votre "
                     "téléphone à partir de vos propres schémas, et narrée à voix haute.",
             "h1": "Auto-hypnose pour le poids et les habitudes alimentaires",
@@ -2781,7 +2781,7 @@ EN["guides"] = {
         "slug": "how-street-hypnosis-works",
         "nav": "Street hypnosis",
         "card": "Real, not mind control — and the same mechanism works on yourself.",
-        "title": "How Street Hypnosis Works (And Is It Real?) | Onira",
+        "title": "Is Street Hypnosis Real or Fake? How It Works | Onira",
         "desc": "What is really happening in street hypnosis: the stiff arm, the "
                 "handshake, why it works on some people and not others, and "
                 "whether it is legal.",
@@ -3987,7 +3987,7 @@ ES["guides"]["street_hypnosis"] = {
     "slug": "como-funciona-la-hipnosis-callejera",
     "nav": "Hipnosis callejera",
     "card": "Real, pero no es control mental — y el mismo mecanismo funciona contigo.",
-    "title": "Cómo funciona la hipnosis callejera (¿es real?) | Onira",
+    "title": "Hipnosis callejera: ¿real o truco? Cómo funciona | Onira",
     "desc": "Qué ocurre de verdad en la hipnosis callejera: el brazo rígido, el apretón de "
             "manos, por qué funciona con unos y con otros no, y qué dice la ley.",
     "h1": "Cómo funciona la hipnosis callejera",
@@ -5538,7 +5538,7 @@ FR["themes"]["power_nap"] = {
     "slug": "micro-sieste",
     "nav": "Micro-sieste",
     "card": "S'endormir vite pour vingt minutes, se réveiller les idées claires.",
-    "title": "Hypnose micro-sieste : sieste guidée de 20 minutes | Onira",
+    "title": "Sieste hypnose 20 minutes : micro-sieste guidée | Onira",
     "desc": "Une micro-sieste guidée : endormez-vous vite, reposez-vous une vingtaine de minutes en "
             "silence, puis une voix douce vous réveille. Gratuit, hors ligne.",
     "h1": "Hypnose pour la micro-sieste : s'endormir vite, se réveiller en forme",
