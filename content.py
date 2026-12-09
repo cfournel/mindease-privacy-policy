@@ -9483,4 +9483,8 @@ from content_dreams_i18n import register as _register_dreams_i18n  # noqa: E402
 _register_dreams_i18n(ES, PT, DE, sources)
 
 
+# Dreams theme page, the Sleep page's Dreams question and the 0.19 home news (Onira 0.19.0).
+from content_dreams_theme import register as _register_dreams_theme  # noqa: E402
+_register_dreams_theme([EN, FR, ES, PT, DE], THEMES)
+
 LANGS = [EN, FR, ES, PT, DE]

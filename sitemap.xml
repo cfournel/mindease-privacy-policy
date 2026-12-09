@@ -167,6 +167,61 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://onirahypno.com/hypnosis/dreams/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/reves/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onirahypno.com/es/hipnosis/suenos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://onirahypno.com/pt/hipnose/sonhos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://onirahypno.com/de/hypnose/traeume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onirahypno.com/fr/hypnose/reves/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/reves/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onirahypno.com/es/hipnosis/suenos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://onirahypno.com/pt/hipnose/sonhos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://onirahypno.com/de/hypnose/traeume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onirahypno.com/es/hipnosis/suenos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/reves/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onirahypno.com/es/hipnosis/suenos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://onirahypno.com/pt/hipnose/sonhos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://onirahypno.com/de/hypnose/traeume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onirahypno.com/pt/hipnose/sonhos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/reves/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onirahypno.com/es/hipnosis/suenos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://onirahypno.com/pt/hipnose/sonhos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://onirahypno.com/de/hypnose/traeume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://onirahypno.com/de/hypnose/traeume/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/reves/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://onirahypno.com/es/hipnosis/suenos/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://onirahypno.com/pt/hipnose/sonhos/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://onirahypno.com/de/hypnose/traeume/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://onirahypno.com/hypnosis/dreams/"/>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://onirahypno.com/hypnosis/power-nap/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://onirahypno.com/hypnosis/power-nap/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://onirahypno.com/fr/hypnose/micro-sieste/"/>

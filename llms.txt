@@ -17,6 +17,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Anxiety](https://onirahypno.com/hypnosis/anxiety/): Guided self-hypnosis for anxiety, written on your phone around what you are actually anxious about, and narrated aloud. Private, free, no subscription.
 - [Sleep](https://onirahypno.com/hypnosis/sleep/): Self-hypnotherapy for sleep, written on your phone around what is keeping you awake and narrated aloud. It can run fully offline, on the device.
+- [Dreams](https://onirahypno.com/hypnosis/dreams/): A bedtime session to remember your dreams, a short night session to practise lucid dreaming, and a private dream journal. Free on Android.
 - [Power nap](https://onirahypno.com/hypnosis/power-nap/): A guided power nap: fall asleep fast, rest about twenty minutes in silence, then a gentle voice wakes you up. Free on Android, works offline.
 - [Confidence](https://onirahypno.com/hypnosis/confidence/): Guided self-hypnosis for confidence, written on your phone around the situation you actually face, and narrated aloud. Private and free.
 - [Stage fright](https://onirahypno.com/hypnosis/stage-fright/): Guided self-hypnosis for stage fright: the talk, the speech or the performance, rehearsed calmly in a session written around your date. Free, can run offline.
@@ -69,6 +70,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Anxiété](https://onirahypno.com/fr/hypnose/anxiete/): Auto-hypnose guidée contre l'anxiété, écrite sur votre téléphone à partir de ce qui vous inquiète vraiment, et narrée à voix haute. Privée et gratuite.
 - [Sommeil](https://onirahypno.com/fr/hypnose/sommeil/): Hypnose guidée pour dormir, écrite sur votre téléphone à partir de ce qui vous tient éveillé, et narrée à voix haute. Peut fonctionner entièrement hors ligne.
+- [Rêves](https://onirahypno.com/fr/hypnose/reves/): Une séance au coucher pour se souvenir de ses rêves, une courte séance de nuit pour le rêve lucide et un journal de rêves privé. Gratuit sur Android.
 - [Micro-sieste](https://onirahypno.com/fr/hypnose/micro-sieste/): Une micro-sieste guidée : endormez-vous vite, reposez-vous une vingtaine de minutes en silence, puis une voix douce vous réveille. Gratuit, hors ligne.
 - [Confiance en soi](https://onirahypno.com/fr/hypnose/confiance-en-soi/): Auto-hypnose guidée pour la confiance en soi, écrite sur votre téléphone à partir de la situation que vous affrontez, et narrée à voix haute. Gratuite.
 - [Trac](https://onirahypno.com/fr/hypnose/trac-prise-de-parole/): Auto-hypnose guidée contre le trac : l'exposé, le discours ou la scène, répétés au calme dans une séance écrite pour votre date. Gratuit, possible hors ligne.
@@ -121,6 +123,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Ansiedad](https://onirahypno.com/es/hipnosis/ansiedad/): Autohipnosis guiada para la ansiedad, escrita en tu teléfono a partir de lo que realmente te preocupa y narrada en voz alta. Privada, gratis, sin suscripción.
 - [Sueño](https://onirahypno.com/es/hipnosis/sueno/): Hipnosis guiada para dormir, escrita en tu teléfono a partir de lo que te mantiene despierto y narrada en voz alta. Puede funcionar sin conexión.
+- [Sueños](https://onirahypno.com/es/hipnosis/suenos/): Una sesión al acostarte para recordar tus sueños, una breve sesión nocturna para practicar el sueño lúcido y un diario de sueños privado. Gratis en Android.
 - [Microsiesta](https://onirahypno.com/es/hipnosis/microsiesta/): Una microsiesta guiada: te duermes rápido, descansas unos veinte minutos en silencio y una voz suave te despierta. Gratis en Android, sin conexión.
 - [Confianza](https://onirahypno.com/es/hipnosis/confianza-en-uno-mismo/): Autohipnosis guiada para la confianza, escrita en tu teléfono a partir de la situación que tienes delante y narrada en voz alta. Privada y gratuita.
 - [Hablar en público](https://onirahypno.com/es/hipnosis/miedo-a-hablar-en-publico/): Autohipnosis guiada para el miedo escénico: la exposición, el discurso o el escenario, ensayados con calma en una sesión escrita para tu fecha. Gratis.
@@ -174,6 +177,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Ansiedade](https://onirahypno.com/pt/hipnose/ansiedade/): Auto-hipnose guiada para ansiedade, escrita no seu celular com base no que você realmente teme, e narrada em voz alta. Privada, gratuita, sem assinatura.
 - [Sono](https://onirahypno.com/pt/hipnose/dormir/): Auto-hipnoterapia para o sono, escrita no seu celular com base no que te impede de dormir e narrada em áudio. Pode funcionar totalmente offline.
+- [Sonhos](https://onirahypno.com/pt/hipnose/sonhos/): Uma sessão na hora de dormir para lembrar dos sonhos, uma sessão noturna curta para o sonho lúcido e um diário de sonhos privado. Grátis no Android.
 - [Cochilo](https://onirahypno.com/pt/hipnose/cochilo/): Um cochilo guiado: você pega no sono rápido, descansa uns vinte minutos em silêncio e uma voz suave te acorda. Grátis no Android, funciona offline.
 - [Confiança](https://onirahypno.com/pt/hipnose/autoconfianca/): Auto-hipnose guiada para confiança, escrita no seu celular com base na situação real que você enfrenta e narrada em voz alta. Privada e gratuita.
 - [Falar em público](https://onirahypno.com/pt/hipnose/medo-de-falar-em-publico/): Auto-hipnose guiada para o medo de falar em público: a apresentação, o discurso ou o palco, ensaiados com calma em uma sessão escrita para a sua data. Grátis.
@@ -225,6 +229,7 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 
 - [Angst](https://onirahypno.com/de/hypnose/angst/): Geführte Selbsthypnose bei Angst, erstellt auf deinem Handy genau zu dem, worüber du dir tatsächlich Sorgen machst, und vorgelesen. Privat, kostenlos, kein Abo.
 - [Schlafen](https://onirahypno.com/de/hypnose/schlafen/): Selbsthypnose für besseren Schlaf, individuell auf dein Handy zugeschnitten und basierend auf dem, was dich wachhält. Kann komplett offline laufen.
+- [Träume](https://onirahypno.com/de/hypnose/traeume/): Eine Sitzung vor dem Schlafen für die Traumerinnerung, eine kurze Nachtsitzung zum Klarträumen und ein privates Traumtagebuch. Kostenlos für Android.
 - [Powernap](https://onirahypno.com/de/hypnose/powernap/): Ein geführter Powernap: schnell einschlafen, etwa zwanzig Minuten in Stille ruhen, dann weckt dich eine sanfte Stimme. Kostenlos, offline.
 - [Selbstvertrauen](https://onirahypno.com/de/hypnose/selbstbewusstsein/): Geführte Selbsthypnose für mehr Selbstvertrauen, zugeschnitten auf deine konkrete Situation, direkt auf dem Handy erstellt und vorgelesen. Privat und kostenlos.
 - [Lampenfieber](https://onirahypno.com/de/hypnose/lampenfieber/): Geführte Selbsthypnose gegen Lampenfieber: Vortrag, Rede oder Auftritt, in Ruhe geprobt in einer Sitzung, die für deinen Termin geschrieben wird. Kostenlos.

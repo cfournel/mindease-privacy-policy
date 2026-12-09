@@ -108,7 +108,7 @@ THEME_ART = {
     "pain": ("#EE9DB4", "leaf"), "ibs": ("#86C49A", "waves"),
     "emotional_recovery": ("#A897EA", "star"), "anger": ("#F2A07E", "waves"),
     "burnout": ("#F1C75B", "leaf"), "night_waking": ("#8CC4E8", "moon"),
-    "power_nap": ("#F1C75B", "moon"),
+    "power_nap": ("#F1C75B", "moon"), "dreams": ("#C9BDF5", "star"),
     "stage_fright": ("#EE9DB4", "sun"), "exams": ("#6CBDB5", "stones"),
     "rumination": ("#A897EA", "waves"),
     "sport": ("#8CC4E8", "target"),
@@ -757,8 +757,9 @@ def build_theme(lang, key):
     body += ["<p>%s</p>\n" % esc(p) for p in t["why"]]
     body.append("<h2>%s</h2>\n<ul>%s</ul>\n" % (
         esc(ui["works_title"]), "".join("<li>%s</li>" % esc(w) for w in t["works_on"])))
-    body.append(how_it_works(lang))
-    body.append("<h2>%s</h2>\n<p>%s</p>\n" % (esc(ui["expect_title"]), esc(t["expect"])))
+    if not t.get("prewritten"):  # sessions written by the model; Dreams sessions are pre-written
+        body.append(how_it_works(lang))
+    body.append("<h2>%s</h2>\n<p>%s</p>\n" % (esc(ui["expect_title"]), rich(t["expect"])))
     body.append(screens(lang, only={"session"}))
     body.append(cta(lang))
     body.append(faq_html(lang, t["faq"]))
@@ -1461,7 +1462,9 @@ def main():
     for path in written:
         print(os.path.relpath(path, ROOT))
     print("\n%d files written" % len(written))
-    broken = sorted(h for h in LINKED if not os.path.exists(out_path(h.split("#")[0])))
+    # /app/... are Android App Links (the 404 page forwards them to Play without the app): no page.
+    broken = sorted(h for h in LINKED
+                    if not h.startswith("/app/") and not os.path.exists(out_path(h.split("#")[0])))
     if broken:
         print("\nLinks in content.py point at pages that were not built:")
         for h in broken:
