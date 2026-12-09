@@ -42,9 +42,8 @@ def _es(ES, sources):
         "guide": "lucid_safe",
         "link": "¿Son peligrosos los sueños lúcidos? La respuesta completa",
     }
-    cta = {"title": "Llegan a Onira sesiones dedicadas a los sueños",
-           "body": "Las sesiones dedicadas a los sueños llegan pronto a Onira. Mientras tanto, las "
-                   "[sesiones para dormir](/es/hipnosis/sueno/) te ayudan a conciliar el sueño con calma."}
+    cta = {"title": 'Sueños, ya en Onira',
+           "body": 'Onira ya tiene una sesión al acostarte para recordar tus sueños, una breve sesión nocturna para practicar el sueño lúcido y un diario de sueños privado. [Abrir Sueños en Onira](/app/session/dream_recall/).'}
 
     ES["guides"]["dreams_hub"] = {
         "slug": "recordar-suenos-y-suenos-lucidos",
@@ -426,9 +425,8 @@ def _pt(PT, sources):
         "guide": "lucid_safe",
         "link": "Sonho lúcido é perigoso? A resposta completa",
     }
-    cta = {"title": "Sessões sobre sonhos estão chegando ao Onira",
-           "body": "Sessões dedicadas aos sonhos chegam em breve ao Onira. Enquanto isso, as "
-                   "[sessões de Sono](/pt/hipnose/dormir/) ajudam você a pegar no sono com calma."}
+    cta = {"title": 'Sonhos, agora no Onira',
+           "body": 'O Onira agora tem uma sessão na hora de dormir para lembrar dos seus sonhos, uma sessão noturna curta para praticar o sonho lúcido e um diário de sonhos privado. [Abrir Sonhos no Onira](/app/session/dream_recall/).'}
 
     PT["guides"]["dreams_hub"] = {
         "slug": "lembrar-sonhos-e-sonho-lucido",
@@ -807,9 +805,8 @@ def _de(DE, sources):
         "guide": "lucid_safe",
         "link": "Ist Klarträumen gefährlich? Die ausführliche Antwort",
     }
-    cta = {"title": "Traum-Sitzungen kommen bald zu Onira",
-           "body": "Sitzungen rund ums Träumen kommen bald zu Onira. Bis dahin helfen dir die "
-                   "[Schlaf-Sitzungen](/de/hypnose/schlafen/), ruhig einzuschlafen."}
+    cta = {"title": 'Träume, jetzt in Onira',
+           "body": 'Onira hat jetzt eine Sitzung zum Zubettgehen, um sich an Träume zu erinnern, eine kurze Nachtsitzung zum Üben des Klarträumens und ein privates Traumtagebuch. [Träume in Onira öffnen](/app/session/dream_recall/).'}
 
     DE["guides"]["dreams_hub"] = {
         "slug": "traeume-erinnern-und-klartraeumen",

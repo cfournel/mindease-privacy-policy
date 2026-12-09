@@ -6916,15 +6916,16 @@ FR["ui"]["safety_box"] = {
     "link": "Le rêve lucide est-il dangereux ? La réponse complète",
 }
 
-# Until the dream sessions ship (phase 1 in the app), the call to action points to the
-# Sleep theme. Switch these two when they do (SITE_GUIDES.md, "Order" step 6).
+# The dream sessions shipped in Onira 0.19.0 (2026-12-09): the call to action opens them in the app
+# (App Link; without the app, the site's 404 page sends /app/... to the Play listing).
 DREAMS_CTA = {
-    "en": {"title": "Dream sessions are coming to Onira",
-           "body": "Dream sessions are coming to Onira. Meanwhile, the [Sleep sessions](/hypnosis/sleep/) "
-                   "help you fall asleep calmly."},
-    "fr": {"title": "Des séances consacrées aux rêves arrivent dans Onira",
-           "body": "Des séances consacrées aux rêves arrivent bientôt dans Onira. En attendant, les "
-                   "[séances Sommeil](/fr/hypnose/sommeil/) vous aident à vous endormir calmement."},
+    "en": {"title": "Dreams, now in Onira",
+           "body": "Onira now has a bedtime session to remember your dreams, a short night session to practise "
+                   "lucid dreaming, and a private dream journal. [Open Dreams in Onira](/app/session/dream_recall/)."},
+    "fr": {"title": "Les Rêves, maintenant dans Onira",
+           "body": "Onira propose maintenant une séance au coucher pour se souvenir de ses rêves, une courte séance "
+                   "de nuit pour s'entraîner au rêve lucide et un journal de rêves privé. "
+                   "[Ouvrir Rêves dans Onira](/app/session/dream_recall/)."},
 }
 
 EN["guides"]["dreams_hub"] = {

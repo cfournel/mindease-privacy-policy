@@ -230,6 +230,10 @@ def check_pages(pages):
         for href in p["hrefs"]:
             if href.startswith(("http", "mailto:", "#")):
                 continue
+            # /app/... are Android App Links: they open the app, and without it the 404 page
+            # forwards them to the Play listing. No page is built for them on purpose.
+            if href.startswith("/app/"):
+                continue
             if href.endswith("/"):
                 if href not in pages:
                     fail(path, "internal link to %s, which is not built" % href)
