@@ -396,6 +396,20 @@ def sister_app(lang):
         esc(lead), SISTER_ORIGIN, home_url(lang), esc(name), esc(what))
 
 
+# A visitor sent by a tagged link (a directory listing, e.g. ?utm_source=peerpush) keeps that source on the Play buttons:
+# without it every install from the site reads utm_source=onirahypno.com and the Play report cannot tell where the
+# visitor came from. The source (and medium) is remembered for the visit, so it survives a click to another page;
+# the campaign and content keep naming the page and the button. Only [a-z0-9._-] values are taken.
+KEEP_SOURCE = ("<script>(function(){var q=new URLSearchParams(location.search),k=/^[a-z0-9._-]{1,40}$/,"
+               "s=(q.get('utm_source')||'').toLowerCase(),m=(q.get('utm_medium')||'').toLowerCase();"
+               "try{if(k.test(s)){sessionStorage.setItem('oniraSrc',s);sessionStorage.setItem('oniraMed',k.test(m)?m:'referral')}"
+               "s=sessionStorage.getItem('oniraSrc');m=sessionStorage.getItem('oniraMed')}catch(e){if(!k.test(s))return}"
+               "if(!s)return;document.querySelectorAll('a[href*=\"play.google.com/store/apps/details\"]').forEach(function(a){"
+               "var u=new URL(a.href),r=new URLSearchParams(u.searchParams.get('referrer')||'');"
+               "r.set('utm_source',s);r.set('utm_medium',m||'referral');u.searchParams.set('referrer',r.toString());"
+               "a.href=u.toString()})})()</script>")
+
+
 def footer(lang, sister=False):
     ui = lang["ui"]
     items = "".join("<li>%s</li>" % i for i in [
@@ -408,9 +422,10 @@ def footer(lang, sister=False):
   <ul>%s</ul>
   <p>%s</p>%s%s
 </div></footer>
+%s
 </body>
 </html>
-""" % (items, esc(lang["ui"]["foot_tag"]), sister_app(lang) if sister else "", badges())
+""" % (items, esc(lang["ui"]["foot_tag"]), sister_app(lang) if sister else "", badges(), KEEP_SOURCE)
 
 
 def cta(lang):
