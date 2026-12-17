@@ -43,6 +43,7 @@ import xml.etree.ElementTree as ET
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
 from content import SITE, THEMES, GUIDES, LANGS
+from content_partners import PARTNERS
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ORIGIN = SITE["origin"]
@@ -264,6 +265,7 @@ def check_orphans(pages):
     """
     expected = {"/privacy/", "/fr/presse/"}
     for lang in LANGS:
+        expected.add("%s/%s/" % ("/%s" % lang["base"] if lang["base"] else "", PARTNERS[lang["code"]]["slug"]))
         base = "/" if not lang["base"] else "/%s/" % lang["base"]
         prefix = "/%s" % lang["base"] if lang["base"] else ""
         expected.add(base)

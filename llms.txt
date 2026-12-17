@@ -12,6 +12,11 @@ Free, no account, no subscription; a one-time purchase removes ads. Sessions are
 - [Privacy policy](https://onirahypno.com/privacy/): Personalized sessions are written on the phone or, only after the user agrees, with Onira Cloud (encrypted, not stored); new installs are asked the first time they start one, ready-made sessions send nothing. Ads (Google AdMob, unless removed), Play Billing purchases and anonymous 1-5 star session ratings (Firebase) are the only data that leaves the phone. No account exists, so uninstalling deletes everything.
 - [Home page](https://onirahypno.com/): what the app does and how a session is built
 - [Dossier de presse (FR)](https://onirahypno.com/fr/presse/): press kit in French, with downloadable visuals
+- [Partners](https://onirahypno.com/partners/): signature sessions, for practitioners and creators who want to design a session with Onira (en)
+- [Partenaires](https://onirahypno.com/fr/partenaires/): signature sessions, for practitioners and creators who want to design a session with Onira (fr)
+- [Colaboraciones](https://onirahypno.com/es/colaboraciones/): signature sessions, for practitioners and creators who want to design a session with Onira (es)
+- [Parcerias](https://onirahypno.com/pt/parcerias/): signature sessions, for practitioners and creators who want to design a session with Onira (pt)
+- [Partner](https://onirahypno.com/de/partner/): signature sessions, for practitioners and creators who want to design a session with Onira (de)
 
 ## Session themes (English)
 
