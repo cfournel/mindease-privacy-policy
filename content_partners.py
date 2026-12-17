@@ -34,20 +34,17 @@ PARTNERS = {
                 "overflow, deep rest.",
                 "In a short call or by email, you describe the frame: what the session is for, the images and "
                 "words to use, what must never be said.",
-                "We turn it into the instructions the app writes from, and send you sample sessions. You correct "
-                "them until they sound right to you.",
-                "The session goes live in the app with your name on it, and you get a link of your own that opens it.",
+                "We turn it into the instructions the app writes from and show you a few sample sessions; we adjust "
+                "them together if needed.",
+                "The session goes live in the app with your name on it, alongside a page about you, and you get a "
+                "link of your own that opens it.",
             ]),
             ("ul", "What you get", [
-                "Credit in the app and on this site: “designed with” your name and profession, with a link "
-                "to your practice or channel.",
+                "A page dedicated to you, with your photo, in the app and on this site, linking to your practice or "
+                "channel.",
+                "Your name and profession on the session (“designed with …”).",
                 "A personal link to share with clients between appointments, or under your videos.",
-                "Codes that remove the ads from the app, for you and for your audience.",
                 "Control: you can change your session or withdraw it at any time, without waiting for an app update.",
-            ]),
-            ("p", "What we do not ask", [
-                "No money changes hands, in either direction, and you are under no obligation to talk about it. If "
-                "you do, simply say that it is an unpaid partnership with Onira.",
             ]),
             ("p", "Safety and limits", [
                 "Onira is a relaxation and self-hypnosis tool, not a treatment, and makes no medical promise. Before "
@@ -96,22 +93,18 @@ PARTNERS = {
                 "trac des examens, les émotions qui débordent, le repos profond.",
                 "Lors d'un court appel ou par e-mail, vous décrivez le cadre : à quoi sert la séance, les images et "
                 "les mots à employer, ce qui ne doit jamais être dit.",
-                "Nous en tirons les consignes à partir desquelles l'appli écrit, et vous envoyons des séances "
-                "d'exemple. Vous les corrigez jusqu'à ce qu'elles vous conviennent.",
-                "La séance est mise en ligne dans l'appli avec votre nom, et vous recevez un lien personnel qui "
-                "l'ouvre directement.",
+                "Nous en tirons les consignes à partir desquelles l'appli écrit, et vous montrons quelques séances "
+                "d'exemple ; on ajuste ensemble si besoin.",
+                "La séance est mise en ligne dans l'appli avec votre nom et une page qui vous est consacrée, et vous "
+                "recevez un lien personnel qui l'ouvre directement.",
             ]),
             ("ul", "Ce que vous y gagnez", [
-                "Un crédit dans l'appli et sur ce site : « conçue avec » votre nom et votre métier, avec un lien vers "
+                "Une page qui vous est consacrée, avec votre photo, dans l'appli et sur ce site, avec un lien vers "
                 "votre cabinet ou votre chaîne.",
+                "Votre nom et votre métier sur la séance (« conçue avec… »).",
                 "Un lien personnel à offrir à vos clients entre deux rendez-vous, ou à mettre sous vos vidéos.",
-                "Des codes qui retirent la publicité de l'appli, pour vous et pour votre public.",
                 "La maîtrise : vous pouvez modifier ou retirer votre séance à tout moment, sans attendre une mise à "
                 "jour de l'appli.",
-            ]),
-            ("p", "Ce que nous ne demandons pas", [
-                "Aucun argent ne circule, dans un sens ni dans l'autre, et vous n'avez aucune obligation d'en "
-                "parler. Si vous le faites, précisez simplement qu'il s'agit d'un partenariat non rémunéré avec Onira.",
             ]),
             ("p", "Sécurité et limites", [
                 "Onira est un outil de relaxation et d'auto-hypnose, pas un soin, et ne fait aucune promesse médicale. "
@@ -163,20 +156,16 @@ PARTNERS = {
                 "los exámenes, las emociones que desbordan, el descanso profundo.",
                 "En una llamada breve o por correo, describes el marco: para qué sirve la sesión, las imágenes y "
                 "palabras que usar, lo que nunca debe decirse.",
-                "Lo convertimos en las instrucciones con las que escribe la app y te enviamos sesiones de ejemplo. "
-                "Las corriges hasta que te convenzan.",
-                "La sesión se publica en la app con tu nombre y recibes un enlace propio que la abre directamente.",
+                "Lo convertimos en las instrucciones con las que escribe la app y te mostramos algunas sesiones de "
+                "ejemplo; si hace falta, las ajustamos juntos.",
+                "La sesión se publica en la app con tu nombre y una página dedicada a ti, y recibes un enlace propio "
+                "que la abre directamente.",
             ]),
             ("ul", "Qué ganas", [
-                "Crédito en la app y en esta web: “diseñada con” tu nombre y tu profesión, con un enlace a "
-                "tu consulta o tu canal.",
+                "Una página dedicada a ti, con tu foto, en la app y en esta web, con un enlace a tu consulta o tu canal.",
+                "Tu nombre y tu profesión en la sesión (“diseñada con…”).",
                 "Un enlace personal para ofrecer a tus pacientes entre sesiones, o para poner bajo tus vídeos.",
-                "Códigos que quitan la publicidad de la app, para ti y para tu público.",
                 "Control: puedes cambiar o retirar tu sesión cuando quieras, sin esperar a una actualización de la app.",
-            ]),
-            ("p", "Lo que no pedimos", [
-                "No hay dinero de por medio, en ningún sentido, y no tienes ninguna obligación de hablar de ello. Si "
-                "lo haces, basta con indicar que es una colaboración no remunerada con Onira.",
             ]),
             ("p", "Seguridad y límites", [
                 "Onira es una herramienta de relajación y autohipnosis, no un tratamiento, y no hace ninguna promesa "
@@ -227,20 +216,17 @@ PARTNERS = {
                 "antes das provas, as emoções que transbordam, o descanso profundo.",
                 "Numa ligação curta ou por e-mail, você descreve o quadro: para que serve a sessão, as imagens e "
                 "palavras a usar, o que nunca deve ser dito.",
-                "Transformamos isso nas instruções a partir das quais o app escreve e enviamos sessões de exemplo. "
-                "Você as corrige até ficarem do seu jeito.",
-                "A sessão é publicada no app com o seu nome, e você recebe um link próprio que a abre diretamente.",
+                "Transformamos isso nas instruções a partir das quais o app escreve e mostramos algumas sessões de "
+                "exemplo; se for preciso, ajustamos juntos.",
+                "A sessão é publicada no app com o seu nome e uma página dedicada a você, e você recebe um link "
+                "próprio que a abre diretamente.",
             ]),
             ("ul", "O que você ganha", [
-                "Crédito no app e neste site: “criada com” o seu nome e a sua profissão, com um link para "
-                "o seu consultório ou canal.",
+                "Uma página dedicada a você, com a sua foto, no app e neste site, com um link para o seu consultório "
+                "ou canal.",
+                "O seu nome e a sua profissão na sessão (“criada com…”).",
                 "Um link pessoal para oferecer aos seus clientes entre os atendimentos, ou para colocar nos seus vídeos.",
-                "Códigos que removem os anúncios do app, para você e para o seu público.",
                 "Controle: você pode alterar ou retirar a sua sessão quando quiser, sem esperar uma atualização do app.",
-            ]),
-            ("p", "O que não pedimos", [
-                "Não há dinheiro envolvido, em nenhum sentido, e você não tem nenhuma obrigação de falar sobre isso. "
-                "Se falar, basta dizer que é uma parceria não remunerada com a Onira.",
             ]),
             ("p", "Segurança e limites", [
                 "A Onira é uma ferramenta de relaxamento e auto-hipnose, não um tratamento, e não faz nenhuma "
@@ -291,23 +277,18 @@ PARTNERS = {
                 "überbordende Gefühle, tiefe Erholung.",
                 "In einem kurzen Gespräch oder per E-Mail beschreiben Sie den Rahmen: wozu die Sitzung dient, "
                 "welche Bilder und Worte vorkommen, was nie gesagt werden darf.",
-                "Wir machen daraus die Anweisungen, nach denen die App schreibt, und schicken Ihnen Beispielsitzungen. "
-                "Sie korrigieren sie, bis sie für Sie stimmen.",
-                "Die Sitzung erscheint in der App mit Ihrem Namen, und Sie erhalten einen eigenen Link, der sie "
-                "direkt öffnet.",
+                "Wir machen daraus die Anweisungen, nach denen die App schreibt, und zeigen Ihnen einige "
+                "Beispielsitzungen; bei Bedarf passen wir sie gemeinsam an.",
+                "Die Sitzung erscheint in der App mit Ihrem Namen und einer eigenen Seite über Sie, und Sie erhalten "
+                "einen Link, der sie direkt öffnet.",
             ]),
             ("ul", "Was Sie davon haben", [
-                "Nennung in der App und auf dieser Website: „gestaltet mit“ Ihrem Namen und Beruf, mit "
-                "einem Link zu Ihrer Praxis oder Ihrem Kanal.",
+                "Eine eigene Seite über Sie, mit Ihrem Foto, in der App und auf dieser Website, mit einem Link zu "
+                "Ihrer Praxis oder Ihrem Kanal.",
+                "Ihren Namen und Beruf auf der Sitzung („gestaltet mit …“).",
                 "Einen persönlichen Link für Ihre Klienten zwischen zwei Terminen oder unter Ihren Videos.",
-                "Codes, die die Werbung aus der App entfernen, für Sie und Ihr Publikum.",
                 "Kontrolle: Sie können Ihre Sitzung jederzeit ändern oder zurückziehen, ohne auf ein App-Update zu "
                 "warten.",
-            ]),
-            ("p", "Was wir nicht verlangen", [
-                "Es fließt kein Geld, in keine Richtung, und Sie sind zu nichts verpflichtet, auch nicht dazu, "
-                "darüber zu sprechen. Wenn Sie es tun, sagen Sie einfach, dass es eine unbezahlte Partnerschaft mit "
-                "Onira ist.",
             ]),
             ("p", "Sicherheit und Grenzen", [
                 "Onira ist ein Werkzeug für Entspannung und Selbsthypnose, keine Behandlung, und macht keine "
