@@ -14,6 +14,7 @@ Check monthly: nothing on this site moves in days (see marketing/BACKLINKS.md).
 """
 import argparse
 import collections
+import concurrent.futures
 import contextlib
 import datetime
 import email.message
@@ -23,6 +24,8 @@ import os
 import re
 import smtplib
 import subprocess
+import time
+import urllib.error
 import urllib.request
 
 SITE = "sc-domain:onirahypno.com"
@@ -30,9 +33,16 @@ QUOTA_PROJECT = os.environ.get("GSC_QUOTA_PROJECT", "arcane-bit-505212-f8")
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
+_token = {"value": None, "at": 0.0}
+
+
 def token():
-    return subprocess.check_output(
-        ["gcloud", "auth", "application-default", "print-access-token"]).decode().strip()
+    """One gcloud call per run; refreshed after 45 min (tokens last an hour)."""
+    if _token["value"] is None or time.monotonic() - _token["at"] > 45 * 60:
+        _token["value"] = subprocess.check_output(
+            ["gcloud", "auth", "application-default", "print-access-token"]).decode().strip()
+        _token["at"] = time.monotonic()
+    return _token["value"]
 
 
 def call(url, body):
@@ -41,7 +51,16 @@ def call(url, body):
         headers={"Authorization": "Bearer " + token(),
                  "x-goog-user-project": QUOTA_PROJECT,
                  "Content-Type": "application/json"})
-    return json.load(urllib.request.urlopen(req))
+    for attempt in range(4):
+        try:
+            return json.load(urllib.request.urlopen(req, timeout=60))
+        except urllib.error.HTTPError as e:
+            if (e.code < 500 and e.code != 429) or attempt == 3:
+                raise
+        except urllib.error.URLError:
+            if attempt == 3:
+                raise
+        time.sleep(5 * 2 ** attempt)
 
 
 def query(start, end, dims=None, limit=25):
@@ -62,9 +81,16 @@ def indexation():
     urls = sorted(set(re.findall(r"<loc>([^<]+)", open(os.path.join(HERE, "sitemap.xml")).read())))
     states = collections.Counter()
     missing = []
-    for u in urls:
-        r = call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
-                 {"inspectionUrl": u, "siteUrl": SITE})
+    token()  # fetch it once before the threads start
+
+    def inspect(u):
+        return call("https://searchconsole.googleapis.com/v1/urlInspection/index:inspect",
+                    {"inspectionUrl": u, "siteUrl": SITE})
+
+    # Each inspection takes ~6-7 s at Google; 32 at a time is ~290/min, under half the 600/min quota.
+    with concurrent.futures.ThreadPoolExecutor(max_workers=32) as pool:
+        results = list(pool.map(inspect, urls))
+    for u, r in zip(urls, results):
         state = r["inspectionResult"]["indexStatusResult"].get("coverageState", "?")
         states[state] += 1
         if not state.startswith("Submitted and indexed"):
