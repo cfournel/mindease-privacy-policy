@@ -347,6 +347,10 @@ def add(ES, sources, cta):
              []),
         ],
         "faq": [
+            ("¿Qué significa WBTB?",
+             "Son las siglas de Wake Back To Bed, en español «despertar y volver a la cama»: te despiertas "
+             "al final de la noche, sigues despierto un rato breve y vuelves a dormirte practicando una "
+             "técnica de sueño lúcido."),
             ("¿A qué hora pongo la alarma?",
              "Cuenta unas cinco horas desde el momento en que te duermes, no una hora fija del reloj. Si te "
              "duermes a las 11 de la noche, son más o menos las 4 de la madrugada."),
@@ -452,6 +456,10 @@ def add(ES, sources, cta):
              []),
         ],
         "faq": [
+            ("¿Qué significa SSILD?",
+             "Son las siglas de Senses Initiated Lucid Dream, sueño lúcido iniciado por los sentidos. El "
+             "método SSILD consiste en pasar la atención por la vista, el oído y el tacto durante un "
+             "despertar nocturno, y luego dejarse dormir."),
             ("¿Cuántos ciclos debo hacer?",
              "La descripción habitual es unos cuantos ciclos rápidos y luego varios lentos. No hay un número "
              "probado; no cuentes con precisión, y para cuando sientas que llega el sueño."),

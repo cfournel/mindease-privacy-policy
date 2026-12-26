@@ -776,6 +776,11 @@ def build_theme(lang, key):
     body += ["<p>%s</p>\n" % esc(p) for p in t["why"]]
     body.append("<h2>%s</h2>\n<ul>%s</ul>\n" % (
         esc(ui["works_title"]), "".join("<li>%s</li>" % esc(w) for w in t["works_on"])))
+    for title, paras, steps in t.get("sections", []):  # optional, same shape as a guide's
+        body.append("<h2>%s</h2>\n" % esc(title))
+        body += ["<p>%s</p>\n" % rich(p) for p in paras]
+        if steps:
+            body.append('<ol class="steps">%s</ol>\n' % "".join("<li>%s</li>" % rich(s) for s in steps))
     if not t.get("prewritten"):  # sessions written by the model; Dreams sessions are pre-written
         body.append(how_it_works(lang))
     body.append("<h2>%s</h2>\n<p>%s</p>\n" % (esc(ui["expect_title"]), rich(t["expect"])))

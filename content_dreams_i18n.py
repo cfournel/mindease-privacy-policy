@@ -381,6 +381,14 @@ def _es(ES, sources):
              []),
         ],
         "faq": [
+            ("¿Te puedes morir en un sueño lúcido?",
+             "Soñar que mueres no te hace daño: sigue siendo un sueño, y no conocemos ningún estudio que "
+             "describa una muerte causada por un sueño lúcido. Los riesgos reales son otros, y más "
+             "corrientes: dormir menos por los despertares nocturnos {S16} y, en algunas personas, más "
+             "disociación al entrenarlo a propósito {S17}."),
+            ("¿Te puedes quedar atrapado en un sueño lúcido?",
+             "No: el sueño termina y te despiertas, como con cualquier otro. Lo que a veces se vive como "
+             "estar atrapado es la parálisis del sueño, que asusta pero pasa sola."),
             ("¿El sueño lúcido es malo para el descanso?",
              "No se sabe que los sueños lúcidos en sí perjudiquen el descanso. Los métodos de entrenamiento que "
              "te despiertan por la noche sí restan sueño {S16}: limítalos a dos o tres noches por semana, y "

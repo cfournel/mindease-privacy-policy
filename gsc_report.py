@@ -140,6 +140,41 @@ def main():
 
 OPPORTUNITY = (5, 20)
 
+# Pages whose copy was changed on purpose, by date: the report compares the days since with as many days before.
+WATCH = {
+    "2026-12-09": ("titles rewritten", [
+        "/", "/guides/how-street-hypnosis-works/", "/es/guias/como-funciona-la-hipnosis-callejera/",
+        "/fr/hypnose/perte-de-poids/", "/fr/hypnose/micro-sieste/"]),
+    "2026-12-26": ("ES/PT content extended", [
+        "/es/hipnosis/reprogramar-la-mente/", "/es/guias/mejores-apps-hipnosis-ia/",
+        "/es/guias/hipnosis-o-meditacion/", "/es/guias/son-peligrosos-los-suenos-lucidos/",
+        "/es/guias/tecnica-ssild/", "/es/guias/tecnica-wbtb-despertar-y-volver-a-dormir/",
+        "/pt/guias/melhores-apps-de-hipnose-com-ia/"]),
+}
+WATCH_DAYS = 28  # longest window on each side
+
+
+def watch(end):
+    """Before/after of WATCH. Few impressions a week per page: a verdict needs about four weeks."""
+    print("## Changed pages, before and after\n")
+    for day, (what, paths) in sorted(WATCH.items()):
+        changed = datetime.date.fromisoformat(day)
+        n = min((end - changed).days, WATCH_DAYS)  # the day of the change itself is left out
+        if n < 1:
+            print("### %s, %s: no data yet\n" % (day, what))
+            continue
+        d = datetime.timedelta
+        spans = [(changed - d(days=n), changed - d(days=1)), (changed + d(days=1), changed + d(days=n))]
+        before, after = ({r["keys"][0]: r for r in query(s, e, ["page"], 1000)} for s, e in spans)
+        print("### %s, %s (%d days each side%s)\n" % (day, what, n, "" if n >= WATCH_DAYS else ", too early to judge"))
+        for p in paths:
+            cells = []
+            for rows in (before, after):
+                r = rows.get("https://onirahypno.com" + p)
+                cells.append("%d imp, %d clicks, pos %.1f" % (r["impressions"], r["clicks"], r["position"]) if r else "nothing")
+            print("- %s: %s -> %s" % (p, *cells))
+        print()
+
 
 def line(r):
     print("- %s — %d imp, %d clicks, pos %.1f" % (
@@ -180,6 +215,8 @@ def report(a):
         for r in near[:15]:
             line(r)
         print()
+
+    watch(end)
 
     if not a.no_inspect:
         n, states, missing = indexation()

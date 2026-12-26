@@ -1524,6 +1524,21 @@ PT = {'code': 'pt',
                                             'Nós fazemos o Onira: leia esta tabela sabendo disso, e confira os preços '
                                             'ao assinar, eles mudam com frequência.'],
                                            []),
+                                          ('Qual app escolher no seu caso',
+                                           ['**Você não quer criar conta:** Onira. O Hypnothera permite um teste de '
+                                            '5 minutos sem conta.',
+                                            '**Você quer usar offline:** o Onira escreve e narra sem internet em um '
+                                            'celular compatível; o Hypnothera e o InTheMoment permitem baixar '
+                                            'sessões nos planos pagos.',
+                                            '**Você prefere escolher em uma biblioteca pronta:** Hypnova, com mais '
+                                            'de 300 sessões.',
+                                            '**Você tem iPhone ou quer usar no computador:** Hypnothera, '
+                                            'InTheMoment ou Hypnova.',
+                                            '**Você quer em português e no Android:** o Onira escreve e narra em '
+                                            'português sem pagar. Nos outros, confira antes se o português entra no '
+                                            'plano grátis: o InTheMoment, por exemplo, anuncia os 18 idiomas com o '
+                                            'Pro.'],
+                                           []),
                                           ('Se a privacidade vem em primeiro lugar',
                                            ['Hypnothera, InTheMoment e Hypnova escrevem a sessão nos servidores deles, '
                                             'o que significa enviar o que você descreve e, em geral, criar uma conta. '
@@ -1556,6 +1571,11 @@ PT = {'code': 'pt',
                                       'Hypnothera e no Hypnova, duas sessões por dia no InTheMoment. O Onira não tem '
                                       'créditos nem limite: um anúncio por sessão personalizada, que uma compra única '
                                       'remove.'),
+                                     ('Como funciona um app de hipnose com IA?',
+                                      'Você escreve uma ou duas frases sobre o que quer trabalhar, um modelo de '
+                                      'linguagem redige o roteiro (indução, sugestões e retorno) e uma voz narra. A '
+                                      'diferença para uma gravação é que o texto parte da sua situação; a diferença '
+                                      'entre os apps é onde ele é escrito e o que se paga.'),
                                      ('Um app de hipnose com IA funciona sem internet?',
                                       'O Onira pode escrever e narrar a sessão offline, num celular com cerca de 6 GB '
                                       'de RAM. Os outros escrevem a sessão online; alguns depois deixam baixar o áudio '

@@ -2346,6 +2346,35 @@ ES = {
                 "El diálogo interno que ya sabes de memoria, ensayado en una versión más justa.",
                 "Una escena que puedes nombrar: una reunión, una conversación pendiente, una rutina que quieres cambiar.",
             ],
+            "sections": [
+                ("Cómo practicarla por tu cuenta, paso a paso",
+                 ["No hace falta una app para empezar. Reserva unos quince minutos, sin conducir ni nada "
+                  "que exija tu atención, y trabaja una sola escena durante dos o tres semanas."],
+                 ["**Elige una reacción, no un rasgo.** «Contesto mal cuando me critican en una reunión» "
+                  "se puede ensayar; «quiero ser otra persona» no.",
+                  "**Decide la respuesta nueva.** Pequeña y creíble: escuchar hasta el final, soltar los "
+                  "hombros, contestar con una sola frase.",
+                  "**Relaja el cuerpo por etapas.** Manos, mandíbula, hombros. Es lo que baja el ruido "
+                  "antes de ensayar.",
+                  "**Estrecha la atención.** Una cuenta lenta desde veinte, o una sola imagen.",
+                  "**Recorre la escena con la respuesta nueva.** En presente y con detalle: dónde estás, "
+                  "qué oyes, qué haces en lugar de lo de siempre. Repítela dos o tres veces.",
+                  "**Vuelve a propósito.** Cuenta hacia arriba, abre los ojos y mueve las manos antes de "
+                  "levantarte."]),
+                ("Ejemplos de sugestiones que puedes adaptar",
+                 ["Una buena sugestión va en presente, en positivo y habla de una situación concreta:",
+                  "**Ante una crítica:** «Escucho hasta el final, mis hombros están sueltos y elijo qué "
+                  "contestar.»",
+                  "**Ante el bucle de siempre:** «Noto el pensamiento, lo dejo pasar y vuelvo a lo que "
+                  "estaba haciendo.»",
+                  "**Ante una tarea que evitas:** «Me siento, abro el documento y hago los primeros cinco "
+                  "minutos.»",
+                  "Si no te crees la frase, hazla más pequeña. El método completo, con lo que se siente y "
+                  "cuánto tarda, está en [cómo aprender autohipnosis](/es/guias/aprender-autohipnosis/); y "
+                  "si lo que se repite son pensamientos, mira también "
+                  "[pensar demasiado](/es/hipnosis/pensar-demasiado/)."],
+                 []),
+            ],
             "expect": "Las sesiones duran entre 15 y 30 minutos y terminan devolviéndote al estado de "
                       "alerta. Lo que se nota primero es la calma; el cambio de reacción llega con "
                       "semanas de repetición, no con una sesión.",
@@ -2358,6 +2387,10 @@ ES = {
                  "La parte de calma, casi enseguida. La parte de reacción, con repetición regular — "
                  "piensa en semanas de uso frecuente y en una escena concreta cada vez, no en un "
                  "propósito general."),
+                ("¿Se puede reprogramar la mente mientras duermes?",
+                 "No cuentes con ello. La autohipnosis se practica despierto y con la atención puesta en "
+                 "la escena; dejar un audio sonando toda la noche no es lo mismo que ensayar. Si te "
+                 "duermes a mitad, has descansado, y puedes repetir la sesión a otra hora."),
                 ("¿Es lo mismo que las afirmaciones?",
                  "Se parecen en la superficie y se diferencian en el estado. Repetir una frase con la "
                  "cabeza acelerada rebota; la sesión primero baja ese ruido y luego trabaja la escena "
@@ -3492,6 +3525,23 @@ ES["guides"] = {
                   "dormir, mantenerte entero en una reunión, no alargar la mano hacia el "
                   "cigarrillo. Si quieres una habilidad general, medita. Si quieres trabajar "
                   "una cosa con nombre, una sesión de hipnosis es la herramienta directa.",
+        "table": {
+            "headers": ["", "Meditación", "Hipnosis"],
+            "rows": [
+                ["Qué entrena", "La atención en general", "Una respuesta concreta"],
+                ["Qué haces", "Notar que la mente se ha ido y volver",
+                 "Seguir una voz y ensayar una escena con sugestiones"],
+                ["Objetivo", "Ninguno en particular durante la práctica",
+                 "Uno, con nombre: dormir, un vuelo, un hábito"],
+                ["Estructura", "Libre, a menudo la misma cada día",
+                 "Inducción, profundización, sugestiones, anclaje y vuelta"],
+                ["Cuándo elegirla", "Quieres una práctica diaria y amplia",
+                 "Quieres trabajar una cosa concreta"],
+                ["Mejores datos", "Estrés, recaída depresiva, dolor crónico",
+                 "Dolor y malestar en procedimientos médicos, conciliar el sueño, colon irritable"],
+            ],
+            "caption": "Hipnosis y meditación, lado a lado. Ninguna sustituye a un tratamiento.",
+        },
         "sections": [
             ("Qué cambia realmente",
              ["Las dos prácticas producen un estado fisiológico parecido: respiración más "
@@ -3545,6 +3595,11 @@ ES["guides"] = {
              "sugestión que va contra lo que quieres sencillamente no prende. La hipnosis de "
              "espectáculo es entretenimiento con voluntarios dispuestos a seguir el juego, y "
              "no es lo que es una sesión terapéutica."),
+            ("¿Cuál es mejor para dormir?",
+             "Si lo que quieres es dormirte esta noche, la hipnosis es más directa: la sesión está "
+             "escrita para eso, y el método está en "
+             "[dormirse con autohipnosis](/es/guias/dormirse-con-autohipnosis/). La meditación ayuda más "
+             "como costumbre de fondo. Si el insomnio dura semanas, habla con un médico."),
             ("¿Cuál es mejor para la ansiedad?",
              "Para la ansiedad como patrón general, la meditación tiene mejores datos a "
              "largo plazo. Para una situación ansiosa que puedas nombrar — un vuelo, una "
@@ -4230,7 +4285,8 @@ ES["guides"]["learn_self_hypnosis"] = {
           "sensación de tu propia respiración. Una cosa, sostenida sin esfuerzo.",
           "**Dar una sola sugestión, en presente y en positivo.** No «no me dará pánico» "
           "sino «mi respiración sigue lenta y me mantengo firme». Ensáyala como una "
-          "escena, con detalle, en vez de repetirla como una frase.",
+          "escena, con detalle, en vez de repetirla como una frase. Hay ejemplos en "
+           "[autohipnosis para reprogramar tu mente](/es/hipnosis/reprogramar-la-mente/).",
           "**Volver a propósito.** Contar hacia arriba, abrir los ojos, estar plenamente "
           "alerta. Importa para el hábito, no para la seguridad."]],
         ["Qué se siente de verdad",
@@ -5030,6 +5086,16 @@ ES["guides"]["best_ai_apps"] = {
           "esta tabla sabiéndolo, y comprueba los precios cuando vayas a suscribirte, cambian a "
           "menudo."],
          []),
+        ("Qué app elegir según tu caso",
+         ["**No quieres crear una cuenta:** Onira. Hypnothera deja hacer una prueba de 5 minutos sin ella.",
+          "**Quieres usarla sin conexión:** Onira escribe y narra sin internet en un teléfono "
+          "compatible; Hypnothera e InTheMoment permiten descargar sesiones en sus planes de pago.",
+          "**Prefieres elegir de una biblioteca ya hecha:** Hypnova, con más de 300 sesiones listas.",
+          "**Tienes iPhone o quieres usarla en el ordenador:** Hypnothera, InTheMoment o Hypnova.",
+          "**La quieres en español y en Android:** Onira escribe y narra en español sin pagar. En las "
+          "demás, comprueba antes que el español entre en el plan gratis: InTheMoment, por ejemplo, "
+          "anuncia sus 18 idiomas con Pro."],
+         []),
         ("Si lo que más te importa es la privacidad",
          ["Hypnothera, InTheMoment e Hypnova escriben la sesión en sus servidores, lo que "
           "supone enviar lo que describes y, por lo general, crear una cuenta. Onira escribe la "
@@ -5059,6 +5125,11 @@ ES["guides"]["best_ai_apps"] = {
          "Todas tienen una parte gratuita, pero con límites distintos: créditos en Hypnothera "
          "e Hypnova, dos sesiones al día en InTheMoment. Onira no tiene créditos ni límite: un "
          "anuncio por sesión personalizada, que una compra única quita."),
+        ("¿Cómo funciona una app de hipnosis con IA?",
+         "Escribes una o dos frases sobre lo que quieres trabajar, un modelo de lenguaje redacta el "
+         "guion (inducción, sugestiones y vuelta) y una voz lo narra. La diferencia con una grabación "
+         "es que el texto parte de tu situación; la diferencia entre apps es dónde se escribe y qué se "
+         "paga."),
         ("¿Una app de hipnosis con IA puede funcionar sin internet?",
          "Onira puede escribir y narrar la sesión sin conexión, en un teléfono de unos 6 GB de "
          "RAM. Las demás escriben la sesión en línea; algunas permiten luego descargar el "
