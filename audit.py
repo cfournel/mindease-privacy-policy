@@ -234,6 +234,8 @@ def check_pages(pages):
             # /app/... are Android App Links: they open the app, and without it the 404 page
             # forwards them to the Play listing. No page is built for them on purpose.
             if href.startswith("/app/"):
+                if '<a href="%s" rel="nofollow">' % href not in open(f, encoding="utf-8").read():
+                    fail(path, "App Link %s without rel=nofollow (Google would report its 404)" % href)
                 continue
             if href.endswith("/"):
                 if href not in pages:
