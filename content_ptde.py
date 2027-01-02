@@ -1505,7 +1505,7 @@ PT = {'code': 'pt',
                                                  'iOS, Android, web'],
                                                 ['Idiomas',
                                                  'Português, inglês, francês, espanhol, alemão',
-                                                 '14 idiomas, mais de 100 vozes',
+                                                 '14 idiomas, mais de 50 vozes',
                                                  '18 idiomas com o Pro',
                                                  'Não informado'],
                                                 ['Pago',
@@ -1514,7 +1514,7 @@ PT = {'code': 'pt',
                                                  'US$ 9,99/semana, US$ 29,99/mês ou US$ 199,99/ano',
                                                  'Pro: £ 14,99/mês (5 sessões por dia, até 45 min)',
                                                  'Pro: US$ 12,99/mês (240 créditos) ou US$ 99,99/ano']],
-                                       'caption': 'Conferido em 7 de dezembro de 2026 nos sites do Hypnothera, do '
+                                       'caption': 'Conferido em 28 de dezembro de 2026 nos sites do Hypnothera, do '
                                                   'InTheMoment e do Hypnova. Os preços nas lojas variam por país.'},
                              'sections': [('Como comparamos',
                                            ['Ficamos com os apps que escrevem uma sessão a partir das suas palavras, '
@@ -1556,7 +1556,7 @@ PT = {'code': 'pt',
                                            []),
                                           ('Se você usa iPhone ou quer muitas vozes para escolher',
                                            ['O Onira é só para Android e tem uma voz por idioma, feita para a hipnose. '
-                                            'O Hypnothera lista mais de 100 vozes e 14 idiomas, o InTheMoment 18 '
+                                            'O Hypnothera lista mais de 50 vozes e 14 idiomas, o InTheMoment 18 '
                                             'idiomas com o Pro e a opção de editar o roteiro; os dois também estão no '
                                             'iPhone e na web.'],
                                            []),
@@ -1600,7 +1600,7 @@ PT = {'code': 'pt',
                               'answer': 'Escolha o Onira se você usa Android e quer sessões sem conta e sem créditos, '
                                         'escritas no celular [se ele rodar o '
                                         'modelo](/pt/guias/celulares-compativeis-offline/). Escolha o Hypnothera se '
-                                        'você usa iPhone, quer escolher entre mais de 100 vozes e 14 idiomas, ou '
+                                        'você usa iPhone, quer escolher entre mais de 50 vozes e 14 idiomas, ou '
                                         'sessões muito longas, e não se importa com créditos.',
                               'table': {'headers': ['', 'Onira', 'Hypnothera'],
                                         'rows': [['Grátis',
@@ -1620,12 +1620,12 @@ PT = {'code': 'pt',
                                                  ['Plataformas', 'Android', 'iOS, Android, web'],
                                                  ['Idiomas',
                                                   'Português, inglês, francês, espanhol, alemão',
-                                                  '14 idiomas, mais de 100 vozes'],
+                                                  '14 idiomas, mais de 50 vozes'],
                                                  ['Pago',
                                                   'Compra única remove os anúncios; Onira Cloud: um anúncio por sessão '
                                                   'ou assinatura opcional',
                                                   'US$ 9,99/semana, US$ 29,99/mês ou US$ 199,99/ano']],
-                                        'caption': 'Conferido em 7 de dezembro de 2026 no site do Hypnothera. Página '
+                                        'caption': 'Conferido em 28 de dezembro de 2026 no site do Hypnothera. Página '
                                                    'publicada pelo Onira.'},
                               'sections': [('Escolha o Onira se…',
                                             [],
@@ -1646,7 +1646,7 @@ PT = {'code': 'pt',
                               'faq': [('O Hypnothera é grátis?',
                                        'Em parte: uma conta grátis recebe 25 créditos, depois recarga até 15 por '
                                        'semana (cerca de um minuto de áudio por crédito), além de sessões rápidas de '
-                                       '30 segundos a 5 minutos, segundo o site em 7 de dezembro de 2026.'),
+                                       '30 segundos a 5 minutos, segundo o site em 28 de dezembro de 2026.'),
                                       ('Preciso de conta no Onira?',
                                        'Não, nem para as sessões personalizadas nem para as prontas.')],
                               'slug': 'onira-ou-hypnothera'},
@@ -1686,7 +1686,7 @@ PT = {'code': 'pt',
                                                    'Compra única remove os anúncios; Onira Cloud: um anúncio por '
                                                    'sessão ou assinatura opcional',
                                                    'Pro: £ 14,99/mês (5 sessões por dia, até 45 min)']],
-                                         'caption': 'Conferido em 7 de dezembro de 2026 no site do InTheMoment. '
+                                         'caption': 'Conferido em 28 de dezembro de 2026 no site do InTheMoment. '
                                                     'Página publicada pelo Onira.'},
                                'sections': [('Escolha o Onira se…',
                                              [],
@@ -1704,7 +1704,7 @@ PT = {'code': 'pt',
                                              [])],
                                'faq': [('O InTheMoment é grátis?',
                                         'Em parte: o plano grátis permite criar duas sessões novas por dia, de até 20 '
-                                        'minutos, guardadas por 60 dias, segundo o site em 7 de dezembro de 2026.'),
+                                        'minutos, guardadas por 60 dias, segundo o site em 28 de dezembro de 2026.'),
                                        ('O Onira limita o número de sessões?',
                                         'Não. Cada sessão personalizada vem com um anúncio, que uma compra única '
                                         'remove; não há créditos nem limite diário.')],
@@ -1745,7 +1745,7 @@ PT = {'code': 'pt',
                                                'Compra única remove os anúncios; Onira Cloud: um anúncio por sessão ou '
                                                'assinatura opcional',
                                                'Pro: US$ 12,99/mês (240 créditos) ou US$ 99,99/ano']],
-                                     'caption': 'Conferido em 7 de dezembro de 2026 no site do Hypnova. Página '
+                                     'caption': 'Conferido em 28 de dezembro de 2026 no site do Hypnova. Página '
                                                 'publicada pelo Onira.'},
                            'sections': [('Escolha o Onira se…',
                                          [],
@@ -1765,7 +1765,7 @@ PT = {'code': 'pt',
                            'faq': [('O Hypnova é grátis?',
                                     'As mais de 300 sessões prontas são grátis. As personalizadas usam créditos, '
                                     'contados por minuto de áudio: 60 no cadastro, 240 por mês com o Pro, segundo o '
-                                    'site em 7 de dezembro de 2026.'),
+                                    'site em 28 de dezembro de 2026.'),
                                    ('O Onira tem sessões prontas?',
                                     'Sim, para cada tema, tocando sem enviar nada; mas a ideia dele é escrever a '
                                     'sessão a partir do que você conta.')],
@@ -3367,7 +3367,7 @@ DE = {'code': 'de',
                                                  'iOS, Android, Web'],
                                                 ['Sprachen',
                                                  'Deutsch, Englisch, Französisch, Spanisch, Portugiesisch',
-                                                 '14 Sprachen, über 100 Stimmen',
+                                                 '14 Sprachen, über 50 Stimmen',
                                                  '18 Sprachen mit Pro',
                                                  'Keine Angabe'],
                                                 ['Kostenpflichtig',
@@ -3376,7 +3376,7 @@ DE = {'code': 'de',
                                                  '9,99 $/Woche, 29,99 $/Monat oder 199,99 $/Jahr',
                                                  'Pro: 14,99 £/Monat (5 Sitzungen pro Tag, bis 45 Min.)',
                                                  'Pro: 12,99 $/Monat (240 Credits) oder 99,99 $/Jahr']],
-                                       'caption': 'Geprüft am 7. Dezember 2026 auf den Websites von Hypnothera, '
+                                       'caption': 'Geprüft am 28. Dezember 2026 auf den Websites von Hypnothera, '
                                                   'InTheMoment und Hypnova. Die Preise in den Stores variieren je nach '
                                                   'Land.'},
                              'sections': [('Wie wir verglichen haben',
@@ -3405,7 +3405,7 @@ DE = {'code': 'de',
                                            []),
                                           ('Wenn du ein iPhone nutzt oder viele Stimmen zur Auswahl willst',
                                            ['Onira gibt es nur für Android, mit einer Stimme pro Sprache, für Hypnose '
-                                            'gemacht. Hypnothera listet über 100 Stimmen und 14 Sprachen, InTheMoment '
+                                            'gemacht. Hypnothera listet über 50 Stimmen und 14 Sprachen, InTheMoment '
                                             '18 Sprachen mit Pro und die Möglichkeit, das Skript zu bearbeiten; beide '
                                             'gibt es auch für iPhone und im Web.'],
                                            []),
@@ -3444,7 +3444,7 @@ DE = {'code': 'de',
                               'answer': 'Nimm Onira, wenn du Android nutzt und Sitzungen ohne Konto und ohne Credits '
                                         'willst, auf dem Handy geschrieben, [wenn es das Modell ausführen '
                                         'kann](/de/ratgeber/kompatible-handys-offline/). Nimm Hypnothera, wenn du ein '
-                                        'iPhone nutzt, aus über 100 Stimmen und 14 Sprachen wählen willst oder sehr '
+                                        'iPhone nutzt, aus über 50 Stimmen und 14 Sprachen wählen willst oder sehr '
                                         'lange Sitzungen möchtest und dich Credits nicht stören.',
                               'table': {'headers': ['', 'Onira', 'Hypnothera'],
                                         'rows': [['Kostenlos',
@@ -3464,12 +3464,12 @@ DE = {'code': 'de',
                                                  ['Plattformen', 'Android', 'iOS, Android, Web'],
                                                  ['Sprachen',
                                                   'Deutsch, Englisch, Französisch, Spanisch, Portugiesisch',
-                                                  '14 Sprachen, über 100 Stimmen'],
+                                                  '14 Sprachen, über 50 Stimmen'],
                                                  ['Kostenpflichtig',
                                                   'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro '
                                                   'Sitzung oder optionales Abo',
                                                   '9,99 $/Woche, 29,99 $/Monat oder 199,99 $/Jahr']],
-                                        'caption': 'Geprüft am 7. Dezember 2026 auf der Website von Hypnothera. Seite '
+                                        'caption': 'Geprüft am 28. Dezember 2026 auf der Website von Hypnothera. Seite '
                                                    'von Onira veröffentlicht.'},
                               'sections': [('Nimm Onira, wenn…',
                                             [],
@@ -3491,7 +3491,7 @@ DE = {'code': 'de',
                               'faq': [('Ist Hypnothera kostenlos?',
                                        'Teilweise: Ein kostenloses Konto bekommt 25 Credits, dann jede Woche auf 15 '
                                        'aufgefüllt (etwa eine Minute Audio pro Credit), dazu Kurz-Sitzungen von 30 '
-                                       'Sekunden bis 5 Minuten, laut Website am 7. Dezember 2026.'),
+                                       'Sekunden bis 5 Minuten, laut Website am 28. Dezember 2026.'),
                                       ('Brauche ich für Onira ein Konto?',
                                        'Nein, weder für persönliche noch für fertige Sitzungen.')],
                               'slug': 'onira-oder-hypnothera'},
@@ -3532,7 +3532,7 @@ DE = {'code': 'de',
                                                    'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro '
                                                    'Sitzung oder optionales Abo',
                                                    'Pro: 14,99 £/Monat (5 Sitzungen pro Tag, bis 45 Min.)']],
-                                         'caption': 'Geprüft am 7. Dezember 2026 auf der Website von InTheMoment. '
+                                         'caption': 'Geprüft am 28. Dezember 2026 auf der Website von InTheMoment. '
                                                     'Seite von Onira veröffentlicht.'},
                                'sections': [('Nimm Onira, wenn…',
                                              [],
@@ -3550,7 +3550,7 @@ DE = {'code': 'de',
                                              [])],
                                'faq': [('Ist InTheMoment kostenlos?',
                                         'Teilweise: Mit dem Gratis-Plan kannst du zwei neue Sitzungen pro Tag '
-                                        'erstellen, bis zu 20 Minuten lang, 60 Tage gespeichert, laut Website am 7. '
+                                        'erstellen, bis zu 20 Minuten lang, 60 Tage gespeichert, laut Website am 28. '
                                         'Dezember 2026.'),
                                        ('Begrenzt Onira die Zahl der Sitzungen?',
                                         'Nein. Jede persönliche Sitzung kommt mit einer Werbung, die ein Einmalkauf '
@@ -3592,7 +3592,7 @@ DE = {'code': 'de',
                                                'Einmalkauf entfernt die Werbung; Onira Cloud: eine Werbung pro Sitzung '
                                                'oder optionales Abo',
                                                'Pro: 12,99 $/Monat (240 Credits) oder 99,99 $/Jahr']],
-                                     'caption': 'Geprüft am 7. Dezember 2026 auf der Website von Hypnova. Seite von '
+                                     'caption': 'Geprüft am 28. Dezember 2026 auf der Website von Hypnova. Seite von '
                                                 'Onira veröffentlicht.'},
                            'sections': [('Nimm Onira, wenn…',
                                          [],
@@ -3612,7 +3612,7 @@ DE = {'code': 'de',
                            'faq': [('Ist Hypnova kostenlos?',
                                     'Die über 300 fertigen Sitzungen sind kostenlos. Persönliche Sitzungen kosten '
                                     'Credits, pro Minute Audio gezählt: 60 bei der Anmeldung, 240 im Monat mit Pro, '
-                                    'laut Website am 7. Dezember 2026.'),
+                                    'laut Website am 28. Dezember 2026.'),
                                    ('Hat Onira fertige Sitzungen?',
                                     'Ja, für jedes Thema, und sie laufen, ohne etwas zu senden; aber die Idee ist, die '
                                     'Sitzung aus dem zu schreiben, was du erzählst.')],
